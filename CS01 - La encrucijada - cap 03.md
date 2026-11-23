@@ -31,7 +31,7 @@ Cho permaneció observando la representación táctica. No sentía temor. Aquell
 
 —Nos estaban esperando —dijo finalmente.
 
-Nadie discutió lo evidente. La flotilla narimi conocía el momento exacto de su llegada. Quizás incluso había calculado el punto preciso donde aparecería la expedición. Los sensores terminaron la identificación. Todas las naves pertenecían a la flota narimi. No había mercantes, ni exploradores, tampoco observatorios científicos. Solamente buques de guerra. 
+Nadie discutió lo evidente. La flotilla narimi conocía el momento exacto de su llegada. Quizás incluso había calculado el punto preciso donde aparecería la expedición. Los sensores terminaron la identificación. Todas las naves pertenecían a la flota narimi. No había mercantes, ni exploradores, tampoco observatorios científicos. Solamente buques de guerra.
 Cho se inclinó ligeramente hacia delante.
 
 —¿Estado táctico?
@@ -46,7 +46,7 @@ Cho se inclinó ligeramente hacia delante.
 
 »Simplemente están ahí.
 
-La observación provocó algunas sonrisas tensas. A veces lo más inquietante era precisamente eso. La ausencia de hostilidad visible. La pantalla principal mostró una ampliación de la flotilla. 
+La observación provocó algunas sonrisas tensas. A veces lo más inquietante era precisamente eso. La ausencia de hostilidad visible. La pantalla principal mostró una ampliación de la flotilla.
 
 Los diseños narimis parecían tan disciplinados como quienes los construían. Cascos estilizados. Líneas limpias. Ninguna ornamentación innecesaria. Ninguna extravagancia. Eran naves construidas para durar generaciones.
 
@@ -62,7 +62,7 @@ Cho giró ligeramente la cabeza.
 
 La antropóloga señaló la pantalla.
 
-—Mirá las posiciones.
+—Miren las posiciones.
 
 —¿Qué tienen?
 
@@ -82,7 +82,7 @@ Señaló la formación.
 
 Cho volvió a mirar la pantalla táctica. Cuatro fragatas de guerra casi del tamaño de un crucero sagitariano. Ocho corbetas pesadas. Perfectamente distribuidas. Perfectamente ordenadas. Como centinelas. Un instante después llegó la transmisión. No apareció ninguna imagen. Únicamente una señal de audio, clara, impecable. Controlada.
 
-—Crucero Alejandro. Habla la patrulla fronteriza de los Herederos de Ohman.
+—Crucero Alejandro. Habla la patrulla fronteriza de los Herederos de Ohmán.
 
 La voz poseía un acento extraño, preciso hasta el exceso.
 
@@ -136,7 +136,7 @@ Cho sonrió apenas.
 
 —Yo también.
 
-Parecía antiguo. Las instalaciones orbitales no transmitían agresividad. Tampoco lujo. Transmitían permanencia. Como construidas para seguir allí dentro de quinientos años. 
+Parecía antiguo. Las instalaciones orbitales no transmitían agresividad. Tampoco lujo. Transmitían permanencia. Como construidas para seguir allí dentro de quinientos años.
 
 Una nueva transmisión llegó desde la nave insignia narimi. Esta vez apareció una imagen. La figura que ocupó la pantalla era alta incluso sentada. Piel azulada. Rostro suave. Cabello oscuro recogido detrás del cráneo. Sin cejas. Ojos claros e inmóviles. El oficial narimi observó la cámara varios segundos antes de hablar.
 
@@ -198,7 +198,7 @@ La antropóloga asintió.
 
 —Nos reciben porque consideran que deben hacerlo.
 
-Cho volvió la vista hacia el planeta. Eso encajaba perfectamente con todo lo que sabía de Narimis. 
+Cho volvió la vista hacia el planeta. Eso encajaba perfectamente con todo lo que sabía de Narimis.
 Responsabilidad. Deber. Memoria. No eran valores particularmente cálidos.
 
 ---
@@ -243,11 +243,11 @@ Helena contuvo una sonrisa.
 
 —Creo que para ellos esto es sutileza.
 
-La mirada que la almirante les dirigió ordenaba silencio. La música cesó. El silencio cayó sobre la sala con una precisión casi mecánica. 
+La mirada que la almirante les dirigió ordenaba silencio. La música cesó. El silencio cayó sobre la sala con una precisión casi mecánica.
 
 Entonces apareció el oficiante. Un narimi anciano. Al menos todo lo anciano que podía parecer un narimi. Alto incluso entre los suyos. Delgado. Rostro afilado. La piel azulada atravesada por surcos finos alrededor de los ojos. Subió lentamente a la plataforma. No necesitó solicitar silencio porque ya lo tenía. Observó la sala. Luego a la delegación extranjera. Finalmente, su voz resonó con claridad en todo el recinto.
 
-—Los Herederos de Ohman reconocen la gravedad de la pérdida sufrida.
+—Los Herederos de Ohmán reconocen la gravedad de la pérdida sufrida.
 
 La traducción apareció inmediatamente en los implantes de los visitantes.
 
@@ -259,7 +259,7 @@ Pausa.
 
 Otra pausa.
 
-—Los Herederos de Ohman no abandonan sus obligaciones.
+—Los Herederos de Ohmán no abandonan sus obligaciones.
 
 Cho escuchó atentamente. Era un discurso impecable. Tan impecable que resultaba imposible determinar cuánto había de sinceridad y cuánto de necesidad política. El anciano continuó.
 
@@ -387,7 +387,7 @@ Cho observó cómo varios de los presentes asentían. Esa idea parecía importan
 
 —La desaparición de un embajador exige una respuesta —continuó el mismo narimi—. Nada más debe inferirse de nuestra decisión.
 
-Ahora sí ya no quedaban dudas. Aquello no era una reunión entre aliados. Era una tregua, necesaria, sí. Y probablemente temporal. La mirada de Helena recorrió la mesa. Contó representantes militares, representantes religiosos y funcionarios administrativos. Y al menos tres rostros que parecían molestos por la mera presencia de extranjeros en aquella sala. Entonces comprendió algo. La discusión ya había comenzado mucho antes de que ellos llegaran. Y Narimis todavía no había decidido completamente cuál debía ser el resultado. Las puertas se cerraron detrás de la delegación. 
+Ahora sí ya no quedaban dudas. Aquello no era una reunión entre aliados. Era una tregua, necesaria, sí. Y probablemente temporal. La mirada de Helena recorrió la mesa. Contó representantes militares, representantes religiosos y funcionarios administrativos. Y al menos tres rostros que parecían molestos por la mera presencia de extranjeros en aquella sala. Entonces comprendió algo. La discusión ya había comenzado mucho antes de que ellos llegaran. Y Narimis todavía no había decidido completamente cuál debía ser el resultado. Las puertas se cerraron detrás de la delegación.
 
 El anciano observó a los visitantes unos segundos. Luego dijo:
 
@@ -397,7 +397,7 @@ Sus ojos se fijaron en Cho.
 
 —¿Por qué están aquí?
 
-—Buscamos a los embajadores Virgilio Aresh, Adrien Moreau y a los supervivientes de la Santa Sofia.
+—Buscamos a los embajadores Virgilio Aresh, Adrien Moreau y a los supervivientes de la Santa Sofía.
 
 —No.
 
@@ -515,7 +515,7 @@ Su voz se volvió más grave.
 
 —Nosotros lo llamamos Vhakar.
 
-Varios narimis hicieron el signo ritual de Omán. Ninguno parecía cómodo.
+Varios narimis hicieron el signo ritual de Ohmán. Ninguno parecía cómodo.
 
 —Vhakar, el Padre de la Mentira.
 
@@ -680,3 +680,615 @@ Miró brevemente al representante de túnica oscura. Helena tomó nota inmediata
 —No.
 
 Lo irresponsable sería fingir que el problema desaparecerá si dejamos de mirarlo.
+
+---
+
+El silencio se prolongó unos segundos.
+
+Nadie parecía haber convencido a nadie.
+
+Los representantes narimis continuaban observándose unos a otros con una hostilidad cuidadosamente disciplinada.
+
+Finalmente, la almirante decidió intervenir.
+
+—Caballeros... ¿Les parece si pasamos a la investigación?
+
+Varias miradas se dirigieron hacia ella.
+
+—Todos conocemos sus opiniones sobre la Confluencia.
+
+Y sospecho que ninguno de nosotros logrará resolver siglos de desacuerdo durante esta reunión.
+
+Apoyó ambas manos sobre la mesa.
+
+—Dos embajadores han desaparecido.
+
+Una nave narimi fue destruida.
+
+Una fragata diplomática de la Alianza desapareció.
+
+Quizá podamos empezar por los hechos.
+
+Durante un momento nadie respondió.
+
+Luego el anciano narimi asintió lentamente.
+
+—Una propuesta razonable.
+
+Hizo un gesto hacia uno de los oficiales presentes.
+
+—Muéstreles lo que encontramos.
+
+La imagen de la Santa Sofía apareció suspendida sobre la mesa. El casco giró lentamente mientras diversos sectores se iluminaban en distintos colores. Marcas de impacto. Fragmentos recuperados. Secciones destruidas. Trayectorias. Un oficial narimi tomó la palabra.
+
+—Esta es la reconstrucción más precisa que hemos obtenido.
+
+La imagen cambió. Ahora mostraba el sistema completo. La Ojos de Ohmán, las escoltas, la Santa Sofía. Y, por supuesto, los contactos hostiles.
+
+—¿Cuánto tiempo llevan investigando el incidente? —preguntó la almirante.
+
+—Desde el primer día.
+
+—¿Y sus conclusiones?
+
+El oficial realizó un gesto. La reconstrucción comenzó a moverse.
+
+—La Ojos de Ohmán y la Santa Sofía comenzaron a alejarse mutuamente hacia sus respectivos puntos de salto cuando los asalta convoy hostil. El ataque inicial se concentró hacia la Ojos de Ohmán.
+
+La imagen amplió la fragata narimi.
+
+—La Santa Sofía alteró inmediatamente su rumbo y acudió en su ayuda.
+
+Nuevas trayectorias aparecieron sobre la mesa.
+
+—Los agresores ejecutaron un plan de batalla, sospechosamente disciplinado. Concentraron la mayor parte de su potencia de fuego en la Ojos de Ohmán.
+
+Cho frunció el ceño.
+
+—Creí que esa era la nave más poderosa del grupo.
+
+—Es correcto, lo era. Y precisamente por eso era su objetivo principal, si no la dejaban fuera de combate en un tiempo reducido habrían tenido que desistir.
+
+La simulación avanzó. Varias de las señales hostiles desaparecieron.
+
+—La defensa conjunta destruyó cuatro naves hostiles. Una de ellas ejecutó una maniobra de sacrificio e inutilizó la cámara de la Ojos de Ohmán.
+
+La fragata narimi cambió de color.
+
+—A partir de ese momento quedó fuera de combate.
+
+El oficial señaló la nueva disposición de las fuerzas.
+
+—La prioridad pasó a ser la evacuación. La defensa conjunta permaneció en línea de combate mientras la Santa Sofía se puso en posición para recibir las cápsulas de escape y los transportes de evacuación. La tripulación de la Ojos de Ohmán fue evacuada sin bajas significativas, según los registros disponibles.
+
+El oficial permaneció unos segundos en silencio.
+
+—Debemos reconocer que de haber continuado hacia su punto de salto, la Santa Sofía probablemente habría escapado.
+
+Aquella frase pareció incomodar a varios presentes. La imagen mostró la trayectoria original de la fragata sagitariana.
+
+—Pero en vez de hacerlo y en una decisión tácticamente imprudente, acudió en ayuda de la Ojos de Ohmán.
+
+Hizo una pausa.
+
+—No era su deber.
+
+La sala permaneció en silencio. El oficial recorrió lentamente la mesa con la mirada.
+
+—Por esa razón estamos sentados en esta mesa.
+
+Ahora nadie parecía dispuesto a interrumpirlo.
+
+—Los hombres y mujeres de la Santa Sofía eligieron salvar a los nuestros cuando podrían haberse salvado a sí mismos.
+
+Su voz se endureció apenas.
+
+—Narimis tiene una deuda con los muertos de la Santa Sofía. Y una responsabilidad con sus desaparecidos.
+
+Después la reconstrucción volvió a ponerse en movimiento.
+
+—La Santa Sofía comprendió que ya no podía ganar la batalla. Su nueva misión consistía en poner a salvo a ambos embajadores.
+
+La reconstrucción avanzó varios segundos más.
+
+—Fue entonces cuando aparecieron los primeros indicios de una red de amortiguación.
+
+—¿Están seguros? —preguntó Cho.
+
+—No completamente.
+
+—Pero todas las evidencias apuntan en la misma dirección.
+
+La imagen volvió a detenerse.
+
+—Los intentos de tránsito colapsaron.
+
+—Las rutas de escape convencionales quedaron bloqueadas.
+
+—Y la Santa Sofía se encontró sin una salida segura.
+
+—Entonces eligieron la Confluencia.
+
+—Sí. Y fue una decisión deliberada.
+
+—Perdón, debo preguntar. ¿Por qué no enviaron naves de guerra para repeler el ataque? —Helena quería confirmar una sospecha.
+
+—Como les dije, el ataque fue sospechosamente coordinado, las naves hostiles estaban ocultas y las emboscaron en un momento preciso. Diecisiete minutos duró la batalla, dos minutos más y el apoyo llegó, ya no había nada. Los hostiles se habían retirado. Solamente rescatamos a la Ojos de Ohmán a la deriva.
+
+—¿Tenían información de inteligencia?
+
+La pregunta de Helena quedó suspendida sobre la mesa. Los representantes narimis intercambiaron breves miradas. Fue el militar quien respondió.
+
+—Ésa es actualmente nuestra principal hipótesis.
+
+—¿Una filtración? —preguntó la almirante.
+
+—O una vigilancia prolongada.
+
+El militar hizo un gesto y la proyección mostró la posición inicial de todas las naves.
+
+—Los agresores conocían el momento exacto del encuentro, la composición de la escolta y las rutas previstas. Y aguardaron en una posición desde la que podían interceptar a ambas delegaciones en forma secuencial.
+
+Cho observó la reconstrucción.
+
+—Demasiadas coincidencias.
+
+—Nosotros opinamos lo mismo.
+
+—¿Averiguaron algo de la memoria de la Ojos de Ohmán?
+
+—Transpondedores apagados, firmas de energía bucaneras.
+
+—¿Piratas?
+
+—O eso creen que creamos.
+
+—¿Y los campos de amortiguación? No son una tecnología ampliamente disponible.
+
+—No es narimi, ni sagitariana, eso lo podemos confirmar. Pero la información recolectada no nos permite establecer su origen.
+
+El silencio regresó a la sala. Helena esperaba que continuaran hablando sobre espías. Sobre infiltraciones. Sobre fallos de seguridad. Sin embargo, uno de los representantes religiosos tomó la palabra.
+
+—Y aun así no es esa la cuestión más preocupante.
+
+Varias expresiones se endurecieron. El anciano continuó.
+
+—Lo verdaderamente preocupante fue la decisión tomada después.
+
+Cho ya sabía hacia dónde se dirigía la conversación.
+
+—Entraron en la Confluencia.
+
+—Sí.
+
+La voz ya no contenía tristeza. Solo desaprobación.
+
+—Debieron rendirse a su destino.
+
+La frase provocó una reacción inmediata. Yulia levantó la vista. La almirante frunció el ceño. Incluso Helena tardó unos segundos en asegurarse de haber entendido correctamente.
+
+—¿Perdón? —preguntó Cho.
+
+El anciano no retrocedió.
+
+—La Confluencia existe para recordarnos que algunas decisiones poseen consecuencias.
+
+—¿Está diciendo que debieron dejarse morir?
+
+—Estoy diciendo que eligieron algo peor.
+
+La temperatura de la sala pareció descender. Otro representante intervino. Más joven. Más prudente.
+
+—No todos compartimos esa opinión.
+
+Aquello produjo la primera fractura visible entre los narimis. Pequeña, pero imposible de ignorar.
+
+—Entrar en la Confluencia fue un error —insistió el anciano—. Un error comprensible. Un error humano. Pero un error.
+
+—Era una nave diplomática bajo ataque —replicó la almirante.
+
+—Era una nave diplomática que eligió la Corrupción antes que la muerte.
+
+—No eligió la Corrupción.
+
+Fue Cho quien habló.
+
+—Eligió sobrevivir.
+
+Varios representantes narimis parecieron incómodos. Otros parecieron molestos. Uno de ellos respondió:
+
+—No siempre existe una diferencia.
+
+Ahora fue Helena quien intervino.
+
+—Entonces ¿para qué estamos aquí?
+
+Nadie respondió inmediatamente.
+
+—Si creen que ya están perdidos. Si creen que la Confluencia inevitablemente los corromperá. Si creen que hubieran debido morir.
+
+Miró a la mesa.
+
+—¿Por qué aceptar esta expedición?
+
+La pregunta golpeó un punto sensible. Mucho más sensible que cualquier discusión sobre táctica o inteligencia. El religioso guardó silencio. Finalmente respondió otro representante.
+
+—Porque tenemos una deuda con la Alianza Sagitario, y no estamos seguros de como pagarla.
+
+Aquella respuesta provocó nuevas miradas.
+
+—Creemos que cometieron un error —continuó—. Pero siguen siendo personas.
+
+»Y los tripulantes de la Santa Sofía siguen siendo responsabilidad de la Alianza.
+
+—¿Y el embajador Virgilio?
+
+»El embajador Virgilio Aresh conocía las consecuencias.
+
+El anciano religioso no pareció satisfecho. Pero tampoco lo contradijo. Helena observó la mesa. Por primera vez comprendió que la discusión no giraba alrededor de una expedición. Ni siquiera alrededor de la Confluencia. Era una discusión mucho más antigua. Una discusión sobre qué debía hacerse cuando la compasión y las convicciones entraban en conflicto. Y sospechó que llevaba siglos desarrollándose dentro de Narimis.
+
+---
+
+La Escuela de Navegación resultó bastante menos misteriosa de lo que Maarten había imaginado. Mucho más silenciosa, también: observatorios, bibliotecas, salas de cálculo, mapas estelares. Enormes cartas tridimensionales suspendidas entre columnas de piedra y metal oscuro. Nada parecía diseñado para impresionar visitantes. Todo parecía diseñado para enseñar, o impedir errores. Un grupo de estudiantes narimis lo observaba desde hacía varios minutos.
+
+Finalmente, uno de ellos reunió suficiente valor para acercarse. Era notablemente más alto que Maarten.
+
+—¿Son de la especie sagitario?
+
+Maarten tardó unos segundos en comprender la pregunta.
+
+—Somos humanos.
+
+El narimi inclinó ligeramente la cabeza.
+
+—Sagitario es una alianza de muchas especies.
+
+—Ah.
+
+El estudiante pareció reflexionar unos segundos.
+
+—¿Viven en el centro de la galaxia?
+
+—En realidad vivimos en uno de los brazos espirales exteriores.
+
+—¿Cuál?
+
+—La Tierra.
+
+El estudiante abrió ligeramente los ojos. Otros dos se acercaron.
+
+—Deben ser una especie muy poderosa.
+
+Maarten soltó una risa.
+
+—No, ni tanto.
+
+—¿Influyentes, entonces?
+
+—Tampoco especialmente.
+
+El estudiante parecía cada vez más confundido.
+
+—Pero están por todas partes.
+
+—Tenemos contacto con muchas especies.
+
+La respuesta provocó algunas sonrisas.
+
+—He escuchado un dicho sobre los humanos.
+
+—Eso nunca termina bien.
+
+Los estudiantes intercambiaron miradas.
+
+—Dicen que si un lugar aparece en un mapa, tarde o temprano aparecerá un humano.
+
+Maarten terminó riéndose.
+
+—Sí.
+
+—Ese lo conozco.
+
+—¿Es cierto?
+
+—Bastante.
+
+—¿Por qué?
+
+Maarten observó las enormes cartas estelares suspendidas sobre el salón.
+
+—Somos curiosos.
+
+—¿Nada más?
+
+—Nos gusta explorar, aprender.
+
+El grupo pareció aceptar aquella explicación. Aunque no parecía satisfacerlos. Uno de los instructores se acercó entonces. Sin ceremonias. Proyectó una sección de la Confluencia sobre una mesa.
+
+La imagen estaba llena de regiones sin cartografiar. Vacíos. Rutas incompletas. Zonas marcadas con advertencias.
+
+—Este es su problema —dijo.
+
+Maarten observó el mapa.
+
+—No sabemos dónde buscar.
+
+—No.
+
+El instructor amplió varios sectores.
+
+—Y nosotros tampoco.
+
+Durante unos segundos examinó las proyecciones. Había demasiados caminos. Demasiadas posibilidades. Demasiado espacio.
+
+—Entonces, ¿por dónde empezamos?
+
+El instructor narimi estudió el mapa unos instantes. Finalmente respondió:
+
+—Esa es precisamente la pregunta que nadie ha conseguido responder todavía.
+
+El instructor amplió una región de la Confluencia. Maarten estudió las rutas proyectadas. No eran realmente rutas. Eran posibilidades. Líneas calculadas a partir de testimonios, registros incompletos y expediciones desaparecidas.
+
+—Entonces no saben dónde buscar.
+
+—No.
+
+—¿Y por dónde empezarían?
+
+El narimi observó la proyección unos instantes.
+
+—Yo no empezaría.
+
+Algunos estudiantes soltaron una breve risa. Maarten sonrió.
+
+—Pregunté en serio.
+
+—Yo también.
+
+La respuesta llegó sin humor. El instructor redujo la escala del mapa. La inmensidad de la Confluencia volvió a ocupar la mesa.
+
+—Su embajador podría estar en cualquier lugar. O en ninguno, no hay una ruta, ni un destino.
+
+—Ni siquiera poseen un indicio fiable de hacia dónde se dirigía la nave.
+
+Maarten observó el vacío cartográfico.
+
+—Aun así vamos a intentarlo.
+
+El instructor asintió lentamente. Como quien confirma algo inevitable.
+
+—Por supuesto.
+
+—¿Entonces qué recomienda?
+
+El narimi permaneció unos segundos en silencio.
+
+—Que no vayan.
+
+La sala quedó inmóvil. No había hostilidad en su voz. Ni desprecio. Tampoco fanatismo. Si una convicción serena.
+
+—Pero van a ir igualmente.
+
+—Sí, es lo más probablemente.
+
+El instructor señaló las estrellas suspendidas sobre la mesa.
+
+—Por eso los humanos aparecen en todos los mapas.
+
+Maarten soltó una carcajada.
+
+—Y yo que pensaba que eso era un cumplido.
+
+—No lo era.
+
+Y por primera vez desde que había llegado a la Escuela de Navegación, Maarten no estuvo completamente seguro de que el narimi estuviera bromeando.
+
+---
+
+La sala de situación estaba mucho más tranquila que durante la reunión en Narimis. La expedición avanza rumbo al sector de salto. Afuera, visibles en los sensores tácticos, continuaban las escoltas narimis. Ocho naves. Las mismas que los habían acompañado desde su partida. Cho observó las señales luminosas.
+
+—Llevamos cinco días con ellos.
+
+Nadie respondió. Finalmente fue Varela.
+
+—Y ninguno intentó sabotearnos.
+
+—Una forma optimista de verlo.
+
+—Intento mejorar.
+
+Cho señaló los contactos.
+
+—¿Confiarán más en nosotros? Ya no son doce.
+
+Helena soltó una breve risa.
+
+—No.
+
+Varias miradas se dirigieron hacia ella.
+
+—¿Tan segura estás?
+
+—Sí.
+
+Se acomodó en la silla.
+
+—No creo que el problema sea la confianza.
+
+—¿Entonces?
+
+Helena reflexionó unos segundos.
+
+—Creo que están convencidos de que vamos a cometer un error.
+
+—Pero nos ayudan igualmente.
+
+—Precisamente.
+
+La antropóloga observó el mapa táctico.
+
+—Eso es lo interesante.
+
+La sala permaneció en silencio.
+
+—Los narimis que conocimos no parecían discutir sobre si la Confluencia es peligrosa.
+
+—Porque todos creen que lo es.
+
+Cho asintió. Esa también había sido su impresión.
+
+—Lo que discutían era algo distinto.
+
+Yulia levantó la vista.
+
+—¿Qué cosa?
+
+—Qué hacer cuando alguien decide entrar igualmente.
+
+Nadie respondió. La psicóloga apoyó los brazos sobre la mesa.
+
+—Eso explicaría muchas cosas.
+
+—¿Como cuáles?
+
+—Como la reacción al embajador Aresh.
+
+Yulia observó a los presentes.
+
+—No parecían preguntarse si seguía vivo.
+
+—Se preguntaban si debía ser rescatado.
+
+—Algunos, otros pensaban que ya no quedaba nada por rescatar.
+
+La sala quedó en silencio unos segundos.
+
+Aquello era incómodo porque todos sabían que tenía algo de verdad.
+
+—¿Y vos qué pensás? —preguntó Cho.
+
+Yulia se tomó su tiempo antes de responder.
+
+—Pienso que escuchamos muchos relatos. Vhakar. La Corrupción. La Peste. Los monstruos.
+
+Miró a Helena.
+
+—Pero también escuchamos testimonios.
+
+—Casos clínicos.
+
+—Cambios de personalidad.
+
+—Pérdida de identidad.
+
+—Personas que afirmaban escuchar voces.
+
+La psicóloga se encogió de hombros.
+
+—Hay mucho de superstición. Pero creo que no todo es superstición.
+
+Aquella respuesta pareció satisfacer a todos y a nadie al mismo tiempo. Cho volvió la vista hacia la pantalla táctica. Las ocho naves narimis continuaban allí. Silenciosas. Distantes. Escoltándolos hacia un lugar donde ellos jamás entrarían.
+
+—¿Cuánto falta?
+
+—Siete días para el sector de salto —respondió el oficial de navegación.
+
+Cho asintió. Siete días.
+
+—¿Saben qué es lo más extraño de todo esto?
+
+—¿Qué?
+
+—Que nos dejaron entrar a su academia.
+
+—Que compartieron sus archivos.
+
+—Que siguen escoltándonos.
+
+Observó las ocho señales tácticas.
+
+—Y aun así estoy bastante seguro de que preferirían que nos diéramos la vuelta.
+
+Por primera vez en varios minutos las risas aparecieron alrededor de la mesa. Pequeñas. Pero sinceras. Helena observó la formación narimi una última vez.
+
+—No.
+
+—No quieren que demos la vuelta.
+
+---
+
+En el laboratorio de astrometría seguían intentando convertir los registros de Barbarroja, las cartas de navegación narimis y la escasa información disponible en una ruta de búsqueda razonable. Todavía no la tenían. Lo único que había era una dirección. Y una decisión tomada. Nadie habló durante varios segundos. Finalmente, Maarten rompió el silencio.
+
+—Quizás esto sea lo mejor que podamos hacer.
+
+—Tenemos siete días más.
+
+—Cualquier conjetura es igual de válida que las demás.
+
+Al día siguiente los navegantes, encabezados por Maarten siguen revisando la ruta
+
+—¿Encontraste algo?
+
+Maarten tardó un momento en responder.
+
+—Anoche tuve un sueño.
+
+El silencio se hizo inmediato.
+
+—Maravilloso —murmuró alguien—. Hemos llegado a la fase mística de la navegación.
+
+Algunas risas recorrieron el laboratorio. Maarten no sonrió.
+
+—Sé cómo suena.
+
+Señaló una región concreta del mapa.
+
+—Pero no puedo dejar de pensar en este sector.
+
+—¿Por qué?
+
+—No sé. Simplemente se siente correcto.
+
+Nadie respondió. Aquella no era una explicación. Y todos lo sabían.
+
+—¿Qué soñaste exactamente? —preguntó otro navegante.
+
+Maarten observó el mapa unos segundos.
+
+—No lo recuerdo bien.
+
+Y era verdad. Recordaba estrellas, algunas distancias, sombras. Una sensación de familiaridad imposible. Pero no el sueño.
+
+—Olvídenlo.
+
+Volvió a trabajar sobre las cartas.
+
+—Probablemente sea cansancio.
+
+Nadie insistió.
+
+Y, sin embargo, la marca permaneció donde él la había colocado.
+
+---
+
+—Capitán, diez minutos hasta el sector de salto.
+
+Cho levantó la vista de la pantalla táctica. El puente estaba más silencioso de lo habitual. Las ocho naves narimis seguían allí. Doce días acompañándolos, observándolos sin apartarse de la formación de la expedición. El oficial de navegación continuó:
+
+—La escolta informa que mantendrá posición hasta completar nuestra secuencia de transición.
+
+Cho asintió. Era exactamente lo acordado. Los narimis los acompañarían hasta el último momento. Pero no más allá. Helena observó la pantalla. Pequeños puntos luminosos. Nada más. Sin embargo, aquellos puntos representaban una de las conversaciones más incómodas de toda su carrera.
+
+—¿Nos dirán que regresemos?
+
+—No, no quieres que regresemos.
+
+Todos la miraron.
+
+—Entonces, ¿qué quieren? —preguntó Cho.
+
+La antropóloga tardó unos segundos en responder.
+
+—Quieren tener razón.
+
+Y nadie en la sala estuvo completamente seguro de que estuviera equivocada

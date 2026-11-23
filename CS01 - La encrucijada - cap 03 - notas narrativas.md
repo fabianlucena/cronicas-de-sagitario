@@ -68,7 +68,7 @@ Se trata de una advertencia.
 
 ---
 
-## Primera impresión de Narimis
+### Primera impresión de Narimis
 
 Los narimis impresionan físicamente.
 
@@ -94,7 +94,7 @@ Nunca bienvenidos.
 
 ---
 
-## La recepción formal
+### La recepción formal
 
 La ceremonia ocurre en un complejo religioso-administrativo.
 
@@ -124,12 +124,12 @@ La magnificencia funciona como una forma de poder.
 El mensaje implícito:
 
 > Narimis existía antes de ustedes.
-> 
+>
 > Narimis existirá después de ustedes.
 
 ---
 
-## Discurso del representante religioso
+### Discurso del representante religioso
 
 No debe sonar amable.
 
@@ -142,9 +142,9 @@ Irrefutable.
 Algo como:
 
 > Toda desaparición merece ser esclarecida.
-> 
+>
 > Toda autoridad implica responsabilidad.
-> 
+>
 > Los Herederos de Ohmán no abandonan sus obligaciones.
 
 La motivación real no es empatía.
@@ -161,9 +161,9 @@ Porque no hacerlo equivaldría a admitir culpabilidad.
 
 ---
 
-# La negociación
+## La negociación
 
-## Escena central del capítulo
+### Escena central del capítulo
 
 Participan:
 
@@ -182,7 +182,7 @@ Aparece la política real.
 
 ---
 
-## La verdadera razón de la colaboración
+### La verdadera razón de la colaboración
 
 Los narimis explican que permitirán la investigación.
 
@@ -204,7 +204,7 @@ Pero numerosos representantes consideran que es un error.
 
 ---
 
-## La discusión sobre la Confluencia
+### La discusión sobre la Confluencia
 
 Aquí aparece el verdadero conflicto.
 
@@ -218,7 +218,7 @@ Están debatiendo sobre una interpretación completamente distinta de la realida
 
 ---
 
-## Vhakar entra en escena
+### Vhakar entra en escena
 
 Aquí debe aparecer por primera vez.
 
@@ -235,7 +235,7 @@ Los representantes más conservadores utilizan expresiones como:
 
 ---
 
-## Lo que afirman los narimis
+### Lo que afirman los narimis
 
 No hablan de monstruos físicos.
 
@@ -265,34 +265,34 @@ Ejemplos:
 
 ---
 
-## El argumento narimi más inquietante
+### El argumento narimi más inquietante
 
 Un representante podría decir:
 
 > La corrupción rara vez comienza como una desgracia.
-> 
+>
 > Comienza como una mejora.
 
 Silencio.
 
 > Primero ofrece conocimiento.
-> 
+>
 > Después ofrece comprensión.
-> 
+>
 > Después ofrece poder.
-> 
+>
 > Finalmente, te convence de entregar aquello que te convertía en ti mismo.
 
 ---
 
-## Vhakar como antagonista conceptual
+### Vhakar como antagonista conceptual
 
 Otro representante expone la doctrina tradicional:
 
 > Vhakar prometió libertad.
-> 
+>
 > Ofreció conocimiento.
-> 
+>
 > Robó identidades.
 
 Para los narimis el problema no es morir.
@@ -303,7 +303,7 @@ Porque la pérdida del yo es una forma de muerte.
 
 ---
 
-## Helena
+### Helena
 
 Helena es probablemente la única que toma seriamente los argumentos.
 
@@ -323,9 +323,9 @@ Y nadie parece estar inventando nada.
 
 ---
 
-# Concesión narimi
+## Concesión narimi
 
-## Escuela de Navegación
+### Escuela de Navegación
 
 Como parte del acuerdo los navegantes de la expedición reciben acceso excepcional a la academia de navegación.
 
@@ -339,7 +339,7 @@ Que comprendan por qué tantas generaciones han evitado la Confluencia.
 
 ---
 
-# Investigación del ataque
+## Investigación del ataque
 
 Mientras ocurren las negociaciones:
 
@@ -354,11 +354,11 @@ Nada encaja completamente.
 
 Pero una conclusión emerge:
 
-La Santa Sofia realmente se dirigió hacia la Confluencia.
+La Santa Sofía realmente se dirigió hacia la Confluencia.
 
 ---
 
-# Decisión
+## Decisión
 
 El hallazgo elimina las últimas dudas.
 
@@ -372,7 +372,7 @@ No existe una ruta alternativa.
 
 ---
 
-# Cruce del umbral
+## Cruce del umbral
 
 La escolta narimi acompaña a la expedición hasta el límite autorizado.
 
@@ -386,19 +386,19 @@ Para ellos existe una frontera que jamás debería cruzarse.
 
 ---
 
-## Última advertencia
+### Última advertencia
 
 Un representante podría pronunciar:
 
 > Todas las generaciones creen que serán la excepción.
-> 
+>
 > Todas creen que regresarán más sabias.
-> 
+>
 > Eso es precisamente lo que promete la Voz de Vhakar.
 
 ---
 
-# Final del capítulo
+## Final del capítulo
 
 La flotilla entra.
 
@@ -431,13 +431,13 @@ Y la Alejandro desaparece en la Confluencia.
 ### Frases candidatas para el capítulo
 
 > La corrupción rara vez comienza como una desgracia. Comienza como una mejora.
-
+>
 > Vhakar nunca exige obediencia. Primero ofrece respuestas.
-
+>
 > La Confluencia no mata a todos los que entran. Ése es precisamente el problema.
-
+>
 > Algunos regresan más sabios. Algunos regresan más poderosos. Muy pocos regresan siendo los mismos.
-
+>
 > La pérdida del yo es una forma de muerte.
-
+>
 > Toda generación cree que será la excepción.

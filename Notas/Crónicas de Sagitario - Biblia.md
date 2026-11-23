@@ -561,7 +561,7 @@ Como consecuencia, los personajes de la novela rara vez conocen toda la verdad.
 
 Con frecuencia poseen únicamente fragmentos.
 
-### 2. ERA ANTERIOR A OHMAN
+### 2. ERA ANTERIOR A OHMÁN
 
 Los registros históricos de este período son escasos y contradictorios.
 
@@ -582,7 +582,7 @@ Los Custodios del Crepúsculo creen que muchos de estos pueblos mantuvieron cont
 
 La mayoría de los historiadores considera la hipótesis imposible de demostrar.
 
-### 3. LA ERA DE OHMAN
+### 3. LA ERA DE OHMÁN
 
 La existencia histórica de Ohmán nunca ha sido demostrada.
 
@@ -1314,7 +1314,7 @@ Sin embargo existen profundas diferencias respecto de cómo interpretar las ense
 
 La novela gira en gran medida alrededor de esas diferencias.
 
-### 2. OHMAN
+### 2. OHMÁN
 
 #### Figura central
 
@@ -2028,7 +2028,7 @@ Dicen una verdad parcial.
 
 Lo que rara vez explican es el costo.
 
-### 8. OPOSICIÓN FILOSÓFICA A OHMAN
+### 8. OPOSICIÓN FILOSÓFICA A OHMÁN
 
 La filosofía guardiana es incompatible con la enseñanza atribuida a Ohmán.
 
@@ -2641,7 +2641,7 @@ Existe una creencia generalizada en que:
 
 Los Escuchas encuentran allí un entorno favorable precisamente porque estos valores forman parte del núcleo cultural sagitariano.
 
-### 7. LOS HEREDEROS DE OHMAN
+### 7. LOS HEREDEROS DE OHMÁN
 
 #### Visión General
 

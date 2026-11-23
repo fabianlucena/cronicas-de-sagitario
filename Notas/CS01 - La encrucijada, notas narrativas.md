@@ -516,7 +516,7 @@ Varela tardó unos segundos en comprender.
 
 —Usted trabajaba para la nave.
 
-—Eso suena sospechosamente romántico para un capitán.
+—Eso suena sospechosamente rOhmántico para un capitán.
 
 —Lo sé.
 

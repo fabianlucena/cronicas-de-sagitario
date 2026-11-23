@@ -218,7 +218,7 @@ Y sucede.
 
 ### Capítulo V - Llegaron demasiado tarde
 
-La [CS01 - La encrucijada.md](https://onedrive.live.com/?cid=6F51328D8D7B2F60&id=6F51328D8D7B2F60!sa126669deef447d1b861792eb1e92db7&EntityRepresentationId=12395088-c915-465f-bf8f-d12770c8dafd) regresa de la Confluencia y recibe una llamada de auxilio. [[onedrive.live.com]](https://onedrive.live.com/?cid=6F51328D8D7B2F60&id=6F51328D8D7B2F60!sa126669deef447d1b861792eb1e92db7), [[onedrive.live.com]](https://onedrive.live.com/?cid=6F51328D8D7B2F60&id=6F51328D8D7B2F60!s61f94bc6bea24f8a8ac2083bdbbd936a)
+La CS01 - La encrucijada.md regresa de la Confluencia y recibe una llamada de auxilio.
 
 Cuando llegan al sistema ya no hay guerra.
 
@@ -250,7 +250,7 @@ La guerra terminó porque uno de los bandos dejó de existir.
 
 ### Capítulo VI - Los supervivientes
 
-La Santa Sofia rescata refugiados.
+La Santa Sofía rescata refugiados.
 
 Miles sobreviven.
 
@@ -268,7 +268,7 @@ Personal de estaciones orbitales.
 
 Gente que una semana antes pensaba regresar a casa.
 
-Ahora ya no tiene casa. [[onedrive.live.com]](https://onedrive.live.com/?cid=6F51328D8D7B2F60&id=6F51328D8D7B2F60!s61f94bc6bea24f8a8ac2083bdbbd936a), [[onedrive.live.com]](https://onedrive.live.com/?cid=6F51328D8D7B2F60&id=6F51328D8D7B2F60!sa126669deef447d1b861792eb1e92db7)
+Ahora ya no tiene casa.
 
 Y aquí aparece la escena que recordará todo el libro.
 

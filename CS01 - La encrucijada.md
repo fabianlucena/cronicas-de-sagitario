@@ -7,7 +7,7 @@
 
 > A quien pueda escucharnos, requerimos ayuda inmediata.
 >
-> Ésta es la fragata diplomática Santa Sofia.
+> Ésta es la fragata diplomática Santa Sofía.
 >
 > Estamos bajo ataque.
 >
@@ -611,7 +611,7 @@ Varela levantó la vista.
 
 Cho observó la grabación de la transmisión de auxilio proyectada sobre la mesa.
 
-—Si la Santa Sofia tenía razón... —señaló la frase:
+—Si la Santa Sofía tenía razón... —señaló la frase:
 
 > Han desplegado una red de campos de amortiguación.
 
@@ -3525,4 +3525,3 @@ Frente a ellos brillaba una estrella inmensa. Azul. Dominando el espacio circund
 Y, más allá de él, la ruta hacia la Confluencia.
 
 ---
-
