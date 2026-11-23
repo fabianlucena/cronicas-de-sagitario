@@ -1,23 +1,24 @@
 # Personajes de Por lo que decidas
 
-| Personaje            | Rol                        | Facción        | Grado                | Tema        |
-| -------------------- | -------------------------- | -------------- | -------------------- | ----------- |
-| Helena Arce          | Antropóloga, protagonista  | Sagitario      |                      | Comprender  |
-| Amina Rahal          | Almirante, diplomática     | Sagitario      | Almirante            |             |
-| Jun Cho              | Capitan                    | Sagitario      | Comodoro             |             |
-| Varela               | Jefe de Ingenieros         | Sagitario      | Mayor                |             |
-| Dra. Meera Patel     | Doctora en jefe de la nave | Sagitario      | Comandante           |             |
-| Maarten van der Meer | Navegante                  | Sagitario      | Capitán de corbeta   |             |
-| Dr. Takoda Sinclair  | Xenobiólogo                | Humano         |                      |             |
-| Dra. Yulia Melnyk    | Psicóloga clínica          | Humana         |                      |             |
-| Pieter Malan         | Primer oficial             | Sagitario      | Comandante           |             |
-| Samuel Lewinski      | Jefe de seguridad          | Sagitario      | Teniente Comandante. |             |
-| Virglio Aresh        | Embajador Narimi           | Narimis        |                      | Conciliar   |
-| Custodio             |                            | Custodios      |                      | Recordar    |
-| Purificador          |                            | Purificadores  |                      | Proteger    |
-| Agente de la Orden   |                            | Noveno Verso   |                      | Controlar   |
-| Escucha              |                            | Escuchas       |                      | Escuchar    |
-| Thzari               | Madre de los Mundos        | Mundos Gemelos |                      | Sufrimiento |
+| Personaje               | Rol                           | Facción        | Grado                | Tema        |
+| ----------------------- | ----------------------------- | -------------- | -------------------- | ----------- |
+| Helena Arce             | Antropóloga, protagonista     | Sagitario      |                      | Comprender  |
+| Amina Rahal             | Almirante, diplomática        | Sagitario      | Almirante            |             |
+| Jun Cho                 | Capitan                       | Sagitario      | Comodoro             |             |
+| Varela                  | Jefe de Ingenieros            | Sagitario      | Mayor                |             |
+| Dra. Meera Patel        | Doctora en jefe de la nave    | Sagitario      | Comandante           |             |
+| Maarten van der Meer    | Navegante                     | Sagitario      | Capitán de corbeta   |             |
+| Dr. Takoda Sinclair     | Xenobiólogo                   | Humano         |                      |             |
+| Dra. Yulia Melnyk       | Psicóloga clínica             | Humana         |                      |             |
+| Pieter Malan            | Primer oficial                | Sagitario      | Comandante           |             |
+| Samuel Lewinski         | Jefe de seguridad             | Sagitario      | Teniente Comandante. |             |
+| Embajador Adrien Moreau | Embajador sagitariano perdido |                |                      |             |
+| Virglio Aresh           | Embajador Narimi              | Narimis        |                      | Conciliar   |
+| Custodio                |                               | Custodios      |                      | Recordar    |
+| Purificador             |                               | Purificadores  |                      | Proteger    |
+| Agente de la Orden      |                               | Noveno Verso   |                      | Controlar   |
+| Escucha                 |                               | Escuchas       |                      | Escuchar    |
+| Thzari                  | Madre de los Mundos           | Mundos Gemelos |                      | Sufrimiento |
 
 ## Grados militares
 
