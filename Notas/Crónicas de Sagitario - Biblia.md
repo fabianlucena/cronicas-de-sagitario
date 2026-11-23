@@ -87,7 +87,7 @@ La tradición sagitariana más humanista sostiene que crear una nueva vida impli
 
 ## 3. FRASES FUNDACIONALES
 
-Atribuidas a Ohman:
+Atribuidas a Ohmán:
 
 > Yo soy.
 --
@@ -135,7 +135,7 @@ La historia ocurre en una galaxia colonizada por múltiples civilizaciones inter
 Las dos potencias principales son:
 
 - Alianza Sagitario
-- Herederos de Ohman (Narimis)
+- Herederos de Ohmán (Narimis)
 
 Existen numerosos estados menores, rutas comerciales independientes y territorios disputados.
 
@@ -186,6 +186,8 @@ No hay guerra abierta.
 No hay paz.
 
 Las escaramuzas fronterizas son frecuentes.
+
+Los narimis son más altos que los humanos más de 1,9 m llegando hasta los 2,5 m. Piel algo azulada, boca pequeña frente amplia hacia las sienes, poco cabello sin cejas. Nariz afilada esbelta.
 
 ---
 
@@ -553,7 +555,7 @@ Muchas civilizaciones poseen registros de miles de años.
 
 Ninguna posee registros confiables de millones de años.
 
-Los acontecimientos relacionados con Ohman, los Guardianes y la Confluencia Abisal se encuentran envueltos en capas sucesivas de mitología, religión, censura e interpretación histórica.
+Los acontecimientos relacionados con Ohmán, los Guardianes y la Confluencia Abisal se encuentran envueltos en capas sucesivas de mitología, religión, censura e interpretación histórica.
 
 Como consecuencia, los personajes de la novela rara vez conocen toda la verdad.
 
@@ -582,18 +584,18 @@ La mayoría de los historiadores considera la hipótesis imposible de demostrar.
 
 ### 3. LA ERA DE OHMAN
 
-La existencia histórica de Ohman nunca ha sido demostrada.
+La existencia histórica de Ohmán nunca ha sido demostrada.
 
 Sin embargo, toda la civilización Narimi se encuentra construida alrededor de su figura.
 
 Según la tradición oficial:
 
-- Ohman fue el primer testigo de la Verdad.
-- Ohman recibió la Revelación.
-- Ohman enseñó la responsabilidad moral.
-- Ohman mostró a los pueblos antiguos cómo resistir la corrupción proveniente de la Confluencia.
+- Ohmán fue el primer testigo de la Verdad.
+- Ohmán recibió la Revelación.
+- Ohmán enseñó la responsabilidad moral.
+- Ohmán mostró a los pueblos antiguos cómo resistir la corrupción proveniente de la Confluencia.
 
-Los textos más antiguos atribuyen a Ohman dos frases fundamentales:
+Los textos más antiguos atribuyen a Ohmán dos frases fundamentales:
 
 > Yo soy.
 > Por lo que elijas serás juzgado.
@@ -626,7 +628,7 @@ Gradualmente surgió una cultura basada en:
 
 Con el paso de los siglos, distintos reinos terminaron unificándose bajo una tradición común.
 
-Los Herederos de Ohman nacieron de ese proceso.
+Los Herederos de Ohmán nacieron de ese proceso.
 
 ### 5. PRIMERAS EXPLORACIONES DE LA CONFLUENCIA
 
@@ -1294,7 +1296,7 @@ Por ello sigue siendo una región peligrosa incluso para civilizaciones técnica
 
 ### 1. INTRODUCCIÓN
 
-La religión de Ohman constituye el núcleo cultural de Narimis.
+La religión de Ohmán constituye el núcleo cultural de Narimis.
 
 No es simplemente un sistema de creencias.
 
@@ -1308,7 +1310,7 @@ Es:
 
 La inmensa mayoría de los narimis son creyentes.
 
-Sin embargo existen profundas diferencias respecto de cómo interpretar las enseñanzas de Ohman.
+Sin embargo existen profundas diferencias respecto de cómo interpretar las enseñanzas de Ohmán.
 
 La novela gira en gran medida alrededor de esas diferencias.
 
@@ -1316,7 +1318,7 @@ La novela gira en gran medida alrededor de esas diferencias.
 
 #### Figura central
 
-Ohman es la figura fundacional de la civilización narimi.
+Ohmán es la figura fundacional de la civilización narimi.
 
 Su existencia histórica nunca ha sido demostrada de forma concluyente.
 
@@ -1338,15 +1340,15 @@ Las posiciones más comunes son:
 
 ##### Doctrina oficial
 
-Ohman fue una manifestación divina.
+Ohmán fue una manifestación divina.
 
 ##### Interpretación filosófica
 
-Ohman fue un maestro excepcional.
+Ohmán fue un maestro excepcional.
 
 ##### Interpretación histórica
 
-Ohman fue un personaje real posteriormente mitificado.
+Ohmán fue un personaje real posteriormente mitificado.
 
 ##### Interpretación custodia
 
@@ -1356,7 +1358,7 @@ Sus enseñanzas tienen valor incluso si jamás existió.
 
 ### 3. LOS TEXTOS SAGRADOS
 
-Las enseñanzas de Ohman fueron recopiladas siglos después de su muerte.
+Las enseñanzas de Ohmán fueron recopiladas siglos después de su muerte.
 
 Los textos actuales son resultado de innumerables copias, traducciones e interpretaciones.
 
@@ -1386,7 +1388,7 @@ La Orden del Noveno Verso recibe su nombre precisamente de esta tradición.
 
 #### Frases asociadas
 
-Los fragmentos atribuidos a Ohman más importantes son:
+Los fragmentos atribuidos a Ohmán más importantes son:
 
 > - Yo soy.
 > - Por lo que elijas serás juzgado.
@@ -1423,7 +1425,7 @@ La mayoría de los creyentes entiende la frase:
 
 como una referencia al juicio divino.
 
-La lectura tradicional sostiene que Ohman juzgará a cada individuo según sus actos.
+La lectura tradicional sostiene que Ohmán juzgará a cada individuo según sus actos.
 
 Esta interpretación domina:
 
@@ -1695,7 +1697,7 @@ Se consideran defensores de la civilización.
 
 ### 15. LA PROCREACIÓN
 
-Uno de los aspectos más importantes de la filosofía de Ohman es la valoración de la vida nueva.
+Uno de los aspectos más importantes de la filosofía de Ohmán es la valoración de la vida nueva.
 
 La creación de una nueva conciencia es considerada un acto sagrado.
 
@@ -1710,7 +1712,7 @@ Los narimis rara vez cuestionan este principio.
 
 ### 16. LIBERTAD Y ELECCIÓN
 
-La doctrina de Ohman puede resumirse en una idea fundamental.
+La doctrina de Ohmán puede resumirse en una idea fundamental.
 
 No existe virtud sin elección.
 
@@ -1748,7 +1750,7 @@ La estabilidad justifica el ocultamiento.
 
 La verdad debe preservarse incluso cuando resulta incómoda.
 
-#### Ohman
+#### Ohmán
 
 La libertad implica responsabilidad.
 
@@ -1864,7 +1866,7 @@ Esta evolución lingüística refleja la transición desde una interpretación m
 
 ### 19. CONCLUSIÓN
 
-Toda la disputa religiosa y filosófica de Crónicas de Sagitario puede resumirse en dos frases atribuidas a Ohman:
+Toda la disputa religiosa y filosófica de Crónicas de Sagitario puede resumirse en dos frases atribuidas a Ohmán:
 
 > - Yo soy.
 > - Por lo que elijas serás juzgado.
@@ -2028,19 +2030,19 @@ Lo que rara vez explican es el costo.
 
 ### 8. OPOSICIÓN FILOSÓFICA A OHMAN
 
-La filosofía guardiana es incompatible con la enseñanza atribuida a Ohman.
+La filosofía guardiana es incompatible con la enseñanza atribuida a Ohmán.
 
 Los Guardianes sostienen implícitamente:
 
 > Nosotros.
 
-La enseñanza de Ohman comienza con:
+La enseñanza de Ohmán comienza con:
 
 > Yo soy.
 
 Los Guardianes consideran que la libertad es una falla.
 
-Ohman la considera una condición necesaria de la existencia moral.
+Ohmán la considera una condición necesaria de la existencia moral.
 
 Este conflicto constituye el núcleo ideológico de toda la saga.
 
@@ -2466,7 +2468,7 @@ Están dispuestos a sacrificar la autonomía individual para alcanzar una armon�
 
 La tesis de la saga es que la libertad posee valor incluso cuando genera incertidumbre y sufrimiento.
 
-Por ello la filosofía de Ohman y la filosofía de los Guardianes resultan irreconciliables.
+Por ello la filosofía de Ohmán y la filosofía de los Guardianes resultan irreconciliables.
 
 ### 23. Limitaciones de los Guardianes
 
@@ -2491,7 +2493,7 @@ La posibilidad de que los Guardianes también ignoren respuestas fundamentales.
 Aunque la galaxia contiene cientos de culturas tecnológicas, la historia de *Por lo que elijas* gira principalmente alrededor de dos grandes civilizaciones:
 
 - La Alianza Sagitario.
-- Los Herederos de Ohman (Narimis).
+- Los Herederos de Ohmán (Narimis).
 
 Ambas representan respuestas distintas a los mismos problemas.
 
@@ -2643,7 +2645,7 @@ Los Escuchas encuentran allí un entorno favorable precisamente porque estos val
 
 #### Visión General
 
-Los Herederos de Ohman constituyen una de las civilizaciones más antiguas de la galaxia conocida.
+Los Herederos de Ohmán constituyen una de las civilizaciones más antiguas de la galaxia conocida.
 
 Su estructura política, religiosa e histórica forma una única tradición continua.
 
@@ -2703,7 +2705,7 @@ Las instituciones más importantes son:
 
 - el Alto Clero;
 - la Casa de la Memoria;
-- los Tribunales de Ohman;
+- los Tribunales de Ohmán;
 - el Consejo Imperial.
 
 Existen numerosas tensiones internas entre estos organismos.
@@ -3593,7 +3595,7 @@ Dos graduados pueden discrepar sobre política.
 
 Pero rara vez discrepan sobre:
 
-- la importancia de Ohman;
+- la importancia de Ohmán;
 - la continuidad histórica de Narimis;
 - la amenaza de la Confluencia;
 - el valor de la memoria.
@@ -3759,14 +3761,14 @@ Otras podrían admitir múltiples interpretaciones simultáneamente.
 - ¿La libertad posee valor por las consecuencias que produce?
 - ¿O posee valor simplemente porque permite elegir?
 
-### Ohman
+### Ohmán
 
-- ¿Existió realmente Ohman?
+- ¿Existió realmente Ohmán?
 - ¿Fue un individuo histórico?
 - ¿Fue una figura compuesta por distintas personas?
 - ¿Fue una interpretación posterior de acontecimientos más antiguos?
 - ¿Importa realmente quién fue?
-- ¿Ohman descubrió algo?
+- ¿Ohmán descubrió algo?
 - ¿O simplemente recordó algo que otros habían olvidado?
 
 ### Vhakar

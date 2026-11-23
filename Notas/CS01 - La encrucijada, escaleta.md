@@ -211,11 +211,11 @@ Fin del Acto I.
 
 ### Capítulo 11 - El naufragio
 
-Detectan una nave condenada.
-
-La nave es de peregrinos.
-
-Primer encuentro con ellos.
+- Detectan la nave de peregrinos.
+- Descubren que está condenada, muerte fría
+- Necesitan ayuda.
+- El el primer encuentro con los peregrinos.
+- Se establece el problema.
 
 ---
 
@@ -223,13 +223,84 @@ Primer encuentro con ellos.
 
 Nadie sabe cómo alcanzarla.
 
-El navegante utiliza:
-
-- cartas antiguas;
-- memoria histórica;
-- conocimiento narimi.
-
 Consigue la solución.
+
+- El navegante narimi comprende cómo llegar.
+- Conoce historias inquietantes sobre ellos;
+- Se opone inicialmente.
+- Helena y Cho empiezan a sospechar que oculta algo.
+- parece ocultar información;
+- sabe más sobre la Confluencia que la expedición;
+- no quiere explicar de dónde obtiene ciertos conocimientos.
+- El lector no sabe si se niega por fanatismo o porque realmente existe un peligro.
+- Finalmente acepta guiarlos.
+
+Y aquí está el auténtico acto de bondad:
+
+> "No voy a permitir que mueran porque no comparto sus creencias."
+
+O alguna versión equivalente.
+
+Eso mantiene toda la ambigüedad sobre el personaje:
+
+- sabe demasiado;
+- esconde información;
+- parece incómodo;
+- podría estar manipulándolos;
+
+pero aun así realiza una elección moral correcta.
+
+**El dilema**
+
+La nave peregrina quedó atrapada tras el colapso de un puente.
+
+Un puente no conecta simplemente origen y destino. Es un conjunto de infinitos términos perturbativos compatibles con ambos extremos.
+
+Cuando un puente colapsa, la nave puede emerger en cualquiera de esos estados intermedios.
+
+Los navegantes resumen el fenómeno con una expresión tradicional:
+
+> "Si el puente colapsa, puedes aparecer en cualquier lado."
+
+La nave peregrina emerge cerca de una estrella de neutrones.
+
+La combinación de tensiones gravitatorias, radiación y daños acumulados provoca una cascada de fallos.
+
+Finalmente el núcleo energético de la nave queda inutilizado.
+
+La nave está entrando lentamente en muerte fría.
+
+**La sospecha**
+
+El navegante es el único capaz de reconstruir una posible ruta.
+
+Pero duda.
+
+No porque quiera matar a los peregrinos.
+
+No porque conozca el Árbol.
+
+Sino porque la ruta exige confiar en conocimientos heredados, fragmentarios y difíciles de justificar.
+
+Helena sospecha que oculta información.
+
+Cho sospecha que sabe más de lo que dice.
+
+El lector no sabe si está intentando salvar a los peregrinos o conducir a la expedición a una trampa.
+
+**El rescate del gatito**
+
+Finalmente acepta guiarlos.
+
+No lo hace porque comparta las creencias de los peregrinos.
+
+No lo hace porque confíe en ellos.
+
+Lo hace porque considera inadmisible abandonar a miles de personas a una muerte lenta cuando existe una posibilidad real de alcanzarlas.
+
+Más adelante se descubrirá que nunca fue un traidor.
+
+Pero en este momento debe parecerlo.
 
 ---
 
@@ -242,6 +313,12 @@ Los peregrinos sobreviven.
 La primera sorpresa:
 
 No son monstruos.
+
+- La ruta funciona.
+- Los peregrinos sobreviven.
+- El lector interpreta que quizá el navegante tenía razón en parte y estaba protegiéndolos de algo.
+- O quizá estaba equivocado.
+- La duda permanece.
 
 ---
 

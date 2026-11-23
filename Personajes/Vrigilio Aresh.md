@@ -47,7 +47,7 @@ Combina tres cosas poco habituales:
 
 Por eso entiende simultáneamente:
 
-- la religión de Ohman;
+- la religión de Ohmán;
 - la política narimi;
 - la realidad práctica de la Confluencia.
 

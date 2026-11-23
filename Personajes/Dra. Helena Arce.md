@@ -153,7 +153,7 @@ Sostiene que las religiones son mecanismos culturales para transmitir conocimien
 
 Por esa razón toma muy en serio:
 
-- Ohman;
+- Ohmán;
 - Vhakar;
 - los Custodios;
 - la Casa de la Memoria.

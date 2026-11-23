@@ -194,7 +194,7 @@
 
 ### Narimis
 
-- Se aproxima al colapso. [[d.docs.live.net]](https://d.docs.live.net/6F51328D8D7B2F60/Proyectos/Cr%C3%B3nicas%20de%20Sagitario/Biblia%20del%20Universo/11%20-%20Civilizaciones%20y%20pol%C3%ADtica.md)
+- Se aproxima al colapso.
 
 ---
 
@@ -205,7 +205,7 @@
 - Aparición pública de los Custodios.
 - Primer recuperado.
 - Recuperaciones en cadena.
-- Crisis guardiana. [[d.docs.live.net]](https://d.docs.live.net/6F51328D8D7B2F60/Proyectos/Cr%C3%B3nicas%20de%20Sagitario/Biblia%20del%20Universo/10%20-%20Guardianes%20y%20Murmullo.md)
+- Crisis guardiana.
 
 ### Custodio
 

@@ -62,7 +62,7 @@ Muchos Escuchas afirman que se está utilizando el miedo para justificar restric
 
 Mientras tanto Narimis resiste mejor.
 
-Siglos de tradición, disciplina religiosa, memoria histórica y temor a la Confluencia prepararon a los Herederos de Ohman para una amenaza semejante.
+Siglos de tradición, disciplina religiosa, memoria histórica y temor a la Confluencia prepararon a los Herederos de Ohmán para una amenaza semejante.
 
 Por primera vez en generaciones surge una alianza impensable.
 
