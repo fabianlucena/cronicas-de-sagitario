@@ -50,9 +50,9 @@ No culpa al mundo colonial.
 
 Los culpa a todos.
 
-Se convierte en refugiada del Santa Helena.
+Se convierte en refugiada del Santa Sofia.
 
-La Santa Helena no la transporta.
+La Santa Sofia no la transporta.
 
 La adopta.
 

@@ -250,7 +250,7 @@ La guerra terminó porque uno de los bandos dejó de existir.
 
 ### Capítulo VI - Los supervivientes
 
-La Santa Helena rescata refugiados.
+La Santa Sofia rescata refugiados.
 
 Miles sobreviven.
 

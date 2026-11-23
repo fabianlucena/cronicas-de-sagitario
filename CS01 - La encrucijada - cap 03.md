@@ -397,7 +397,7 @@ Sus ojos se fijaron en Cho.
 
 —¿Por qué están aquí?
 
-—Buscamos a los embajadores Virgilio Aresh, Adrien Moreau y a los supervivientes de la Santa Helena.
+—Buscamos a los embajadores Virgilio Aresh, Adrien Moreau y a los supervivientes de la Santa Sofia.
 
 —No.
 

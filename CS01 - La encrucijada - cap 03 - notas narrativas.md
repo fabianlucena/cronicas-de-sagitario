@@ -347,14 +347,14 @@ Mientras ocurren las negociaciones:
 - se reconstruyen trayectorias;
 - se revisan registros;
 - se comparan datos sagitarianos y narimis.
-- 
+
 Los resultados son inquietantes.
 
 Nada encaja completamente.
 
 Pero una conclusión emerge:
 
-La Santa Helena realmente se dirigió hacia la Confluencia.
+La Santa Sofia realmente se dirigió hacia la Confluencia.
 
 ---
 

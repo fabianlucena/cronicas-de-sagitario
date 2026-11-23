@@ -7,7 +7,7 @@
 
 > A quien pueda escucharnos, requerimos ayuda inmediata.
 >
-> Ésta es la fragata diplomática Santa Helena.
+> Ésta es la fragata diplomática Santa Sofia.
 >
 > Estamos bajo ataque.
 >
@@ -611,7 +611,7 @@ Varela levantó la vista.
 
 Cho observó la grabación de la transmisión de auxilio proyectada sobre la mesa.
 
-—Si la Santa Helena tenía razón... —señaló la frase:
+—Si la Santa Sofia tenía razón... —señaló la frase:
 
 > Han desplegado una red de campos de amortiguación.
 
