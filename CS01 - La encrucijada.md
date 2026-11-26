@@ -1575,7 +1575,7 @@ Los anclajes magnéticos de la Alejandro se cerraron con una vibración apenas p
 
 Los primeros en desembarcar fueron los equipos de seguridad. Después personal logístico. Luego el técnicos. La actividad comenzó inmediatamente. Como si la estación hubiera estado esperando su llegada durante semanas. Y, probablemente, era cierto.
 
-Patel avanzó junto al resto de los oficiales. La compuerta exterior se abrió. Y Novogord la golpeó como una memoria. No era un olor desagradable. Era demasiados olores al mismo tiempo: metal caliente, lubricantes industriales, ozono, comida de calle recién preparada, aire reciclado, alcohol, combustible, especias procedentes de docenas de mundos. Y debajo de todo aquello... Gente. Por uno de los ventanales vio una gran nave de carga con la imagen de un pez. Recordó la oferta. Y sonrió involuntariamente.
+Patel avanzó junto al resto de los oficiales. La compuerta exterior se abrió. Y Novogord la golpeó como una memoria. No era un olor desagradable. Era demasiados olores al mismo tiempo: metal caliente, lubricantes industriales, ozono, comida de calle recién preparada, aire reciclado, alcohol, combustible, especias procedentes de docenas de mundos. Y debajo de todo aquello... Gente. Por uno de los ventanales vio una gran nave de carga con la imagen de una cabeza de pez. Recordó la oferta. Y sonrió involuntariamente.
 
 —¿Siempre huele así? —Pregunto Takoda
 
@@ -1623,7 +1623,7 @@ Y por primera vez desde que se inscribió en la misión, comprendió que ya no h
 
 ---
 
-Capítulo 02 - Novogord
+## Capítulo 02 - Novogord
 
 Takoda observaba el flujo constante de personas que avanzaban en todas direcciones. Mercantes, estibadores, turistas, marineros, técnicos, vendedores ambulantes. Sobre sus cabezas flotaban anuncios holográficos que competían ferozmente por su atención.
 
@@ -3402,7 +3402,7 @@ Cho apoyó una mano sobre el respaldo de su asiento.
 
 La orden recorrió el puente. Fuera de la nave, el muelle comenzó a alejarse lentamente. A través del ventanal observaron cómo la escolta ocupaban sus posiciones alrededor de la formación. Durante unos segundos nadie habló.
 
-Por la ventana frontal del puente todos pudieron ver una agrupación de luces cerca de los muelles. Varias corbetas policiales de la Alianza rodeaban al carguero de transporte con el logotipo de cabeza de pescado. Cho observó la imagen, junto con Varela, Maarten y Takoda. Nadie dijo nada. Nadie parecía dispuesto a formular preguntas cuya respuesta temía.
+Por la ventana frontal del puente todos pudieron ver una agrupación de luces cerca de los muelles. Varias corbetas policiales de la Alianza rodeaban al carguero de transporte con el logotipo de cabeza de pez. Cho observó la imagen, junto con Varela, Maarten y Takoda. Nadie dijo nada. Nadie parecía dispuesto a formular preguntas cuya respuesta temía.
 
 Veinticinco minutos después la Alejandro continuaba alejándose de Novogord. Desde hacía rato que no se veían los muelles. A través del ventanal las balizas de advertencia aparecían en todas direcciones. Miles de pequeños emisores flotando en el vacío con hologramas que mostraban el mensaje, «ZONA DE EXCLUSIÓN DE SALTO» Algunas estaban separadas por apenas unos miles de kilómetros. Otras formaban corredores completos que señalaban los límites de la zona segura.
 
