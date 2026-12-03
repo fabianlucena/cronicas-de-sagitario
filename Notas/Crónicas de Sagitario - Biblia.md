@@ -149,6 +149,44 @@ Las relaciones internacionales están dominadas por equilibrios regionales de po
 
 ### Alianza Sagitario
 
+#### Slogan
+
+> Hacia un destino fraterno gravitamos en solidaridad.
+
+Significado:
+
+- **Político:** la alianza no existe únicamente por tratados o intereses mutuos, sino por la convicción de que sus pueblos avanzan hacia un destino fraterno.
+- **Humano:** expresa fraternidad, cooperación y ayuda mutua entre mundos diferentes.
+- **Tecnológico:** la palabra gravitamos evoca la kenogravedad, la navegación interestelar y las fuerzas que mantienen conectada a la civilización sagitariana.
+- **Astronómico:** la gravedad aparece como metáfora de cohesión, atracción y estabilidad entre sistemas estelares.
+- **Filosófico:** el destino no es individual, sino colectivo; cada mundo contribuye al devenir de todos los demás.
+- **Narrativo:** la solidaridad se presenta como el valor fundacional de la Alianza. Precisamente por ello, su pérdida constituye una de las mayores amenazas a su existencia.
+
+Utilizada en documentos oficiales, edificios gubernamentales, embajadas, academias y monumentos.
+
+> **Alianza Sagitario**
+> *Hacia un destino fraterno gravitamos en solidaridad.*
+
+##### Forma compacta
+
+Utilizada en insignias, monedas, sellos oficiales y espacios reducidos.
+
+> **Fraternidad y solidaridad.**
+
+##### Forma exploratoria
+
+Utilizada por flotas científicas, colonizadoras y de exploración profunda.
+
+> Lo desconocido nos llama
+
+##### Forma militar
+
+Utilizada por la Armada de la Alianza, fuerzas de defensa y cuerpos expedicionarios.
+
+> Por el destino fraterno.
+
+#### Descripción
+
 La Alianza Sagitario nació a partir de iniciativas humanas de exploración y cooperación interestelar al conocer otras especies. Ha evolucionado para convertirse en una civilización multinodal formada por cientos de especies y culturas autónomas.
 
 Los humanos no son los más numerosos, ni los más influyentes, ni los más poderosos, ni los más tecnológicos.
