@@ -1951,7 +1951,41 @@ Takoda sonrió.
 
 —No era un cumplido.
 
-—Lo imaginé.
+—¿No?
+
+—Y ese lema.
+
+—¿Qué con el lema?
+
+El kallamita aclaró la garganta teatralmente.
+
+—«Hacia un destino fraterno gravitamos en solidaridad».
+
+La mesa entera estalló en carcajadas.
+
+—¿Lo ven? Ninguna especie que no esté enamorada de sí misma escribe algo así.
+
+»Demasiadas sílabas, para decir que son amigos. Nadie habla así, parece que perdieron una apuesta.
+
+—¿Apuesta?
+
+—Cinco políticos en una sala. El último que dejara de añadir palabras ganaba.
+
+—A mí me parece un buen lema —dijo Takoda.
+
+—Claro que sí. Porque son sagitarianos.
+
+»Destino fraterno.
+
+»Solidaridad.
+
+»Gravitamos.
+
+»Cada palabra más sagitariana que la anterior.
+
+»Dos estrellas, una nebulosa y una revelación espiritual para completar el recorrido.
+
+—Tiene un significado histórico.
 
 —Y encima se llaman Sagitario.
 
@@ -1975,7 +2009,7 @@ Uno de los kallamitas observó al grupo unos segundos antes de negar con la cabe
 
 »Cuando una especie sensata encuentra algo desconocido, lo estudia desde lejos.
 
-—Pero si sos humano se rellenan formularios y se compran pasajes.
+—Pero si eres humano se rellenan formularios y compran pasajes.
 
 —Para nosotros eso tiene lógica.
 

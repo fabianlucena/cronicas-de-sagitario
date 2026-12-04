@@ -149,7 +149,7 @@ Las relaciones internacionales están dominadas por equilibrios regionales de po
 
 ### Alianza Sagitario
 
-#### Slogan
+#### Lema
 
 > Hacia un destino fraterno gravitamos en solidaridad.
 
