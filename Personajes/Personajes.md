@@ -19,6 +19,7 @@
 | Agente de la Orden      |                               | Noveno Verso   |                      | Controlar   |
 | Escucha                 |                               | Escuchas       |                      | Escuchar    |
 | Thzari                  | Madre de los Mundos           | Mundos Gemelos |                      | Sufrimiento |
+| Cofradía de las Raíces  |                               |                |                      |             |
 
 ## Grados militares
 

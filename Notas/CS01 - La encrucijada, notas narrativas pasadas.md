@@ -1,4 +1,94 @@
-# CS01 - Capítulo 03 - Rumbo al abismo
+# CS01 - La encrucijada - Notas narrativas
+
+---
+
+## Resumen
+
+La historia narra desde el ataque a los embajadores, su búsqueda y rescate en la Confluencia Abisal hasta la salida de la Confluencia, cuando descubren que la Galaxia está colapsando.
+
+En la Confluencia entran en contacto con Los Peregrinos y conocen a los Guardianes, cuyo vocero es el Anciano.
+
+---
+
+## Diálogos canónicos
+
+### Final del capítulo 02
+
+—Informe final antes de partida —dijo Cho.
+
+El oficial de logística consultó su terminal.
+
+—Combustible completo.
+
+—Munición completa.
+
+—Suministros médicos completos.
+
+—Laboratorios abastecidos.
+
+—Equipamiento científico embarcado.
+
+—Campos amortiguadores verificados.
+
+—Tripulación completa.
+
+Hizo una pausa.
+
+—Y también las cuatro toneladas de pescado.
+
+Takoda levantó la vista.
+
+—¿Qué?
+
+—Las cuatro toneladas de pescado.
+
+—¿Compramos el pescado?
+
+—Al parecer sí.
+
+Patel giró lentamente la cabeza hacia Varela.
+
+—Por favor dime que no fue idea tuya.
+
+—Ni siquiera me gusta el pescado.
+
+—Entonces, ¿por qué tenemos cuatro toneladas?
+
+Varela señaló a Maarten.
+
+—Yo supuse que había sido él.
+
+—¿Por qué yo? —preguntó el navegante.
+
+—Porque siempre pareces culpable de algo.
+
+—Es una observación injusta.
+
+—¿Compramos cuatro toneladas de pescado?
+
+—Quizás.
+
+—Eso no es una respuesta.
+
+—Entonces sí.
+
+Takoda apoyó ambas manos sobre la mesa.
+
+—Estamos a punto de internarnos en la región más peligrosa de la galaxia.
+
+—Correcto —dijo Cho.
+
+—Y transportamos cuatro toneladas de pescado.
+
+—También correcto.
+
+Takoda permaneció unos segundos en silencio.
+
+—De verdad empiezo a entender cómo funciona esta expedición.
+
+---
+
+## Capítulo 03 - Rumbo al abismo
 
 ## Notas de estructura (borrador de trabajo)
 
@@ -23,7 +113,7 @@ Y el final es la orden de entrada a la Confluencia
 
 ---
 
-## Función del capítulo
+### Función del capítulo
 
 Este capítulo cumple tres objetivos:
 
@@ -39,9 +129,9 @@ Son una civilización orgullosa, antigua, profundamente desconfiada de los extra
 
 ---
 
-## Apertura
+### Apertura
 
-### Llegada al espacio narimi
+#### Llegada al espacio narimi
 
 La expedición cruza la frontera.
 
