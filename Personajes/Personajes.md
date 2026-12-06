@@ -31,7 +31,7 @@
   1. Mayor
   2. Teniente Comandante
   3. Comandante
-- Mando de flotilla
+- Mando de flota
   1. Capitán
   2. Comodoro
 - Ato mando

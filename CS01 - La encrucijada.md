@@ -1459,7 +1459,7 @@ Como si aquello lo explicara todo. Los pequeños drones comerciales parecieron c
 
 Un último dron, con su holograma rotatorio, intentó mantener posición junto a la Alejandro. La Magallanes modificó ligeramente el rumbo. Sólo unos grados. El dron reconsideró inmediatamente todas las decisiones que lo habían llevado hasta allí. Y desapareció en dirección contraria.
 
-Ahora sí. Las dos fragatas ocuparon los flancos. Las tres corbetas avanzaron por delante. La Alejandro quedó en el centro. El puente recuperó el silencio. Pero ya no era el mismo silencio. La expedición había dejado de ser una orden. Había dejado de ser una lista de nombres. Por primera vez parecía una flotilla. Y hacia el frente, creciendo lentamente contra la luz rojiza de la enana, aguardaba Novogord.
+Ahora sí. Las dos fragatas ocuparon los flancos. Las tres corbetas avanzaron por delante. La Alejandro quedó en el centro. El puente recuperó el silencio. Pero ya no era el mismo silencio. La expedición había dejado de ser una orden. Había dejado de ser una lista de nombres. Por primera vez parecía una flota de expedición. Y hacia el frente, creciendo lentamente contra la luz rojiza de la enana, aguardaba Novogord.
 
 —Capitán.
 
@@ -1545,7 +1545,7 @@ Cho observó unos segundos la estación que crecía ante ellos.
 
 La Alejandro avanzó entre la Madagascar y la Formosa. Las tres corbetas abrían camino. Detrás de ellas brillaban los muelles, los anillos comerciales y las luces de Novogord. Por primera vez parecía una verdadera expedición.
 
-Y mientras la flotilla iniciaba la aproximación final, Cho no pudo evitar recordar las últimas palabras que había escuchado sobre la Confluencia. *«Empieza a preguntarte por los que no regresaron.»* La estación crecía delante de ellos. Y la puerta hacia la Confluencia estaba cada vez más cerca.
+Y mientras la expedición iniciaba la aproximación final, Cho no pudo evitar recordar las últimas palabras que había escuchado sobre la Confluencia. *«Empieza a preguntarte por los que no regresaron.»* La estación crecía delante de ellos. Y la puerta hacia la Confluencia estaba cada vez más cerca.
 
 La aproximación final duró apenas unos minutos. Conforme se acercaban, Novogord dejaba de parecer una estación y se presentaba como una ciudad. Muelles por acá, astilleros más allá, anillos habitacionales, centenares de luces, miles de personas, millones, probablemente. Todo girando alrededor del comercio, del tránsito espacial, a la espera de la próxima nave que salta.
 
@@ -3588,7 +3588,8 @@ Cho permaneció observando la representación táctica. No sentía temor. Aquell
 
 —Nos estaban esperando —dijo finalmente.
 
-Nadie discutió lo evidente. La flotilla narimi conocía el momento exacto de su llegada. Quizás incluso había calculado el punto preciso donde aparecería la expedición. Los sensores terminaron la identificación. Todas las naves pertenecían a la flota narimi. No había mercantes, ni exploradores, tampoco observatorios científicos. Solamente buques de guerra.
+Nadie discutió lo evidente. La flota narimi conocía el momento exacto de su llegada. Quizás incluso había calculado el punto preciso donde aparecería la expedición. Los sensores terminaron la identificación. Todas las naves pertenecían a la flota narimi. No había mercantes, ni exploradores, tampoco observatorios científicos. Solamente buques de guerra.
+
 Cho se inclinó ligeramente hacia delante.
 
 —¿Estado táctico?
@@ -3603,7 +3604,7 @@ Cho se inclinó ligeramente hacia delante.
 
 »Solamente están ahí.
 
-La observación provocó algunas sonrisas tensas. A veces lo más inquietante era precisamente eso. La ausencia de hostilidad visible. La pantalla principal mostró una ampliación de la flotilla. Los diseños narimis parecían tan disciplinados como quienes los construían. Cascos estilizados. Líneas limpias. Ninguna ornamentación innecesaria. Ninguna extravagancia. Eran naves construidas para durar generaciones.
+La observación provocó algunas sonrisas tensas. A veces lo más inquietante era precisamente eso. La ausencia de hostilidad visible. La pantalla principal mostró una ampliación de la flota. Los diseños narimis parecían tan disciplinados como quienes los construían. Cascos estilizados. Líneas limpias. Ninguna ornamentación innecesaria. Ninguna extravagancia. Eran naves construidas para durar generaciones.
 
 Helena Arce observó la formación durante varios segundos.
 
@@ -3757,7 +3758,7 @@ Cho volvió la vista hacia el mundo. Eso encajaba perfectamente con todo lo que 
 
 ---
 
-La pantalla táctica mostró cómo la Alejandro iniciaba la aproximación final. Delante de ellos, la flotilla narimi seguía guiándolos. Detrás quedaba el territorio de la Alianza. Por primera vez desde el inicio de la misión, Cho tuvo la sensación de haber abandonado realmente el espacio conocido. Y no porque las estrellas fueran distintas. Si no porque todo allí parecía regirse por una lógica diferente. Una lógica antigua. Y profundamente desconfiada de los extraños.
+La pantalla táctica mostró cómo la Alejandro iniciaba la aproximación final. Delante de ellos, la escolta narimi seguía guiándolos. Detrás quedaba el territorio de la Alianza. Por primera vez desde el inicio de la misión, Cho tuvo la sensación de haber abandonado realmente el espacio conocido. Y no porque las estrellas fueran distintas. Si no porque todo allí parecía regirse por una lógica diferente. Una lógica antigua. Y profundamente desconfiada de los extraños.
 
 La superficie del planeta ocupaba ya buena parte de la pantalla principal cuando el oficial de navegación anunció:
 
@@ -3893,7 +3894,7 @@ Su mirada recorrió a la almirante, a Cho y finalmente a Helena.
 
 —Los representantes del consejo los están esperando —dijo extendiendo haciéndose a un lado y extendiendo la mano.
 
-Los humanos reconocieron el gesto, hubo cierta familiraidad y eso los reconfortó.
+Los humanos reconocieron el gesto, hubo cierta familiaridad y eso los reconfortó.
 
 ---
 
@@ -4525,7 +4526,7 @@ El estudiante parecía cada vez más confundido.
 
 —Pero están por todas partes.
 
-—Quizñas tenemos contacto con muchas especies.
+—Quizás tenemos contacto con muchas especies.
 
 La respuesta provocó algunas sonrisas.
 

@@ -490,7 +490,7 @@ Un representante podría pronunciar:
 
 ## Final del capítulo
 
-La flotilla entra.
+La expedición entra.
 
 Las comunicaciones comienzan a degradarse.
 

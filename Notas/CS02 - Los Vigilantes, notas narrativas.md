@@ -180,15 +180,15 @@ Las familias se rompen.
 
 El sistema político sigue existiendo formalmente, pero ya nadie cree en él.
 
-[Helena Arce](https://outlook.live.com/people/0/Helena+Arce?EntityRepresentationId=47e9abd3-1474-8307-8f9f-b866ebd618ec) observaría que no están discutiendo impuestos ni competencias administrativas.
+Helena Arce observaría que no están discutiendo impuestos ni competencias administrativas.
 
-Están redefiniendo quién pertenece al "nosotros" y quién pertenece al "ellos". [[d.docs.live.net]](https://d.docs.live.net/6F51328D8D7B2F60/Proyectos/Cr%C3%B3nicas%20de%20Sagitario/Personajes/Dra.%20Helena%20Arce.md)
+Están redefiniendo quién pertenece al "nosotros" y quién pertenece al "ellos".
 
 ---
 
 ### Capítulo IV - El punto sin retorno
 
-Una flotilla local derriba una nave.
+Una flota local derriba una nave.
 
 El otro mundo responde.
 
