@@ -8,21 +8,21 @@
         "type": "tabs",
         "children": [
           {
-            "id": "aa303ac2fe5768d9",
+            "id": "1e220725ad511e79",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notas/CS02 - Los Vigilantes, notas narrativas.md",
+                "file": "CS01 - en progreso.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CS02 - Los Vigilantes, notas narrativas"
+              "title": "CS01 - en progreso"
             }
           },
           {
-            "id": "1e220725ad511e79",
+            "id": "5813344ca17876d9",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -63,8 +63,7 @@
               "title": "Ayudantes"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -234,18 +233,19 @@
   },
   "active": "1e220725ad511e79",
   "lastOpenFiles": [
-    "CS01 - en progreso.md",
-    "CS01 - La encrucijada.md",
-    "CS01 - en progreso - notas narrativas.md",
-    "Notas/CS01 - La encrucijada, notas narrativas pasadas.md",
-    "Notas/CS02 - Los Vigilantes, notas narrativas.md",
-    "Notas/CS01 - La encrucijada - cap 02 - notas narrativas.md",
-    "Personajes/Personajes.md",
     "Ayudantes.md",
+    "Personajes/Personajes.md",
+    "CS01 - en progreso.md",
+    "CS01 - en progreso - notas narrativas.md",
+    "Notas/CS02 - Los Vigilantes, notas narrativas.md",
+    "CS01 - La encrucijada.md",
+    "Notas/CS01 - La encrucijada, notas narrativas pasadas.md",
+    "Notas/CS01 - La encrucijada - cap 02 - notas narrativas.md",
     "Notas/CS01 - La encrucijada, escaleta.md",
     "Notas/CS01 - La encrucijada, notas narrativas.md",
     "Notas/Crónicas de Sagitario - Biblia.md",
     "Notas/Logos/Alianza Sagitario.png",
+    "Notas/Logos/Alianza Sagitario.png.crdownload",
     "Notas/image.png",
     "Personajes/Capitán Cho.md"
   ]
