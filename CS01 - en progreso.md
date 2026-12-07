@@ -1417,6 +1417,24 @@ La voz de Cho se suavizó.
 
 —Nadie quiere serlo.
 
+Cho desvió la mirada hacia la insignia de la Alejandro en el uniforme de Helena.
+
+—¿Qué ocurre?
+
+El capitán soltó una risa seca.
+
+—Nada.
+
+Señaló el lema grabado bajo el emblema. Permaneció observándolo unos segundos.
+
+»*Nadie queda atrás.*
+
+—Siempre me gustó ese lema.
+
+—A mí también.
+
+—Hoy no.
+
 ---
 
 El puerto de acoplamiento estaba sorprendentemente concurrido. La pequeña corbeta Magallanes esperaba con las compuertas abiertas. Equipos de carga entraban y salían constantemente. Repuestos. Suministros. Equipos médicos. Sistemas criogénicos. Todo se cargaba a un ritmo frenético.
