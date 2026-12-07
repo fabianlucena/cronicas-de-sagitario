@@ -5,6 +5,8 @@
 
 ## Capítulo 01 - La Desaparición
 
+### Día 0 de la misión
+
 > A quien pueda escucharnos, requerimos ayuda inmediata.
 >
 > Ésta es la fragata diplomática Santa Sofía.
@@ -1624,6 +1626,8 @@ Y por primera vez desde que se inscribió en la misión, comprendió que ya no h
 ---
 
 ## Capítulo 02 - Novogord
+
+### Día 1 de la misión
 
 Takoda observaba el flujo constante de personas que avanzaban en todas direcciones. Mercantes, estibadores, turistas, marineros, técnicos, vendedores ambulantes. Sobre sus cabezas flotaban anuncios holográficos que competían ferozmente por su atención.
 
@@ -3562,6 +3566,8 @@ Y, más allá de él, la ruta hacia la Confluencia.
 
 ## Capítulo 03 - Rumbo al abismo
 
+### Día 2 de la misión
+
 El resplandor azulado del túnel de tránsito desapareció de las pantallas y fue reemplazado por las estrellas del sistema receptor. Los sensores comenzaron su rutina automática de adquisición. Distancias. Masas. Radiación. Tráfico conocido. Una gigantesca masa azulada dominaba la mayor parte del cielo. Entonces aparecieron los contactos, uno, dos...
 
 La oficial de sensores levantó la vista de su consola.
@@ -4855,6 +4861,10 @@ Y nadie en la sala estuvo completamente seguro de que estuviera equivocada
 ---
 
 ## Capítulo 04 - Demencia
+
+### Día 16 de la misión
+
+### Día 0 en la Confluencia
 
 La membrana del puente desapareció con la lentitud habitual. A través de los ventanales del puente principal de la Alejandro apareció un sistema estelar que no figuraría jamás en ningún folleto turístico. Una estrella enana marrón, oscura, pequeña. Más una brasa rojiza perdida en la negrura que un auténtico sol. No había planetas habitables, no se detectaban comunicaciones no estaciones. No se notaba tránsito de ningún tipo. Solamente polvo, rocas y sombras.
 

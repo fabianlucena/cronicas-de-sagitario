@@ -5,6 +5,10 @@
 
 ## Capítulo 05 - Nadia
 
+### Día 20 de la misión
+
+### Día 5 en la Confluencia
+
 La sala de conferencias estaba demasiado llena para una reunión rutinaria. Helena lo advirtió apenas entró. La Dra. Patel, la Dra. Yulia, un especialista en neurofarmacología y demás oficiales de la flota. ¿Por qué un especialista en neurofarmacología?, pensó Helena. Recordó las conversaciones mantenidas durante el viaje de ida. La curiosidad creciente que la Confluencia despertaba entre investigadores de medio Sagitario. El interés casi obsesivo del Instituto de Psicología por cualquier fenómeno relacionado con alteraciones cognitivas. Hasta hacía pocos días aquello había parecido una oportunidad académica extraordinaria. Se le ocurrió preguntarles si aún les parecía buena idea venir por estas respuestas, no era el momento.
 
 Y en el extremo de la mesa, el capitán Cho observando una pared de gráficos con la misma expresión que utilizaba durante las tormentas gravitatorias: inmóvil, atento y visiblemente irritado por el hecho de que el universo insistiera en complicarle la vida.
@@ -1550,3 +1554,13 @@ Varela se encogió de hombros.
 Durante unos segundos nadie dijo nada. Luego miraron a Varela. Agradeciendo el gesto. No el pescado. El gesto. El intento desesperado de aliviar una tensión que ninguno sabía cómo aliviar. Y eso fue suficiente.
 
 Helena intentaba no llorar, mientras su mano tocaba la pequeña cápsula cilíndrica en su bolsillo.
+
+---
+
+## Capítulo 06 - Cápsulas
+
+### Día 27 de la misión
+
+### Día 12 en la Confluencia
+
+### 11 semanas para el colapso
