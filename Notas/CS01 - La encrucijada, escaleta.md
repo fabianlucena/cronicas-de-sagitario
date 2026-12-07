@@ -250,7 +250,7 @@ Eso mantiene toda la ambigüedad sobre el personaje:
 
 pero aun así realiza una elección moral correcta.
 
-**El dilema**
+#### El dilema
 
 La nave peregrina quedó atrapada tras el colapso de un puente.
 
@@ -270,7 +270,7 @@ Finalmente el núcleo energético de la nave queda inutilizado.
 
 La nave está entrando lentamente en muerte fría.
 
-**La sospecha**
+#### La sospecha
 
 El navegante es el único capaz de reconstruir una posible ruta.
 
@@ -288,7 +288,7 @@ Cho sospecha que sabe más de lo que dice.
 
 El lector no sabe si está intentando salvar a los peregrinos o conducir a la expedición a una trampa.
 
-**El rescate del gatito**
+#### El rescate del gatito
 
 Finalmente acepta guiarlos.
 

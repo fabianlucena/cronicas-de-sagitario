@@ -4191,7 +4191,7 @@ La mayoría de las civilizaciones interestelares emplea clasificaciones equivale
 
 #### Corbeta
 
-La corbeta constituye la unidad espacial más pequeña con capacidad de operar de manera independiente. Habitualmente usan nombres de exploradores y navegantes.
+La corbeta constituye la unidad espacial más pequeña con capacidad de operar de manera independiente. Habitualmente usan nombres de exploradores y navegantes. Tripulación nominal 220 tripulantes, capacidad máxima efectiva 660, capacidad máxima de emergencia 1200.
 
 Funciones habituales:
 
@@ -4206,7 +4206,7 @@ Su bajo coste y elevada autonomía las convierten en las naves más numerosas de
 
 #### Fragata
 
-La fragata es la principal unidad de escolta y protección. Habitualmente usan nombres de islas y lugares geográficos.
+La fragata es la principal unidad de escolta y protección. Habitualmente usan nombres de islas y lugares geográficos. Tripulación nominal 450 tripulantes, capacidad máxima efectiva 1500, capacidad máxima de emergencia 3500.
 
 Funciones habituales:
 
@@ -4220,7 +4220,7 @@ En regiones inestables suelen operar acompañadas por corbetas.
 
 #### Crucero
 
-Los cruceros son buques multipropósito capaces de operar en forma autónoma sin nunca tocar puerto. Nombres mitológicos.
+Los cruceros son buques multipropósito capaces de operar en forma autónoma sin nunca tocar puerto. Nombres mitológicos. Tripulación nominal 1500 tripulantes, capacidad máxima efectiva 6000, capacidad máxima de emergencia 12000.
 
 Funciones habituales:
 
@@ -4234,7 +4234,7 @@ Muchas expediciones importantes son organizadas alrededor de un único crucero a
 
 #### Crucero de batalla
 
-Gran unidad de combate capaz de liderar operaciones militares de gran escala. Nombres mitológicos.
+Gran unidad de combate capaz de liderar operaciones militares de gran escala. Nombres mitológicos. Tripulación nominal 4000 tripulantes, capacidad máxima efectiva 15000, capacidad máxima de emergencia 30000.
 
 Funciones habituales:
 
@@ -4247,7 +4247,7 @@ Representa la principal fuerza de choque de las grandes potencias.
 
 #### Acorazado
 
-Mayor unidad militar operativa de uso habitual. Nombres de constelaciones.
+Mayor unidad militar operativa de uso habitual. Nombres de constelaciones. Tripulación nominal 12000 tripulantes, capacidad máxima efectiva 50000, capacidad máxima de emergencia 100000.
 
 Funciones habituales:
 
@@ -4257,6 +4257,10 @@ Funciones habituales:
 - apoyo a campañas prolongadas.
 
 La presencia de un acorazado suele ser interpretada como una demostración explícita de poder político y militar.
+
+#### Alejandro
+
+Oficialmente es un crucero insignia de clase única, diseñado específicamente como buque de mando y posteriormente reconfigurado. Se asignó para la misión de rescate en la Confluencia. Tripulación nominal 8500 tripulantes, capacidad máxima efectiva 30000, capacidad máxima de emergencia 50000.
 
 ### Misión diplomática desaparecida
 
@@ -4272,6 +4276,8 @@ Funciones:
 - comunicaciones diplomáticas;
 - alojamiento de delegaciones;
 - custodia documental.
+
+Tripulación nominal 1000 tripulantes, capacidad máxima efectiva 4000, capacidad máxima de emergencia 10000.
 
 #### Escolta asignada
 
