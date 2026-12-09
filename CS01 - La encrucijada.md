@@ -21,7 +21,7 @@
 >
 > Logramos rescatar al embajador narimi Virgilio Aresh y a varios sobrevivientes.
 >
-> Las corbetas Luz del Deber y Brazo de Shar cubren nuestra retirada.
+> Las corbetas Lanza de Ithar y Brazo de Shar cubren nuestra retirada.
 >
 > Hemos perdido contacto con ellas.
 >
