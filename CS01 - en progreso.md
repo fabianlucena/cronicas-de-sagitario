@@ -114,7 +114,7 @@ El narimi inclinó levemente la cabeza.
 
 La narimi inclinó levemente la cabeza.
 
-Durante los siguientes minutos continuaron llegando supervivientes desde las cámaras de descompresión. Personal médico y equipos de rescate los guiaban hacia la zona de espera preparada en el hangar mientras las demás cápsulas completaban sus ciclos de presurización. Rheakar, Tharek y Selkar permanecieron junto a Cho observando las operaciones. 
+Durante los siguientes minutos continuaron llegando supervivientes desde las cámaras de descompresión. Personal médico y equipos de rescate los guiaban hacia la zona de espera preparada en el hangar mientras las demás cápsulas completaban sus ciclos de presurización. Rheakar, Tharek y Selkar permanecieron junto a Cho observando las operaciones.
 
 Helena observaba a los narimi con atención. Durante años había leído informes, censuras, rumores y propaganda sobre ellos. Ahora tenía delante a casi doscientos supervivientes de una civilización que se mostraba poco al resto de la galaxia. Y no veía nada extraordinario. Los grupos familiares permanecían juntos. Los oficiales buscaban a sus subordinados. Los subordinados buscaban a sus oficiales. Los médicos atendían a los más débiles. El orden emergía espontáneamente del caos. En muchos aspectos no parecían tan distintos de cualquier otro grupo de supervivientes.
 
@@ -338,7 +338,7 @@ La navegante no respondió. Seguía observando a los supervivientes. Como si esp
 
 —Campo de amortiguación desconectado.
 
-Y ocurrió. Casi inmediatamente. El superviviente que se sostenía la frente abrió los ojos. Parpadeó. Bajó lentamente la mano. A su lado, otro de los narimi dejó escapar un suspiro de alivio. Luego otro. Y otro más. 
+Y ocurrió. Casi inmediatamente. El superviviente que se sostenía la frente abrió los ojos. Parpadeó. Bajó lentamente la mano. A su lado, otro de los narimi dejó escapar un suspiro de alivio. Luego otro. Y otro más.
 
 Helena vio cómo la tensión abandonaba los rostros de los rescatados. Las manos desaparecieron de las sienes. Los gestos de dolor comenzaron a desvanecerse. El cambio era demasiado rápido. Demasiado evidente. Patel también lo había visto.
 
