@@ -98,13 +98,13 @@ Cho tardó apenas un instante en responder.
 
 Rheakar observó a su alrededor. La tripulación organizaba el rescate con precisión de relojería. A través de los ventanales podía verse la eficiencia con la que los remolcadores aproximaban las cápsulas a las esclusas y la destreza con la que los montacargas retiraban las ya vacías hacia las zonas de almacenamiento.
 
-Cada vez que una esclusa se abría el personal de asistencia sanitaria acudía con prisa para atender los rescatados. Tras ellos, el personal de servicio, con agua, bocados dulces y salados, toallas y depósitos de residuos. La _Alejandro_ y su tripulación había sido preparada para una misión de búsqueda y rescate. Y por primera vez desde el inicio de la expedición, la nave estaba haciendo exactamente aquello para lo que había sido enviada.
+Cada vez que una esclusa se abría el personal de asistencia sanitaria acudía con prisa para atender los rescatados. Tras ellos, el personal de servicio, con agua, bocados dulces y salados, toallas y depósitos de residuos. La *Alejandro* y su tripulación había sido preparada para una misión de búsqueda y rescate. Y por primera vez desde el inicio de la expedición, la nave estaba haciendo exactamente aquello para lo que había sido enviada.
 
 —Hace tiempo que no veía una nave capaz de inspirar confianza al cruzar una compuerta.
 
 Cho esbozó una leve sonrisa.
 
-—La _Alejandro_ fue especialmente acondicionada para esta misión.
+—La *Alejandro* fue especialmente acondicionada para esta misión.
 
 —Permítame presentarles al Delegado Tharek Vhal.
 
@@ -184,7 +184,7 @@ Helena no pudo evitar notar como algunos acariciaban sus frentes o sus sienes.
 
 Rheakar dio un paso al frente.
 
-—Estamos aquí porque la _Alejandro_ acudió en nuestra ayuda.
+—Estamos aquí porque la *Alejandro* acudió en nuestra ayuda.
 
 —Agradecemos su hospitalidad, capitán Cho.
 
@@ -198,7 +198,7 @@ Esperó unos segundos antes de continuar.
 
 El silencio se extendió por el hangar.
 
-—La _Santa Sofía_ logró rescatar una gran parte de la tripulación de la *Ojos de Ohmán*, y sobrevivió.
+—La *Santa Sofía* logró rescatar una gran parte de la tripulación de la *Ojos de Ohmán*, y sobrevivió.
 
 El alivio fue visible. Un murmullo recorrió la formación. Cho esperó unos segundos.
 
@@ -216,7 +216,7 @@ Recorrió la formación con la mirada.
 
 El silencio regresó al hangar.
 
-—La resistencia de la _Lanza de Ithar_ permitió escapar a la misión diplomática.
+—La resistencia de la *Lanza de Ithar* permitió escapar a la misión diplomática.
 
 »Su valentía dio una oportunidad de supervivencia a cientos de personas, sagitarianos entre ellos.
 
@@ -226,7 +226,7 @@ Esta vez el silencio fue distinto. No era el silencio de la incertidumbre. Era e
 
 Cho esperó unos segundos.
 
-—Bienvenidos a bordo de la _Alejandro_.
+—Bienvenidos a bordo de la *Alejandro*.
 
 Cho retrocedió.
 
@@ -616,7 +616,7 @@ Cho observó la mesa.
 
 Miró a Rheakar.
 
-—Ahora me gustaría saber qué ocurrió con la _Lanza de Ithar_.
+—Ahora me gustaría saber qué ocurrió con la *Lanza de Ithar*.
 
 ---
 
@@ -628,7 +628,7 @@ Rheakar asintió lentamente.
 
 »Una de las hostiles realizó un ataque de sacrificio y la fragata del embajador quedó inutilizada. Por suerte la *Santa Sofía* con su escolta acudió en nuestra ayuda. Mantuvimos el frente mientras la *Santa Sofía* efectuaba operaciones de rescate.
 
-»Finalmente, vimos que la _Ojos de Ohmán_ estaba apagada y la _Santa Sofía_ había logrado escapar del conflicto, comenzamos a buscar transportes, cápsulas y señales de vida.
+»Finalmente, vimos que la *Ojos de Ohmán* estaba apagada y la *Santa Sofía* había logrado escapar del conflicto, comenzamos a buscar transportes, cápsulas y señales de vida.
 
 »Pero ya no quedaba nada por defender.
 
@@ -774,7 +774,7 @@ Rheakar levantó la vista.
 
 —Capitán...
 
-—Los muertos de la _Lanza de Ithar_ murieron protegiendo la misión diplomática.
+—Los muertos de la *Lanza de Ithar* murieron protegiendo la misión diplomática.
 
 »Esta expedición les debe su existencia.
 
@@ -1079,217 +1079,505 @@ Tharek asintió.
 »¿Empieza a comprender lo que intento decir?
 
 ---
+La reunión del equipo de trabajo comenzó esa misma tarde. Las cuestiones filosóficas quedaron rápidamente relegadas por problemas más inmediatos.
 
-Horas después, la sala de situación secundaria parecía un taller improvisado. Tres pantallas mostraban parámetros de los campos amortiguadores. Otras dos, registros médicos de la tripulación. Una tercera acumulaba gráficos de navegación que Selkar había solicitado y que Varela consideraba absurdamente incompletos.
+—¿Qué son exactamente los campos amortiguadores? —preguntó Varela.
 
-—No se puede trabajar así —protestó por tercera vez.
+Selkar permaneció unos segundos en silencio.
 
-—Y, sin embargo, llevamos siglos haciéndolo —respondió Selkar.
+—Una tecnología diseñada para interactuar con Vhakar.
 
-Varela dejó escapar un gruñido. Helena sonrió.
+Varela arqueó una ceja.
 
-—Ya empiezan.
+—¿Esa es la explicación?
 
-Patel dejó una tableta sobre la mesa.
+—Sí, lo explica todo.
 
-—Antes de que se maten, tengo datos.
+La navegante apoyó ambas manos sobre la mesa.
 
-Aquello consiguió atraer la atención de todos.
+—Sabemos que Vhakar se propaga preferentemente a través de determinados campos cuánticos.
 
-—Las migrañas han desaparecido completamente. La presión intracraneal se ha normalizado. Los episodios de confusión han descendido.
+»Especialmente el campo de gravedad.
 
-»Y Maarten mejora.
+—Eso es demasiado específico —acotó Varela—. ¿Cómo saben que es a través del campo de gravedad y no el campo electromagnético EM? ¿Pueden distinguir campos cuánticos con sus instrumentos?
 
-Selkar asintió lentamente.
+—El campo EM es luz y Vhakar no es luz.
 
-—Era lo esperado.
+Patel frunció el ceño.
 
-Varela la señaló inmediatamente.
+—Eso sigue sin explicarlo.
 
-—Y por eso estamos aquí.
+—No —admitió Selkar—. Pero lo descarta.
 
-Apoyó ambas manos sobre la mesa.
+El ingeniero pareció considerar la respuesta.
 
-—Cho quiere un informe completo.
+—Continúa.
 
-—¿Qué demonios sabemos realmente sobre la Confluencia?
+—Sabemos que se comporta como una onda. Y que posee una estructura armónica definida.
 
-»Sobre Vhakar, Nadia. Que Cho supone no son exactamente lo mismo.
+Ahora sí el silencio se instaló en la sala. Patel fue el primero en romperlo.
 
-»Sobre los campos.
+—¿Armónica?
 
-Varela sonrió.
+—Sí, como la música.
 
-—Empiezo a comprender por qué intentaba mantenerse callada.
+Varela abrió la boca para protestar.
 
-»Y sobre cualquier otra cosa que se considere importante.
+—No.
 
-El silencio se instaló unos segundos.
+Selkar negó con la cabeza.
 
-Finalmente Selkar suspiró.
+—No exactamente una nota.
 
-—No voy a poder responder a todo eso.
+Buscó las palabras durante un instante.
 
-—Empiece por algo sencillo —dijo Yulia.
+—Como un instrumento. Una misma nota puede sonar muy diferente en una flauta, un violín o una voz. La frecuencia base es la misma. El timbre no.
 
-—No existe nada sencillo relacionado con la Confluencia.
+»Vhakar tiene algo equivalente.
 
-—Perfecto —respondió ella—. Vamos progresando.
+—¿Y pueden medirlo? —preguntó Yulia.
 
-Patel ocultó una sonrisa. Varela abrió una nueva ventana de datos.
+—Parcialmente.
 
-—Bien. Yo tengo una pregunta sencilla.
+Yulia resopló.
 
-Selkar pareció desconfiar inmediatamente.
+—Parcialmente suele significar «no».
 
-—Eso nunca termina bien.
+—En este caso significa «lo suficiente».
 
-—¿Qué son exactamente los campos amortiguadores?
+Helena apoyó los codos sobre la mesa.
 
-La navegante permaneció pensativa unos segundos.
+—Los pitagóricos creían que los planetas producían música.
 
-—No lo sabemos.
+Yulia sonrió.
 
-—Empezamos fuerte.
+—Ahora sí estamos entrando en terreno peligroso.
 
-—Sabemos cómo construirlos. Y sabemos cómo modificarlos. Y técnicamente son la proyección externa de un campo kenogravitatorio en un lugar geométrico específico que detiene o altera la propagación de los campos cuánticos.
+—Escúchala.
 
-»Sabemos qué ocurre cuando funcionan incorrectamente. Y sabemos qué ocurre cuando funcionan correctamente. Pero no sabemos por qué.
+Helena ignoró el comentario.
 
-Varela la observó incrédulo.
+—Se equivocaban en muchas cosas. Pero no necesariamente en todas.
 
-—Eso es imposible.
+»Toda órbita produce oscilaciones. Toda masa produce perturbaciones gravitacionales. Toda perturbación posee frecuencia.
+
+Se tomó un instante antes de continuar.
+
+—Quizá la palabra música no sea la más precisa. Pero tampoco es una palabra completamente absurda.
+
+Selkar asintió.
+
+—Los campos originales no entendían la modulación, intentaban bloquear Vhakar.
+
+»Esta modulación no lo bloquea. Lo armoniza.
+
+»Ajusta el timbre del sistema para que deje de antagonizar con él.
+
+Varela cruzó los brazos.
+
+—Eso sigue sonando peligrosamente parecido a rendirse.
+
+Por primera vez, Selkar pareció comprender la objeción.
+
+—Quizá porque lo es. Pero hay batallas que no se ganan peleando.
+
+Nadie respondió de inmediato.
+
+—Entonces, hasta ahora tenemos que Vhakar es un fenómeno armónico de las resonancias gravitatorias de la Confluencia —dijo Varela.
+
+Selkar negó lentamente.
+
+—No.
+
+El físico levantó la vista.
+
+—No, ¿qué?
+
+—Vhakar no es eso.
+
+»Vhakar utiliza ese fenómeno. Se comunica a través de él. Y quizá habite en él. No lo sabemos.
+
+Patel frunció el ceño.
+
+—¿Habite?
+
+—Es una posibilidad.
+
+—Eso no es científico.
+
+—No —respondió Selkar sin alterarse—. Pero es honesto.
+
+El silencio volvió a extenderse por la sala.
+
+—Vhakar es quien está detrás de todo esto.
+
+—Lo que está detrás de todo esto —corrigió Helena.
+
+Selkar volvió la mirada hacia ella.
+
+—Quien está detrás de todo esto.
+
+Yulia, tenía preocupaciones más inmediatas:
+
+—Están bien las explicaciones. No sabemos que es Nadia, pero si sabemos que tiene efectos alucinógenos, y algo les hace a los narimis.
+
+—En nosotros tiene el mismo efecto que en ustedes. Pasa que en nosotros, además, nos produce migraña. Me gustaría que no se produzca porque es muy doloroso.
+
+—¿Por qué? ¿cómo? ¿se puede evitar? esas son las preguntas.
+
+—Temo que no tengo respuestas para eso.
+
+Selkar bajó la mirada unos segundos.
+
+—Y, ciertamente, lo lamento. Quizás es algún tipo intento de comunicación o una incursión telepática.
+
+El silencio se hizo en la sala, todos quedaron pensando. Durante unos segundos sólo se escuchó el zumbido de los proyectores.
+
+—¿Qué? —dijo Patel.
+
+Helena levantó la vista.
+
+—¿Qué pasa?
+
+Patel frunció el ceño.
+
+—¿No lo oyeron?
+
+—¿Oír qué?
+
+—Alguien dijo algo.
+
+Yulia y Varela se miraron.
+
+—No escuché nada —dijo Helena.
+
+Selkar observó a Patel durante un instante. Parecía reconocer aquella expresión. No dijo nada.
+
+---
+El equipo de trabajo comentó sus conclusiones a Cho, en su oficina. Solamente Cho y el equipo. Cho los escuchó con atención y luego respondió con cara de incredulidad.
+
+—Según entiendo, entonces, Nadia, es el resultado de un sistema de comunicación de una especie que aún no hemos contactado.
+
+Se echó a reír.
+
+—¿Señor? —preguntó Yulia.
+
+—No puedo evitarlo.
+
+Negó con la cabeza.
+
+—Suena a una mala novela de ciencia ficción.
+
+»Al final de la expedición hacemos contacto con especie hasta ahora desconocida y explica todos los misterios del universo.
+
+Su sonrisa desapareció poco a poco.
+
+—Por suerte, no es eso lo que me están diciendo.
+
+Varela frunció el ceño.
+
+—¿Por suerte?
+
+—Claro. Porque una especie puede mentir. Se puede equivocar. Puede ocultar información. Pero la Confluencia estaba aquí antes de que apareciéramos nosotros. Y seguirá aquí cuando nos hayamos ido.
+
+Todos observaron en silencio.
+
+»¿Qué?
+
+—¿Qué sucede, señor?
+
+—Alguien dijo algo, no entendí bien. Continúe lo escucho.
+
+—Nadie dijo nada, señor —contestó Helena.
+
+Selkar lo observó con curiosidad. Helena continuó.
+
+—Siempre se sospechó que la Confluencia albergaba vida nativa. ¿No es ese el motivo de traer a la Almirante Rahal, para que pueda oficiar como embajadora?
+
+—No solamente, pero es una posibilidad.
+
+Cho se recostó en su sillón.
+
+—Lo que me preocupa no es que exista vida en la Confluencia.
+
+—¿Y qué es lo que le preocupa? —preguntó Varela.
+
+—Que todos ustedes están empezando a hablar de ella como si ya la hubieran conocido.
+
+Nadie respondió inmediatamente. Cho señaló a Selkar.
+
+—Tú hablas de una persona.
+
+Luego señaló a Varela.
+
+—Tú hablas de un fenómeno físico.
+
+Dirigió su cabeza a Helena.
+
+—Tú hablas de materialismo antropológico.
+
+Miró a Yulia.
+
+—Y tú hablas de sus efectos sobre las personas.
+
+Apuesto que si Takoda estuviera acá, me hablaría de fisiología. Finalmente apoyó ambas manos sobre el escritorio.
+
+—Y lo más inquietante es que ninguno parece pensar que esas cosas sean incompatibles.
+
+La observación quedó suspendida unos segundos.
+
+—No lo son necesariamente —dijo Helena.
+
+—No. No necesariamente.
+
+Cho giró lentamente la silla hacia el ventanal de la oficina.
+
+—Pero tampoco son necesariamente la misma cosa.
+
+Varela frunció el ceño.
+
+—¿Qué está sugiriendo?
+
+—Nada.
+
+La respuesta fue inmediata.
+
+—Todavía no tenemos suficientes datos para sugerir nada.
+
+Guardó silencio.
+
+—Lo único que sé es que cada vez que hablamos de la Confluencia terminamos formulando preguntas que normalmente pertenecerían a disciplinas distintas.
+
+—Biología. Física. Psicología —enumeró Helena.
+
+—Y teología —añadió Selkar.
+
+Cho soltó una breve carcajada.
+
+—Exacto.
+
+Volvió a mirar al grupo.
+
+—Y eso, en mi experiencia, rara vez es una buena señal.
+
+Varela frunció el ceño.
+
+—No veo por qué.
+
+—Porque las cosas normales no funcionan así.
+
+El físico cruzó los brazos, lo miraba sin entender sus palabras.
+
+—Si detectamos una nueva partícula, llamamos a los físicos.
+
+Luego señaló a Patel.
+
+—Si aparece una nueva especie, llamamos a los biólogos.
+
+Miró a Helena.
+
+—Si una cultura desarrolla una religión extraña, llamamos a los antropólogos.
+
+Finalmente apoyó la espalda en el sillón.
+
+—Pero ustedes se enfrentan a un mismo fenómeno. Y cada vez que intentan describirla necesitan una disciplina diferente. Algunos llevan años estudiándolo, Helena, Yulia.
+
+Nadie respondió.
+
+—No sé si eso significa que estamos observando varios fenómenos relacionados.
+
+»O un único fenómeno que todavía no entendemos.
+
+Guardó silencio un instante.
+
+—Pero sí sé una cosa.
+
+—¿Cuál? —preguntó Helena.
+
+—Que cuanto más hablamos de la Confluencia, menos seguro estoy de dónde termina una pregunta y empieza la siguiente.
+
+La sala permaneció en silencio.
+
+—Señor, usted tiene razón —dijo Selkar finalmente.
+
+Cho levantó la vista.
+
+—¿Sí?
+
+—El problema no son las respuestas.
+
+Selkar observó a los presentes uno por uno.
+
+»Son las preguntas.
+
+—Porque todavía no sabemos qué tipo de pregunta debemos hacer.
+
+Cho permaneció en silencio unos segundos.
+
+—Y mientras tanto seguimos atrapados.
+
+Nadie respondió.
+
+—Doce días a impulso. Sin solución de salto. Sin sensores. Sin rastros de la expedición.
+
+Apoyó ambas manos sobre el escritorio.
+
+—Ni siquiera sabemos cómo buscar.
+
+La frase cayó sobre la sala con más peso que cualquier análisis científico.
+
+—Si dependemos únicamente de los motores de impulso, tardaremos casi seis años en alcanzar espacio normal.
+
+»Seis años.
+
+Miró a Helena.
+
+—Y no tenemos idea de qué es la Confluencia.
+
+Luego a Yulia.
+
+—No sabemos qué le ocurrió a nuestra gente.
+
+Finalmente a Selkar.
+
+—Y ni siquiera sabemos qué pregunta deberíamos formular.
+
+---
+
+La reunión terminó poco después. Nadie tenía más para agregar el resumen de Cho era perfecto. Las preguntas seguían allí, las respuestas no.
+
+Cuando Helena llegó al puente encontró a Maarten sentado frente a una consola secundaria. Aún se veía agotado. Más delgado. Más pálido. Pero estaba trabajando. Selkar permanecía a su lado. No hablaban. Observaban.
+
+Helena se acercó lentamente.
+
+—Pensé que seguías en observación.
+
+—Lo sigo estando —respondió Maarten sin apartar la vista de la pantalla.
+
+Su voz sonaba mejor. No completamente recuperada. Pero era su voz.
+
+—¿Qué haces?
+
+Maarten intercambió una mirada rápida con Selkar. La narimi hizo un pequeño gesto con la cabeza.
+
+—Intentando algo.
+
+—De vos, eso nunca suena tranquilizador.
+
+Por primera vez apareció una sonrisa. Pequeña, cansada, pero genuina.
 
 —Lo sé.
 
-—No. Quiero decir literalmente imposible.
+Helena observó la pantalla. No entendió nada. Modelos gravitatorios. Armónicos. Vectores imposibles. Líneas como cabellos de arcoíris en superficies tridimensionales móviles. Proyecciones que parecían cambiar constantemente.
 
-—Nadie construye tecnología sin comprender sus principios.
+—No esperaba verte trabajando tan pronto.
 
-Selkar sostuvo su mirada.
+—Yo tampoco.
 
-—Bienvenido a la Confluencia.
+—¿Y entonces?
 
-Eso consiguió que incluso Helena sonriera.
+Maarten tardó unos segundos en responder.
 
-—¿Estás diciendo que vuestra civilización utiliza una tecnología cuyo fundamento desconoce?
+—Creo que ya sé por qué fallaban los cálculos.
 
-—Estoy diciendo que la utilizamos desde antes de que existieran nuestros registros históricos más antiguos.
+Eso llamó inmediatamente su atención.
 
-Ahora nadie sonreía.
+—¿Qué cálculos?
 
-—¿La heredaron? —preguntó Helena.
+—Los de salto.
 
-—Probablemente.
+Helena permaneció inmóvil.
 
-—¿De quién?
+—Maarten...
 
-—No lo sabemos.
+—No estoy diciendo que podamos salir. Pero…
 
-El silencio regresó a la mesa.
+—Pero ¿qué?
 
-—Odio este lugar —murmuró Varela.
+—Pero creo que podemos saltar.
 
-—Ahora sí estoy empezando a comprenderlo —respondió Selkar.
+El silencio se instaló en el puente. No era lo mismo. Pero era la primera vez en doce días que alguien pronunciaba aquella palabra sin sonar delirante. Saltar. Selkar observaba la conversación con una serenidad casi irritante.
 
-Patel cruzó los brazos.
+—¿Lo has verificado?
 
-—Entonces volvamos a aquello que sí sabemos.
+—Tres veces.
 
-»Los nuevos campos funcionan.
+—¿Y?
 
-»Las migrañas han desaparecido.
+Maarten respiró hondo.
 
-»Maarten mejora.
+—Si tengo razón, la Confluencia no impide el salto.
 
-»Los supervivientes también.
+Helena sintió que el corazón se aceleraba.
 
-Patel apoyó ambas manos sobre la mesa.
+—¿Alguien dijo algo? —dijo la oficial de operaciones.
 
-—Entonces explíquenos qué hemos cambiado.
+—Yo no escuché nada.
 
-Selkar tardó varios segundos en responder. Como si buscara palabras adecuadas.
+Respondió Helena y se dirigió a Maarten.
 
-—La mejor analogía que conozco es un río.
+—Entonces, ¿qué hace?
 
-Varela cerró los ojos.
+—Lo distorsiona.
 
-—Ya viene otra analogía.
+Levantó el puño, su pulso temblaba como de frío. Abstinencia por la medicación. Quizás. Señaló la pantalla.
 
-—Es una buena analogía.
+—Llevábamos días intentando calcular una salida. Un destino en espacio normal fuera de la Confluencia.
 
-—Siempre son malas noticias cuando alguien dice eso.
+Negó con la cabeza.
 
-Helena hizo un gesto para que continuara.
+—Ésa era la pregunta equivocada.
 
-—Los campos originales intentaban resistir la Confluencia.
+Helena pensó inmediatamente en la conversación con Cho. Y en Selkar. Y en las preguntas. Siempre las preguntas.
 
-»Como un muro intentando detener un río.
+—¿Cuál era la correcta?
 
-»Eso genera presión.
+Maarten miró nuevamente la simulación. Por primera vez desde que había despertado parecía convencido de algo.
 
-»Turbulencia.
+—No cómo salir.
 
-»Y finalmente inestabilidad.
+»Cómo moverse dentro.
 
-La navegante señaló las lecturas.
+Helena tardó unos segundos en comprender lo que acababa de decir. Entonces lo entendió. No estaban atrapados. Seguían perdidos. Pero ya no estaban inmóviles.
 
-—Las migrañas.
+Maarten activó un canal interno.
 
-»Los sueños.
+—Puente a ingeniería de navegación.
 
-»Las alteraciones cognitivas.
+Varias cabezas se giraron.
 
-»Nadia.
+—Capitán, tengo una solución de salto disponible.
 
-—¿Y la nueva configuración? —preguntó Patel.
+La respuesta de Cho llegó casi de inmediato.
 
-—No intenta detener el flujo.
+—¿Destino?
 
-»Lo guía.
+—Hacia adelante. No es muy largo, pero es viable.
 
-»Lo acompaña.
+—¿Qué tan largo?
 
-»Lo armoniza.
+Maarten consultó la simulación una última vez.
 
-Varela permaneció en silencio.
+—Poco más de treinta años luz.
 
-Aquello era exactamente lo mismo que le habían explicado el día anterior.
+Nadie dijo nada. Doce días antes habrían despreciado una distancia así. Ahora sonaba como una promesa.
 
-Y seguía sonando absurdamente poco científico.
+—Proceda.
 
-—Eso sigue sin explicarme por qué funciona.
+---
 
-—A mí tampoco.
+La membrana amarilla se desvaneció, las estrellas habían cambiado. El optimismo inundo el puente. Helena no se atrevía a compartirla ¿por qué soy tan cobarde?
 
-La respuesta fue tan sincera que desarmó cualquier réplica.
+Helena observó la pantalla táctica. Nuevas posiciones. Nuevas referencias. Nuevos errores por cometer. Pero nuevas opciones también. La oficial de navegación verificó las lecturas antes de hablar.
 
-—Sólo sé que funciona.
+—Confirmamos posición en el destino calculado, señor.
 
-Helena observó a Selkar.
+Nadie aplaudió. Nadie celebró. El alivio era demasiado reciente para eso.
 
-—Y ustedes llaman Vhakar a las consecuencias de esa interacción.
+Cho apoyó una mano sobre el respaldo de un asiento.
 
-—Sí.
+—Es la mejor noticia de las últimas dos semanas.
 
-—Pero tampoco afirmas que Vhakar sea una entidad.
+Miró a Maarten.
 
-Selkar tardó unos segundos en responder.
-
-—No afirmo muchas cosas.
-
-—Eso ya lo hemos notado.
-
-La navegante ignoró el comentario.
-
-—Los Purificadores creen que es una voluntad.
-
-—Los Custodios creen que es una influencia.
-
-—Los Escuchas creen que es una fuente de conocimiento.
-
-—Y tú, ¿qué crees? —preguntó Helena.
-
-Selkar observó la pantalla donde aparecían los registros de Maarten. Luego los parámetros de los campos. Luego a los demás.
-
-—Creo que aún no comprendemos la pregunta correcta.
+—Bienvenido de vuelta, señor Maarten.

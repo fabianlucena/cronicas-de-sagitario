@@ -1,4 +1,4 @@
-# CS01 - Capítulo 06: Cápsulas
+# CS01 - Capítulo 06: Cápsulas - Notas
 
 ## Notas de estructura narrativa
 
@@ -90,11 +90,11 @@ El primer oficial pregunta que pasó con la Santa Sofía, le comentan que logró
 
 ### Corbeta Lanza de Ithar
 
-**Capitán**
+#### Capitán
 
 - (desaparecido)
 
-**Maestre Rheakar Sol**
+#### Maestre Rheakar Sol
 
 - Representa la nave
 - Jefe de tripulación.
@@ -103,14 +103,14 @@ El primer oficial pregunta que pasó con la Santa Sofía, le comentan que logró
 - Principal interlocutor de Cho.
 - Enlace con la tripulación
 
-**Navegante Selkar Nerís**
+#### Navegante Selkar Nerís
 
 - Representa el conocimiento
 - Experto en navegación de la Confluencia.
 - Centinela de los Guardianes del Crepúsculo (clandestino).
-- Custodia conocimientos prohibidos sobre resonancia y campos. 
+- Custodia conocimientos prohibidos sobre resonancia y campos.
 
-**Purificador Tharek Vhal**
+#### Purificador Tharek Vhal
 
 - Representa la ideología
 - Delegado de Misión.
@@ -118,6 +118,7 @@ El primer oficial pregunta que pasó con la Santa Sofía, le comentan que logró
 - En secreto, miembro de la Orden del Noveno Verso. La Orden opera mediante infiltración, manipulación y control de información, por lo que un cargo oficial de supervisión ideológica encaja perfectamente como tapadera.
 
 ---
+
 ### Los desaparecidos
 
 La corbeta disponía originalmente de más cápsulas. Solo se recuperan veintiuna.
@@ -218,7 +219,7 @@ Deben modularse.
 
 Deben sintonizarse.
 
-Esta revelación prepara directamente el conflicto técnico y filosófico del capítulo de Sinterización. 
+Esta revelación prepara directamente el conflicto técnico y filosófico del capítulo de Sinterización.
 
 ---
 
@@ -289,7 +290,7 @@ Esta revelación prepara directamente el conflicto técnico y filosófico del ca
 
 ### Arco de los campos
 
-1. Los campos atraen el fenónmeno Nadia = Vhakar
+1. Los campos atraen el fenómeno Nadia = Vhakar
 2. Al apagar los campos el efecto se atenúa, mucho, muchísimo
 3. Al modular los campos el efecto casi desaparece, pero aparece el murmullo
 4. El murmullo dura unos días.
@@ -307,7 +308,8 @@ Consecuencias:
 - Empeoramiento de Maarten.
 - Los narimi sufren mucho más.
 
-Los supervivientes interpretan esto como una manifestación intensa de Vhakar. 
+Los supervivientes interpretan esto como una manifestación intensa de Vhakar.
+
 #### Fase 2 - Apagado experimental
 
 Cho acepta la prueba de Selkar.
@@ -447,7 +449,7 @@ Yulia se volvió hacia ella.
 
 —Nadia.
 
-Silencio. Y entonces ocurre algo. No en Helena. No en Cho. En los narimi. Rheakar deja de hablar. Selkar se queda inmóvil. Tharek levanta lentamente la vista. Porque acaba de comprender que los sagitarianos ya han tenido contacto con aquello. Entonces uno de los supervivientes vuelve a llevarse una mano a la cabeza. El dolor es cada vez peor. 
+Silencio. Y entonces ocurre algo. No en Helena. No en Cho. En los narimi. Rheakar deja de hablar. Selkar se queda inmóvil. Tharek levanta lentamente la vista. Porque acaba de comprender que los sagitarianos ya han tenido contacto con aquello. Entonces uno de los supervivientes vuelve a llevarse una mano a la cabeza. El dolor es cada vez peor.
 
 Cho observa la escena. No entiende nada. Y es ahí cuando habla Selkar. No porque quiera. Porque ya no puede evitarlo.
 
