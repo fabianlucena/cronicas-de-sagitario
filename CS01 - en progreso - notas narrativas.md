@@ -404,7 +404,7 @@ O si la está disolviendo lentamente dentro de algo inmenso.
 
 Y esa incertidumbre resulta mucho más aterradora que Nadia.
 
----
+***
 
 ### Los Vigilantes
 
