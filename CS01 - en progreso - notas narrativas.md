@@ -1,706 +1,591 @@
-# CS01 - Capítulo 06: Cápsulas - Notas
+# CS01 - Capítulo 07: Murmullo - Notas
 
-## Notas de estructura narrativa
+## Capítulo 07: Murmullo - Notas Narrativas
 
-### Función del capítulo
+### Notas de estructura narrativa
 
-Este es el momento en que la expedición deja de perseguir rastros y encuentra supervivientes reales de la misión diplomática desaparecida. La búsqueda cambia de naturaleza. Ya no trabajan con restos, registros e hipótesis. Ahora tienen testigos, víctimas y nuevos actores con agendas propias. El capítulo sirve además para introducir a los narimi como conocedores de la Confluencia y sembrar el conflicto entre purificadores, navegantes y sagitarianos.
+#### Función del capítulo
+
+El Murmullo deja de ser un fenómeno extraño y se convierte en la experiencia central de la expedición.
+
+Todos lo sienten.
+
+Nadie sabe qué es.
+
+Nadie puede aislarlo.
+
+Nadie puede escapar de él.
+
+La pregunta que atraviesa el capítulo no es si existe una inteligencia detrás del fenómeno.
+
+La pregunta es mucho más inquietante:
+
+**¿La expedición está participando en el nacimiento de algo nuevo o está siendo absorbida por algo más grande?**
+
+El capítulo debe transmitir una sensación orgánica constante.
+
+No se menciona explícitamente ninguna analogía biológica.
+
+Sin embargo, las escenas, los comportamientos colectivos y las percepciones de los personajes deben sugerir simultáneamente dos interpretaciones incompatibles:
+
+* algo está creciendo y organizándose;
+* algo está incorporando y descomponiendo individualidades.
+
+Ambas lecturas deben parecer válidas.
+
+***
+
+#### Situación inicial
+
+Día 34 de misión.
+
+La flota emerge de un nuevo puente de salto.
+
+Por primera vez en semanas aparece un sol normal.
+
+Amarillo.
+
+Estable.
+
+Familiar.
+
+La visión provoca una reacción emocional inesperada en la tripulación.
+
+Muchos permanecen observándolo durante minutos.
+
+Parece una imagen sacada de casa.
+
+Los sensores continúan degradados.
+
+No pueden determinar con precisión dónde se encuentran.
+
+No saben si avanzan hacia el objetivo o si simplemente vagan por la Confluencia.
+
+Sin embargo, el sistema contiene algo interesante.
+
+Un planeta rocoso.
+
+Atmósfera respirable con asistencia mínima.
+
+Ecosistemas complejos.
+
+Vida abundante.
+
+No existen señales tecnológicas.
+
+No hay ciudades.
+
+No hay inteligencia detectable.
+
+Solo evolución.
+
+Solo naturaleza.
+
+Por primera vez desde el ingreso a la Confluencia aparece una oportunidad científica genuina.
+
+***
+
+#### La oportunidad de Takoda
+
+Takoda lidera una expedición de reconocimiento.
+
+La misión tiene un valor científico enorme.
+
+El planeta alberga linajes evolutivos imposibles de clasificar según los parámetros conocidos.
+
+Existen criaturas con características similares a:
+
+* primates;
+* reptiles;
+* mamíferos;
+* aves.
+
+Ninguna encaja completamente en esas categorías.
+
+Algunas parecen representar ramas evolutivas alternativas.
+
+El descubrimiento devuelve entusiasmo a parte de la tripulación.
+
+Durante unas horas vuelven a sentirse exploradores.
+
+No supervivientes.
+
+No refugiados.
+
+Exploradores.
+
+La sensación desaparece rápidamente.
+
+***
+
+#### El Murmullo cambia
+
+La modulación de los campos continúa funcionando.
+
+Las migrañas han desaparecido.
+
+Las crisis asociadas a Nadia son cada vez más raras.
+
+Pero algo nuevo ocupa su lugar.
+
+El Murmullo.
+
+Al principio parece una curiosidad.
+
+Después una incomodidad.
+
+Finalmente una presencia permanente.
+
+Todos lo sienten.
+
+Incluso Helena.
+
+***
+
+#### Una mente compartida imperfecta
+
+Las conversaciones adquieren algo extraño.
+
+Las personas terminan frases que nadie había pronunciado.
+
+Dos individuos separados por cubiertas enteras llegan simultáneamente a la misma idea.
+
+Grupos enteros sueñan con los mismos lugares.
+
+Los recuerdos comienzan a superponerse.
+
+No de forma dramática.
+
+De forma cotidiana.
+
+Una historia escuchada durante el desayuno reaparece horas después como si hubiese sido vivida personalmente.
+
+Las certezas comienzan a erosionarse.
+
+***
+
+#### El proceso
+
+La expedición empieza a comportarse como una totalidad.
+
+Los horarios se sincronizan.
+
+Las rutinas convergen.
+
+Las decisiones colectivas surgen antes de ser discutidas.
+
+Las reuniones parecen confirmar conclusiones alcanzadas previamente por todos.
+
+Algunos encuentran consuelo en ello.
+
+Otros sienten terror.
+
+Cada nuevo episodio puede interpretarse de dos maneras.
+
+Como integración.
+
+O como pérdida.
+
+Como cooperación.
+
+O como absorción.
+
+Nadie encuentra argumentos definitivos.
+
+***
+
+#### Nadia se desvanece
+
+Cada vez menos personas afirman verla.
+
+Las apariciones continúan existiendo.
+
+Pero son escasas.
+
+La figura de Nadia deja de ocupar el centro de la preocupación.
+
+El verdadero problema ahora es la dificultad para distinguir qué pensamientos son propios.
+
+La medicación regresa.
+
+No para combatir a Nadia.
+
+Sino para preservar la estabilidad cognitiva.
+
+***
+
+#### El estrecho de Magallanes
+
+La expedición bautizó anteriormente un corredor gravitatorio con el nombre de Estrecho de Magallanes.
+
+Ahora la comparación adquiere un significado distinto.
+
+Ya no observan el estrecho.
+
+Lo están atravesando.
+
+Como los antiguos navegantes terrestres.
+
+Avanzan sin mapas.
+
+Sin referencias fiables.
+
+Sin posibilidad de regresar.
+
+Sin saber cuánto falta para alcanzar una salida.
+
+Cho reconoce en privado que ni siquiera puede asegurar que continúen avanzando en la dirección correcta.
+
+Siguen adelante porque detenerse parece aún más peligroso.
+
+***
+
+#### Deterioro de la moral
+
+El Murmullo desgasta a la tripulación.
+
+Dormir deja de proporcionar descanso.
+
+La intimidad mental parece desaparecer.
+
+Las personas comienzan a desconfiar unas de otras.
+
+La autoridad del capitán se debilita.
+
+No por errores concretos.
+
+Por la sensación creciente de que nadie sabe realmente qué está ocurriendo.
+
+***
+
+#### Nace San Antonio
+
+Aparece un grupo informal de oposición.
+
+No poseen una ideología clara.
+
+No tienen un plan real.
+
+Solo una convicción:
+
+La expedición debe regresar.
+
+El nombre del grupo permanece aparentemente arbitrario.
+
+Nadie explica su origen.
+
+Todavía.
+
+Su discurso gana adeptos entre oficiales, civiles y tripulantes.
+
+***
+
+#### Los rituales
+
+Algunos miembros de San Antonio comienzan a interpretar el Murmullo como una forma de comunicación.
+
+Realizan reuniones clandestinas.
+
+Meditaciones colectivas.
+
+Rituales improvisados.
+
+Invocaciones.
+
+Los narimi reaccionan con profundo rechazo.
+
+Consideran aquellas prácticas peligrosas y ofensivas.
+
+Las tensiones culturales se vuelven abiertas.
+
+***
+
+#### Maarten
+
+Maarten intenta mantener la comunicación entre todos los sectores.
+
+Habla con Cho.
+
+Habla con Helena.
+
+Habla con los narimi.
+
+Habla con San Antonio.
+
+Cada bando cree que puede atraerlo hacia su posición.
+
+Maarten intenta evitar una fractura.
+
+Sin darse cuenta se transforma en un actor central del conflicto.
+
+***
+
+#### La primera muerte
+
+Un integrante de San Antonio rechaza los rituales.
+
+Critica la creciente radicalización del movimiento.
+
+Poco después aparece muerto.
+
+No existen evidencias claras.
+
+No hay testigos.
+
+No se puede determinar si fue un accidente, un suicidio o un asesinato.
+
+La investigación fracasa.
+
+Por primera vez un miembro de la expedición muere a manos, quizás, de otro miembro de la expedición.
+
+***
+
+#### Escalada
+
+Las discusiones se convierten en insubordinación.
+
+Aparecen sabotajes menores.
+
+Retrasos deliberados.
+
+Negativas a cumplir órdenes.
+
+Enfrentamientos verbales entre sagitarianos y narimi.
+
+La convivencia comienza a deteriorarse.
+
+El Murmullo ya no es una curiosidad científica.
+
+Es una crisis social.
+
+***
+
+#### Clímax
+
+Tras un nuevo salto, San Antonio decide actuar.
+
+Un grupo organizado intenta tomar el puente de la Magallanes.
+
+Solo entonces se comprende el significado de su nombre.
+
+Como la nave San Antonio de la expedición histórica de Magallanes, desean abandonar el viaje.
+
+Renunciar a la travesía.
+
+Regresar.
+
+Aunque nadie conozca el camino de vuelta.
+
+***
+
+#### Final
+
+El intento fracasa.
+
+Las fuerzas leales recuperan rápidamente el control.
+
+La violencia deja una marca permanente.
+
+Cinco muertos entre ambos bandos.
+
+Dieciocho heridos.
+
+La confianza desaparece.
+
+La expedición comprende que la mayor amenaza ya podría no encontrarse fuera de la flota.
+
+Mientras las naves se preparan para continuar avanzando, Helena contempla los informes médicos y psicológicos.
+
+La misma pregunta regresa una y otra vez.
+
+No sabe si el Murmullo está reuniendo a la expedición para que se convierta en algo nuevo.
+
+O si la está disolviendo lentamente dentro de algo inmenso.
+
+Y esa incertidumbre resulta mucho más aterradora que Nadia.
 
 ---
 
-### Situación inicial
+### Los Vigilantes
 
-Día 27 de misión.
-Día 12 dentro de la Confluencia.
-11 semanas hasta el colapso.
+La aparición del Murmullo genera una reacción inesperada entre los supervivientes narimi.
 
-La tripulación vive bajo presión constante.
+Mientras los sagitarianos discuten teorías psicológicas, técnicas o médicas, varios navegantes y custodios reconocen aspectos familiares del fenómeno.
 
-Los fenómenos asociados a la Presencia continúan:
+Comienzan a emitir advertencias.
 
-- sueños compartidos;
-- voces;
-- recuerdos ajenos;
-- sensación de ser observados.
+No hablan de posesión.
 
-La moral se encuentra deteriorada.
+No hablan de entidades malignas.
 
----
+Hablan de algo peor.
 
-### Apertura
+Hablan de pérdida gradual del yo.
 
-Helena da el primer paso para abordar la Magallanes. Suena una nueva alarma de navegación. Al principio parece otro incidente menor. Entonces llegan las detecciones.
+Sus advertencias son ignoradas por gran parte de la tripulación.
 
-- una cápsula;
-- siete cápsulas;
-- dieciocho cápsulas;
-- veintiuna cápsulas.
+Muchos los consideran supersticiosos.
 
-Finalmente se informa:
+Otros creen que intentan recuperar influencia política.
 
-- 186 supervivientes narimi.
+Sin embargo continúan insistiendo.
 
-Se cancela la salida de la Magallanes, Helena siente alivio, pero teme sentir esperanza. La expedición inicia inmediatamente la operación de rescate. Cho: "Han estado 27 días en cápsulas de evacuación, no los haré esperar un minuto más"
+***
 
----
+### El grupo de los Vigilantes
 
-### Las cápsulas
+Un pequeño grupo de narimi comienza a reunirse regularmente.
 
-Las cápsulas son refugios colectivos narimi.
+No buscan poder.
 
-Capacidad nominal:
+No intentan controlar la expedición.
 
-- 15 ocupantes por cápsula.
+Su objetivo es vigilar.
 
-Las 21 cápsulas contienen 186 supervivientes.
+Registrar síntomas.
 
-Se encuentran semanas después de la destrucción de una corbeta de escolta perteneciente a la misión diplomática desaparecida. La distribución irregular de ocupantes revela una evacuación caótica y realizada bajo crisis.
+Detectar cambios.
 
----
+Proteger a quienes todavía conservan claridad mental.
 
-### Reconstrucción de la tragedia
+Se hacen llamar informalmente los Vigilantes.
 
-A partir de entrevistas fragmentarias se reconstruye una historia incompleta.
+Su grupo es pequeño.
 
-La corbeta Lanza de Ithar emerge dañada tras el combate.
+Está formado principalmente por:
 
-Poco después pierde potencia y capacidad de maniobra.
+* Selkar;
+* algunos custodios;
+* varios navegantes;
+* unos pocos supervivientes de la Lanza de Ithar.
 
-La nave queda atrapada por la gravedad de la enana marrón del sistema.
+Están confinados en la Alejandro.
 
-La evacuación se prolonga durante horas.
+No poseen armas.
 
-Las cápsulas no fueron lanzadas simultáneamente.
+No representan una amenaza militar.
 
-Cada nueva cápsula exigía mantener operativos sistemas que se estaban apagando.
+Representan una amenaza ideológica.
 
-Muchos supervivientes creen que el capitán permaneció a bordo para continuar coordinando los lanzamientos.
+***
 
-Nadie sabe exactamente qué ocurrió.
+### Advertencias
 
-Nadie vio morir al capitán.
+Los Vigilantes sostienen una teoría inquietante.
 
-No existe prueba definitiva.
+El Murmullo no elimina la conciencia de forma repentina.
 
-Su figura comienza a adquirir dimensiones legendarias.
+La vuelve permeable.
 
-El primer oficial pregunta que pasó con la Santa Sofía, le comentan que logró escapar y que la están buscando. Los felicitan por su arrojo en batalla y la oportunidad que le dieron de escapar.
+Las personas siguen sintiéndose ellas mismas.
 
----
+Precisamente por eso resulta peligroso.
 
-### Corbeta Lanza de Ithar
+Comparan el fenómeno con una corriente marina.
 
-#### Capitán
+Nadie nota cuándo empieza a desplazarse.
 
-- (desaparecido)
+Solo descubre que ha sido arrastrado cuando intenta regresar.
 
-#### Maestre Rheakar Sol
+***
 
-- Representa la nave
-- Jefe de tripulación.
-- Coordinador de la evacuación.
-- Portavoz informal de los supervivientes.
-- Principal interlocutor de Cho.
-- Enlace con la tripulación
+#### Posible diálogo
 
-#### Navegante Selkar Nerís
-
-- Representa el conocimiento
-- Experto en navegación de la Confluencia.
-- Centinela de los Guardianes del Crepúsculo (clandestino).
-- Custodia conocimientos prohibidos sobre resonancia y campos.
-
-#### Purificador Tharek Vhal
-
-- Representa la ideología
-- Delegado de Misión.
-- Representante religioso y doctrinal embarcado.
-- En secreto, miembro de la Orden del Noveno Verso. La Orden opera mediante infiltración, manipulación y control de información, por lo que un cargo oficial de supervisión ideológica encaja perfectamente como tapadera.
-
----
-
-### Los desaparecidos
-
-La corbeta disponía originalmente de más cápsulas. Solo se recuperan veintiuna.
-
-Nadie sabe:
-
-- cuántas fueron destruidas;
-- cuántas se perdieron;
-- cuántas nunca llegaron a ser lanzadas;
-- cuántas continúan desaparecidas.
-
-Esto abre un misterio para capítulos posteriores.
-
----
-
-### El Purificador
-
-Entre los supervivientes aparece un purificador. Será uno de los principales antagonistas ideológicos. Creía que la tripulación había sido contaminada por Vhakar. Sostenía que los supervivientes no debían regresar a territorio habitado.
-
-Intentó permanecer en la corbeta. No por cobardía. No por desesperación. Por convicción. Pensaba que estaba evitando que la corrupción se propagara.
-
-El capitán ordenó que fuera evacuado contra su voluntad.
-Fue arrastrado a una cápsula y obligado a sobrevivir.
-
----
-
-### Caracterización del Purificador
-
-Elemento importante:
-
-No odia al capitán. Lo admira. Lo considera honorable. Simplemente, cree que se equivocó.
-
-Posible frase:
-
-> "Era un buen hombre. Por eso, lamento más que nadie la decisión que tomó."
-
-Esto lo vuelve más complejo y peligroso.
-
-No actúa por fanatismo vacío.
-
-Actúa porque cree sinceramente que intenta salvar a la galaxia.
-
----
-
-### Primer contacto cultural
-
-Inmediatamente, al dejar las cápsulas, los narimi sufren fuertes dolores de cabeza.
-
-Los sagitarianos asumen que es consecuencia de la Confluencia.
-
-Los narimi no están de acuerdo.
-
-Uno de ellos comenta:
-
-> "La ira de Vhakar es intensa aquí."
-
-Helena pregunta qué significa.
-
-Descubren que los narimi llaman **Vhakar** a lo que los sagitarianos han comenzado a llamar **Nadia**.
-
-No descubren un fenómeno nuevo.
-
-Descubren que ambas culturas ya conocen el mismo fenómeno bajo nombres distintos.
-
----
-
-### Primer indicio de conocimiento oculto
-
-Entre los supervivientes hay miembros de la orden del crepúsculo.
-
-Uno de ellos observa algo extraño.
-
-Pregunta:
-
-> "¿Tiene algún tipo de escudo de campo de gravedad activo?"
-
-La respuesta es sí.
-
-El navegante explica que el problema no es la falta de protección.
-
-El problema es la configuración de los campos.
-
-Afirma que existe un conocimiento extremadamente restringido.
-
-Un conocimiento que no se enseña públicamente.
-
-Ni siquiera en la Academia de Navegación.
-
----
-
-### El secreto
-
-Los campos amortiguadores no pueden simplemente oponerse a la Confluencia.
-
-Deben armonizarse con ella.
-
-Deben modularse.
-
-Deben sintonizarse.
-
-Esta revelación prepara directamente el conflicto técnico y filosófico del capítulo de Sinterización.
-
----
-
-## Escaleta del capítulo
-
-### Escena 1. Otra alarma más
-
-- Helena regresa a la Magallanes.
-- Suena una alarma de navegación.
-- Irritación y cansancio acumulado.
-
-### Escena 2. Contacto
-
-- Primera detección.
-- El número de cápsulas aumenta progresivamente.
-- Se confirma la presencia de supervivientes.
-
-### Escena 3. Carrera de rescate
-
-- La Magallanes maniobra para interceptar.
-- Cho prioriza el rescate.
-- Comienza la recuperación de cápsulas.
-
-### Escena 4. Apertura de las primeras cápsulas
-
-- Primeros supervivientes.
-- Estado físico variado.
-- Impacto emocional en la tripulación.
-
-### Escena 5. Vhakar
-
-- Narimi sufren dolores de cabeza.
-- Mención de Vhakar.
-- Descubrimiento de que Vhakar y Nadia son nombres distintos para la misma presencia.
-
-### Escena 6. Algo no encaja
-
-- Los síntomas empeoran.
-- Un navegante observa comportamientos extraños.
-- Pregunta por los campos amortiguadores.
-
-### Escena 7. Los relatos del desastre
-
-- Entrevistas preliminares.
-- Reconstrucción parcial de la destrucción de la corbeta.
-- Aparición de la figura del capitán desaparecido.
-
-### Escena 8. El hombre que no quería vivir
-
-- Presentación del Purificador.
-- Se descubre que fue evacuado contra su voluntad.
-- Primer enfrentamiento verbal con Cho o Helena.
-
-### Escena 9. El conocimiento prohibido
-
-- Explicación de la modulación.
-- Cho y Helena descubren que los narimi poseen conocimientos desconocidos para ellos.
-- Revelación: los campos están empeorando la situación.
-
-### Escena 10. Nuevo rumbo
-
-- La expedición comprende que los supervivientes no son simples víctimas.
-- Algunos de ellos entienden la Confluencia mejor que los sagitarianos.
-- Cierre del capítulo con la promesa de enseñar la técnica de sintonización.
-- Maarten se recupera.
-
----
-
-### Arco de los campos
-
-1. Los campos atraen el fenómeno Nadia = Vhakar
-2. Al apagar los campos el efecto se atenúa, mucho, muchísimo
-3. Al modular los campos el efecto casi desaparece, pero aparece el murmullo
-4. El murmullo dura unos días.
-5. Los campos se pueden modular de otra manera para evitar el murmullo y el ambiente vuelve a la normalidad. Pero esto convierte a la flota en un elemento hostil en la Confluencia y comienzan los ataques.
-
-#### Fase 1 - Campos incompatibles
-
-Los campos sagitarianos interfieren con la Confluencia.
-
-Consecuencias:
-
-- Migrañas.
-- Desorientación.
-- Alteraciones cognitivas.
-- Empeoramiento de Maarten.
-- Los narimi sufren mucho más.
-
-Los supervivientes interpretan esto como una manifestación intensa de Vhakar.
-
-#### Fase 2 - Apagado experimental
-
-Cho acepta la prueba de Selkar.
-
-Los campos se apagan durante unos minutos.
-
-Consecuencias:
-
-- Las migrañas disminuyen inmediatamente.
-- Los síntomas remiten.
-- Se confirma la hipótesis.
-
-Aquí no aparece todavía el Murmullo.
-
-Porque la nave está sin protección y nadie piensa mantener ese estado mucho tiempo.
-
-#### Fase 3 - Modulación de Selkar
-
-Los campos vuelven a activarse.
-
-Ahora están sintonizados.
-
-Consecuencias:
-
-- Desaparecen las migrañas.
-- Maarten mejora.
-- La medicación se reduce.
-- La tripulación empieza a recuperarse.
-
-Pero aparece algo nuevo:
-
-> El Murmullo.
-
-No como una voz.
-
-No como una entidad.
-
-Como un fenómeno sutil.
-
-Intuiciones.
-
-Pensamientos extraños.
-
-Coincidencias improbables.
-
-Sueños más vívidos.
-
-Ideas que parecen surgir de ninguna parte.
-
-Eso preserva la ambigüedad.
-
-#### Fase 4 - Comprensión
-
-Aquí aparece la discusión de Helena.
-
-La pregunta ya no es:
-
-> ¿Existe Vhakar?
-
-La pregunta es:
-
-> ¿Estamos observando un fenómeno cognitivo?
-
-El Murmullo se convierte en una experiencia compartida.
-
-No en una prueba de una entidad.
-
-#### Fase 5 - Segunda modulación
-
-Y aquí sí está el gran descubrimiento.
-
-Varela encuentra una segunda configuración.
-
-Los campos ya no sólo son compatibles.
-
-Ahora son repelentes.
-
-Consecuencias:
-
-- El Murmullo desaparece.
-- La tripulación vuelve a la normalidad.
-- La influencia cognitiva disminuye drásticamente.
-
-Todo parece perfecto.
-
-Y entonces empiezan los ataques.
-
-Eso genera una estructura muy elegante:
-
-| Configuración | Migrañas | Murmullo | Ataques |
-| ------------- | -------- | -------- | ------- |
-| Original      | Sí       | No       | No      |
-| Modulada      | No       | Sí       | No      |
-| Repelente     | No       | No       | Sí      |
-
-Y ahí tienes un auténtico misterio científico.
-
-Nadie sabe cuál es la configuración correcta.
-
-Los purificadores prefieren la tercera.
-
-Los custodios probablemente prefieren la segunda.
-
-Helena no tiene suficientes datos.
-
-Cho quiere la que mantenga viva a la tripulación.
-
----
-
-### Diálogo Revelación Nadia = Vhakar
-
-—Capitán. El maestre Rheakar Sol.
-
-—Bienvenidos a bordo. Quiero que sepan que estamos a disposición.
-
-—Permítame presentarles al Delegado Tharek Vhal y al Navegante Selkar Nerís.
-
-—La ira de Vhakar es intensa en esta nave —dijo otros de los rescatados agarrándoze la cabeza.
-
-—¿Vhakar? —preguntó Patel.
-
-—El demonio de los narimi —dijo Yulia.
-
-El superviviente levantó la vista.
-
-—¿No conocen a Vhakar?
-
-—Sí, lo conocemos —dijo Helena.
-
-Yulia se volvió hacia ella.
-
-—¿Lo conocemos?
-
-—Sí.
-
-—¿Vhakar?
-
-—Nadia.
-
-Silencio. Y entonces ocurre algo. No en Helena. No en Cho. En los narimi. Rheakar deja de hablar. Selkar se queda inmóvil. Tharek levanta lentamente la vista. Porque acaba de comprender que los sagitarianos ya han tenido contacto con aquello. Entonces uno de los supervivientes vuelve a llevarse una mano a la cabeza. El dolor es cada vez peor.
-
-Cho observa la escena. No entiende nada. Y es ahí cuando habla Selkar. No porque quiera. Porque ya no puede evitarlo.
-
-—Capitán.
-
-—¿Sí?
-
-—¿Está utilizando algún tipo de campo de proyección gravitacional?
-
-Cho parpadea.
-
-—Sí.
-
-—¿Cómo lo sabe?
-
-—Es solamente una hipótesis.
-
-Selkar observó a los supervivientes.
-
-—¿Podría pedirle que lo apagara por un momento?
-
-Tharek giró lentamente la cabeza hacia Selkar. Selkar evitó su mirada. Fue suficiente.
-
-—¿Selkar? ¿Verdad?
-
-—Sí, capitán.
-
-—Acompáñeme a mi oficina.
-
-Cho miró a Varela.
-
-—Tú también vienes.
-
----
-
-### El fenómeno Vhakar
-
-Maarten dormía por primera vez en días.
-
-Los monitores seguían mostrando valores preocupantes, pero ya no alarmantes. La medicación había comenzado a reducirse y los dolores de cabeza de los supervivientes narimi eran cada vez menos frecuentes.
-
-En la enfermería se había instalado una sensación extraña.
-
-No de victoria.
-
-De alivio.
-
-Era más de lo que habían tenido durante semanas.
-
-Helena observaba los registros cuando escuchó la voz de Tharek.
-
-—No deberían sentirse tranquilos.
-
-Nadie respondió.
-
-—La ausencia de síntomas no demuestra que el peligro haya desaparecido.
-
-—También podría significar que ya no percibimos el daño —dijo Patel.
-
-Tharek se cruzó de brazos.
-
-—Eso es exactamente lo que diría Vhakar.
-
-Patel suspiró.
-
-—Otra vez estamos dándole personalidad a un fenómeno.
-
-—Porque tiene personalidad.
-
-—No. Porque ustedes creen que la tiene.
-
-Tharek alzó una ceja.
-
-Helena dejó la tableta sobre una mesa.
-
-—Los seres humanos llevamos haciendo eso desde antes de salir de nuestro planeta.
-
-—¿Comparas a Vhakar con una superstición?
-
-—Comparo vuestra interpretación con miles de interpretaciones similares.
-
-Selkar permanecía en silencio.
-
-Escuchaba.
-
-—Cuando mis antepasados veían una tormenta —continuó Helena— no veían cargas eléctricas en la atmósfera. Veían a Thor.
-
-Yulia sonrió.
-
-—El dios del trueno.
-
-—Exacto.
-
-Helena asintió.
-
-—Durante siglos fue una explicación perfectamente razonable.
-
-Miró a Tharek.
-
-—El fenómeno era real.
-
-—La interpretación no necesariamente.
-
-Tharek no respondió.
-
-Helena continuó.
-
-—Lo mismo ocurrió con volcanes, terremotos, sequías, eclipses.
-
-—¿Y Vhakar es un eclipse?
+—¿Está diciendo que alguien controla nuestros pensamientos? —pregunta Helena.
 
 —No.
 
-—Entonces tu ejemplo carece de valor.
+—Entonces no entiendo el peligro.
 
-—No he terminado.
+Selkar tarda en responder.
 
-La antropóloga caminó lentamente entre las literas.
+—Porque sigue creyendo que el peligro consiste en perder sus pensamientos.
 
-—Los griegos atribuían el fuego de las forjas a Hefesto.
-
-—Los mares a Poseidón.
-
-—La cosecha a Deméter.
-
-—La guerra a Ares.
-
-—Se asignaba una voluntad allí donde existía un fenómeno.
-
-Patel sonrió.
-
-—Es una estrategia cognitiva bastante común.
-
-—Exacto.
-
-Helena señaló las pantallas médicas.
-
-—Tenemos dolores de cabeza.
-
-—Alteraciones cognitivas.
-
-—Sueños compartidos.
-
-—Experiencias subjetivas extrañas.
-
-—Y una cultura que lleva siglos conviviendo con ellas.
-
-Miró a Tharek.
-
-—No me sorprende que terminaran llamándolo Vhakar.
-
-El purificador sostuvo la mirada.
-
-—Porque necesitas creer que es un fenómeno.
+—¿Y no es así?
 
 —No.
 
-Helena negó con la cabeza.
+—Entonces explíquelo.
 
-—Porque soy antropóloga.
+—El verdadero peligro es que llegue un momento en que ya no quiera recuperarlos.
 
-El silencio se instaló unos segundos.
+***
 
-—Cuando una cultura da nombre a algo —continuó— eso no demuestra que haya descubierto una persona.
+#### Otro diálogo
 
-—Demuestra que ha descubierto una experiencia.
+—Todo el mundo comparte sueños —dice un oficial—. Eso no prueba nada.
 
-Selkar levantó finalmente la vista.
+—No —responde Selkar—. Lo preocupante no es que compartan sueños.
 
-—Eso es más razonable.
+—¿Entonces qué?
 
-Todos lo miraron.
+—Que empiecen a compartir deseos.
 
-—¿Estás de acuerdo con ella? —preguntó Tharek.
+***
 
-—Estoy de acuerdo en que ambas cosas son distintas.
+### Radicalización narimi
 
-—¿Fenómeno y persona?
+Las advertencias constantes llevan a algunos narimi a otra conclusión.
 
-—Experiencia e interpretación.
+Si el Murmullo es peligroso, entonces la convivencia estrecha con los sagitarianos afectados también lo es.
 
-La respuesta pareció irritar al purificador.
+Surge una facción radical mucho más pequeña.
 
-—Siempre respondes así.
+No son violentos.
 
-—Porque es cierto.
+No tienen medios para serlo.
 
-Selkar apoyó los antebrazos sobre las rodillas.
+Pero comienzan a exigir:
 
-—Sabemos que la experiencia existe.
+* aislamiento;
+* restricciones;
+* reducción del contacto;
+* suspender ciertas actividades sociales.
 
-—No sabemos qué significa.
+Consideran que la tripulación ya muestra signos evidentes de deterioro.
 
-—¿Tú también crees que es una persona?
+Esto provoca nuevas tensiones.
 
-—No.
+***
 
-—Creo que están discutiendo sobre la palabra equivocada.
+### Contraste con San Antonio
 
-—¿Cuál sería la correcta? —pregunta Patel.
+Las dos facciones terminan reflejándose entre sí.
 
-—El Murmullo.
+#### San Antonio
 
-—Los Purificadores lo llaman tentación.
+Quiere regresar.
 
-—Los Custodios lo llaman influencia.
+Quiere abandonar la misión.
 
-—Los Escuchas lo llaman conocimiento.
+Cree que el peligro está afuera.
 
-—Pero todos hablan del Murmullo.
+#### Vigilantes radicales
 
-Tharek baja la vista.
+Quieren permanecer.
 
-—Sabemos que el Murmullo existe.
+Quieren continuar.
 
-—No sabemos qué es.
+Creen que el peligro ya está dentro de la flota.
 
-—Sabemos que la Confluencia altera la conciencia.
+Ambos grupos nacen del mismo miedo.
 
-—No sabemos por qué.
+Pero llegan a conclusiones completamente opuestas.
 
-Helena observó a Selkar con interés.
+***
 
-Era la primera vez que el navegante se pronunciaba de manera tan abierta.
+### Función dramática
 
-—Entonces tú tampoco crees que Vhakar sea una entidad.
+Cuando finalmente ocurre el intento de tomar el puente, los Vigilantes quedan reivindicados.
 
-Selkar tardó unos segundos en responder.
+No porque hubieran predicho un motín.
 
-—Creo que ésa es la pregunta equivocada.
+Sino porque llevaban todo el capítulo advirtiendo lo mismo:
 
-Yulia soltó una carcajada.
+> "El Murmullo no destruye una expedición.
+>
+> La convence de destruirse sola."
 
-—Claro que lo es.
+Y esa frase podría convertirse en una de las ideas centrales del capítulo.
 
-—¿Y cuál es la correcta?
-
-Selkar observó a Maarten, dormido en la cama.
-
-Luego las pantallas.
-
-Luego los supervivientes narimi.
-
-—La pregunta correcta es por qué algo que comprendemos tan poco es capaz de producir efectos tan precisos.
-
-Nadie respondió.
-
-Ni siquiera Tharek.
-
-Porque por primera vez en toda la conversación nadie estaba discutiendo sobre religión.
-
-Estaban discutiendo sobre evidencia.
-
-Y eso era mucho más incómodo.
+Esto además conecta muy bien con el título de la segunda novela, **[CS02 - Los Vigilantes.md](https://onedrive.live.com/?cid=6F51328D8D7B2F60\&id=6F51328D8D7B2F60!s6a7354fc8bdc46e884ea98d40f838ae9\&EntityRepresentationId=1be7e781-d962-4cca-8411-759c2cea1e1c)**, porque permite sembrar desde aquí el origen conceptual de ese nombre y el papel cultural de los Vigilantes dentro de la historia narimi.
