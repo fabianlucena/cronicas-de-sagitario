@@ -428,7 +428,7 @@ Muchos los consideran supersticiosos.
 
 Otros creen que intentan recuperar influencia política.
 
-Sin embargo continúan insistiendo.
+Sin embargo, continúan insistiendo.
 
 ***
 
@@ -580,7 +580,7 @@ Cuando finalmente ocurre el intento de tomar el puente, los Vigilantes quedan re
 
 No porque hubieran predicho un motín.
 
-Sino porque llevaban todo el capítulo advirtiendo lo mismo:
+Si no porque llevaban todo el capítulo advirtiendo lo mismo:
 
 > "El Murmullo no destruye una expedición.
 >
@@ -588,4 +588,4 @@ Sino porque llevaban todo el capítulo advirtiendo lo mismo:
 
 Y esa frase podría convertirse en una de las ideas centrales del capítulo.
 
-Esto además conecta muy bien con el título de la segunda novela, **[CS02 - Los Vigilantes.md](https://onedrive.live.com/?cid=6F51328D8D7B2F60\&id=6F51328D8D7B2F60!s6a7354fc8bdc46e884ea98d40f838ae9\&EntityRepresentationId=1be7e781-d962-4cca-8411-759c2cea1e1c)**, porque permite sembrar desde aquí el origen conceptual de ese nombre y el papel cultural de los Vigilantes dentro de la historia narimi.
+Esto además conecta muy bien con el título de la segunda novela, CS02 - Los Vigilantes, porque permite sembrar desde aquí el origen conceptual de ese nombre y el papel cultural de los Vigilantes dentro de la historia narimi.

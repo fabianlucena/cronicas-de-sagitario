@@ -1,4 +1,4 @@
-# CRÓNICASHas visto alguna vez el interior de un agujero neDE SAGITARIO
+# CRÓNICAS DE SAGITARIO - Biblia
 
 ## Biblia del Universo v1.0
 
@@ -2141,6 +2141,217 @@ Muchos narimis utilizan indistintamente expresiones como:
 - la Corrupción.
 
 La mayoría desconoce la naturaleza real del proceso que los estudiosos modernos denominan integración.
+
+###### Fases de la peste
+
+Los **narimi** lo interpretan como una relación progresiva con Vhakar.
+
+Los **sagitarianos** lo describen como un proceso cognitivo y psicológico.
+
+| Narimi                   | Sagitariano | Característica principal |
+| ------------------------ | ----------- | ------------------------ |
+| La Presencia de Vhakar   | Inducción   | Algo está ahí            |
+| La Voz de Vhakar         | Murmullo    | Algo comunica            |
+| El Pensamiento de Vhakar | Duda        | Algo influye             |
+| La Promesa de Vhakar     | Aceptación  | Algo convence            |
+| La Victoria de Vhakar    | Integración | Algo sustituye           |
+
+###### Primera fase - La Presencia de Vhakar - Inducción
+
+####### Experiencia subjetiva
+
+La persona comienza a sentir que no está sola.
+
+No escucha voces.
+
+No recibe mensajes.
+
+Simplemente experimenta la sensación persistente de que existe una segunda consciencia observando.
+
+Síntomas
+
+- sensación de presencia;
+- sensación de ser observado;
+- aumento de la vigilancia;
+- dificultad para relajarse;
+- incomodidad difícil de explicar.
+
+Interpretación narimi
+
+Vhakar ha fijado la mirada sobre la persona.
+
+Interpretación sagitariana
+
+Inducción cognitiva temprana.
+
+Los individuos desarrollan una percepción persistente de compañía o vigilancia sin estímulos identificables.
+
+###### Segunda fase - La Voz de Vhakar - Murmullo
+
+####### Experiencia subjetiva
+
+La sensación de presencia evoluciona hacia comunicación.
+
+No suele manifestarse como una voz clara.
+
+Aparece como:
+
+- susurros;
+- pensamientos extraños;
+- frases incompletas;
+- ideas que parecen proceder de algún lugar cercano pero inaccesible.
+
+Síntomas
+
+- conversaciones interiores más intensas;
+- percepción de palabras aisladas;
+- fragmentos de significado;
+- dificultad para determinar el origen de ciertos pensamientos.
+
+Interpretación narimi
+
+Vhakar habla.
+
+Interpretación sagitariana
+
+Murmullo.
+
+Aparecen señales cognitivas persistentes cuya procedencia resulta imposible de determinar.
+
+###### Tercera fase - El Pensamiento de Vhakar - Duda
+
+####### Experiencia subjetiva
+
+La voz deja de percibirse como algo externo.
+
+Empieza a mezclarse con el pensamiento normal.
+
+La persona sigue sintiéndose dueña de sí misma.
+
+Pero ciertas ideas regresan una y otra vez.
+
+Síntomas
+
+- sueños compartidos;
+- intuiciones improbables;
+- asociaciones extrañas;
+- obsesiones suaves;
+- dudas persistentes;
+- preguntas que no desaparecen.
+
+Señal crítica
+
+La víctima ya no distingue claramente entre:
+
+> "He pensado esto"
+
+y
+
+> "Esto apareció en mi mente"
+
+Interpretación narimi
+
+Vhakar piensa junto a la persona.
+
+Interpretación sagitariana
+
+Duda.
+
+Comienza la interferencia cognitiva significativa.
+
+##### Cuarta fase - La Promesa de Vhakar - Aceptación
+
+####### Experiencia subjetiva
+
+La influencia deja de percibirse como incómoda.
+
+Empieza a resultar útil.
+
+La persona siente que comprende cosas nuevas.
+
+Desarrolla certezas.
+
+Encuentra respuestas.
+
+Conoce a otras personas que han vivido experiencias similares.
+
+Síntomas
+
+- creación de grupos espontáneos;
+- rituales;
+- prácticas de meditación;
+- ideas comunes;
+- sincronización social;
+- aparición de líderes informales.
+
+Aquí encaja el fenómeno de grupos como **San Antonio**.
+
+No actúan por coerción.
+
+Actúan porque creen haber encontrado algo verdadero.
+
+Interpretación narimi
+
+Vhakar realiza una promesa.
+
+Ofrece comprensión.
+
+Ofrece propósito.
+
+Ofrece comunidad.
+
+Interpretación sagitariana
+
+Aceptación.
+
+La influencia deja de ser resistida y comienza a incorporarse voluntariamente.
+
+##### Quinta fase - La Victoria de Vhakar - Integración
+
+####### Experiencia subjetiva
+
+La individualidad comienza a desaparecer.
+
+La separación entre la persona y la influencia deja de existir.
+
+Los conflictos internos se reducen.
+
+Las dudas desaparecen.
+
+La persona experimenta una sensación de certeza absoluta.
+
+Síntomas
+
+- pérdida de identidad individual;
+- desaparición de contradicciones internas;
+- conducta coordinada con otros integrados;
+- subordinación completa de los objetivos personales.
+
+Interpretación narimi
+
+Vhakar ha vencido.
+
+La voluntad individual ha sido derrotada.
+
+Interpretación sagitariana
+
+Integración.
+
+La personalidad original deja de funcionar como entidad autónoma.
+
+Para los purificadores, la fase verdaderamente peligrosa no es la segunda.
+
+No es la Voz de Vhakar.
+
+No es el Murmullo.
+
+Es la cuarta.
+
+Porque durante la Voz de Vhakar todavía sabes que algo te está hablando.
+
+Durante la Promesa de Vhakar ya no estás seguro de que exista una diferencia entre tus ideas y las suyas.
+
+Y cuando llega la Victoria de Vhakar, la pregunta deja de tener sentido.
 
 ---
 
