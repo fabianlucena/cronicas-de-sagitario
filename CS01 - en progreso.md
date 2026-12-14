@@ -9,7 +9,7 @@ La estrella ocupaba media pantalla. Amarilla, familiar, muy parecida a la de tie
 
 —El sol.
 
-No era el Sol. Todos lo sabían, nadie corrigió al tripulante.
+No era el Sol. Todos lo sabían. Nadie corrigió al tripulante.
 
 Cho observó la imagen en silencio. Hacía días que no veía una expresión distinta del cansancio en el puente. Incluso Varela parecía menos tenso. Algunos sonreían. Otros simplemente contemplaban aquella esfera amarilla como quien encuentra una ventana abierta en una habitación que llevaba demasiado tiempo cerrada.
 
@@ -55,7 +55,7 @@ Patel se masajeó el entrecejo. Cho levantó una mano antes de que la discusión
 
 —¿Selkar?
 
-El navegante permaneció unos segundos en silencio.
+El navegante se tomó algunos segundos para responder.
 
 —He observado los mismos síntomas.
 
@@ -113,9 +113,11 @@ Tharek soltó una risa seca.
 
 —Nosotros sí sabemos qué es.
 
-—No —corrigió Selkar sin levantar la voz—. Creen que lo saben.
+Tharek observó a los sagitarianos.
 
-El purificador no respondió. Por primera vez parecía molesto. Helena observó al navegante.
+—No, ustedes creen que lo saben —agregó sin levantar la voz.
+
+Por primera vez parecía molesto. Helena observó al navegante.
 
 —Admito que yo también he escuchado un susurro incómodo —dijo Patel.
 
@@ -127,7 +129,7 @@ Cho intervino.
 
 —Es la voz de Vhakar —precisó Selkar.
 
-El silencio regresó a la sala. Patel bajó la vista. Varela se removió incómodo en su asiento. Incluso Cho pareció considerar la posibilidad durante unos segundos.
+Nadie respondió. Patel bajó la vista. Varela se removió incómodo en su asiento.
 
 —No todos la escuchamos.
 
@@ -143,7 +145,7 @@ La respuesta sorprendió a varios.
 
 —Cuando nos encontraron la peste ya estaba aquí. Los primeros síntomas llegaron hace días.
 
-El silencio volvió a la sala.
+Hizo una pausa.
 
 —Entonces, ¿qué estamos viendo? —preguntó Cho.
 
@@ -169,7 +171,7 @@ Por primera vez desde que había empezado la conversación, Tharek pareció sorp
 
 —¿Nadie les explicó las fases?
 
-—Nadie nos explicó nada —respondió Cho.
+—Nadie nos explicó nada —respondió Cho. —Estaban demasiado ocupados en convencernos que no ingresemos a la Confluencia.
 
 El purificador intercambió una mirada con Selkar. El navegante permaneció en silencio.
 
@@ -263,11 +265,9 @@ Tharek observó a cada uno de los presentes.
 
 —¿Cuánto tiempo tenemos?
 
-Silencio. Tharek no responde inmediatamente. Mira a Selkar.
+Tharek no responde inmediatamente. Mira a Selkar.
 
 —No lo sabemos.
-
-—¿Nunca lo han sabido?
 
 —¿Semanas? ¿Meses? ¿Años?
 
@@ -279,11 +279,11 @@ Y entonces llegas a la parte importante:
 
 —Depende de la persona.
 
-—Hay quienes permanecen toda su vida escuchando la Voz de Vhakar.
+»Hay quienes permanecen toda su vida escuchando la Voz de Vhakar.
 
-—Hay quienes llegan al Pensamiento en pocos días.
+»Hay quienes llegan al Pensamiento en pocos días.
 
-—Y hay quienes aceptan la Promesa prácticamente de inmediato.
+»Y hay quienes aceptan la Promesa prácticamente de inmediato.
 
 —¿Cómo reunieron todo este conocimiento? —preguntó Helena—. Tengo entendido que los herederos de Ohmán evitan la Confluencia.
 
@@ -303,7 +303,7 @@ Patel dejó de tomar notas.
 
 —Estoy diciendo que la exposición inicial parece ser suficiente en algunos casos.
 
-El silencio se volvió más pesado.
+La tensión se volvió más pesada.
 
 —Eso no tiene sentido —murmuró Varela.
 
@@ -313,9 +313,7 @@ Nadie discutió eso.
 
 —¿Y cómo se contagia? —preguntó Yulia.
 
-La navegante dudó.
-
-Por primera vez parecía incómodo.
+La navegante dudó. Por primera vez parecía incómoda.
 
 —No lo sabemos.
 
@@ -355,14 +353,13 @@ Todo parecía normal. Eso era lo inquietante.
 
 Helena observó a Maarten. El navegante trabajaba como siempre. Concentrado. Eficiente. Sereno. Probablemente, más eficiente que durante la semana anterior. Y precisamente por eso le costaba apartar de su mente las palabras de Tharek. *La Promesa de Vhakar.* Explicaciones. Propósito. Compañía. Esperanza. Helena apartó la idea de inmediato.
 
-Era exactamente el tipo de pensamiento que el purificador habría esperado provocar. Aun así, no pudo evitar preguntarse por qué una simple conversación seguía resonando en su cabeza.
+Era exactamente el tipo de pensamiento que habría esperado provocar. Aun así, no pudo evitar preguntarse por qué una simple conversación seguía resonando en su cabeza.
 
 ---
 
-La tensión en la sala se rompió con el sonido de una notificación. Varela agradeció la interrupción más de lo que estaba dispuesto a admitir. Una nueva ventana apareció sobre la mesa de situación.
+La tensión en el puente se rompió con el sonido de una notificación. Varela agradeció la interrupción más de lo que estaba dispuesto a admitir. La oficial de operaciones leyó la notificación en voz alta:
 
-> Fragata Formosa
-> Enlace prioritario
+—Fragata Formosa. Enlace prioritario.
 
 Cho aceptó la comunicación. La imagen del comandante de la Formosa apareció unos segundos después. Parecía cansado. Pero también excitado.
 
@@ -434,9 +431,7 @@ El comandante de la fragata asintió inmediatamente.
 
 —Ya están preparándose.
 
-La pantalla desapareció. Durante unos segundos nadie habló. La reunión sobre la Voz de Vhakar, el Pensamiento de Vhakar y la Victoria de Vhakar había quedado relegada al olvido.
-
-Al menos temporalmente. Porque por primera vez desde que habían entrado en la Confluencia, tenían algo más inquietante que una respuesta. Tenían una excepción. Esas son la clase de cosas que hacen avanzar la ciencia.
+La pantalla desapareció. Durante unos segundos nadie habló. Por primera vez desde que habían entrado en la Confluencia, tenían algo más inquietante que una respuesta. Tenían una excepción. De esas que hacen avanzar la ciencia.
 
 ---
 
@@ -478,15 +473,13 @@ Takoda recorría el planeta recogiendo muestras.
 
 A pocos metros de distancia, varios especialistas de la Formosa desplegaban sensores atmosféricos y biológicos. La actividad era frenética. Todo el mundo quería ser el primero en comprender aquel imposible.
 
-Helena observaba el trabajo en silencio. Disfrutaba del viento moviendo la hierba. Del crujido suave de las ramas. De la luz cálida de aquella estrella amarilla. Durante unos minutos consiguió olvidar dónde estaba. Reparó en Takoda. El especialista acababa de arrodillarse junto a una formación vegetal para tomar una muestra.
+Helena observaba el trabajo. Disfrutaba del viento moviendo la hierba. Del crujido suave de las ramas. De la luz cálida de aquella estrella amarilla. Durante unos minutos consiguió olvidar dónde estaba.
 
-Se movía con calma precisa. Como si el planeta fuera más importante que cualquier otra cosa.
+Reparó en Takoda. El especialista acababa de arrodillarse junto a una formación vegetal para tomar una muestra. Se movía con calma precisa. Como si el planeta fuera más importante que cualquier otra cosa.
 
-Helena volvió a mirar al cielo. Levantó el rostro. Cerró los ojos. La sensación de la luz sobre la piel era casi dolorosamente familiar.
+Helena volvió a mirar al cielo. Levantó el rostro. Cerró los ojos. La sensación de la luz sobre la piel era dolorosamente familiar.
 
-Frunció el ceño.
-
-Volvió a mirar a Takoda.
+Frunció el ceño. Volvió a mirar a Takoda.
 
 —¿Qué?
 
@@ -502,9 +495,9 @@ Pero no era nada. Algo llevaba varios minutos intentando llamar su atención. Al
 
 Todos parecían absorber el descubrimiento con una mezcla de alivio y entusiasmo. Y ella también.
 
-Entonces lo comprendió. No era inmune. Era resistente. La idea llegó de golpe. Como una pieza encajando finalmente en su lugar. Durante toda la reunión había observado las reacciones de los demás con cierta distancia.
+Entonces lo comprendió. No era inmune. Era resistente. La idea llegó de golpe. Como una pieza encajando finalmente en su lugar.
 
-Como si el problema perteneciera siempre a otros. A Maarten. A los asistentes a aquellas reuniones improvisadas. A cualquiera menos a ella. Pero llevaba varios minutos contemplando el paisaje sin poder apartar de su mente una sensación insistente. Una intuición. Una idea incompleta. La certeza absurda de que había algo importante que debía recordar. Algo que había estado persiguiendo sin darse cuenta. Exactamente igual que el resto. Helena permaneció inmóvil. El viento volvió a agitar la hierba.
+Durante toda la reunión había observado las reacciones de los demás con cierta distancia. Como si el problema perteneciera siempre a otros. A Maarten. Al resto de la tripulación. A cualquiera menos a ella. Pero llevaba varios minutos contemplando el paisaje sin poder apartar de su mente una sensación insistente. Una intuición. Una idea incompleta. La certeza absurda de que había algo importante que debía recordar. Algo que había estado persiguiendo sin darse cuenta. Exactamente igual que el resto. Helena permaneció inmóvil. El viento volvió a agitar la hierba.
 
 —Mierda.
 
@@ -513,9 +506,7 @@ Como si el problema perteneciera siempre a otros. A Maarten. A los asistentes a 
 La alarma llegó desde la corbeta Amundsen cuando el equipo de exploración llevaba más de medio día en la superficie.
 
 > Personal encontrado fallecido.
->
 > Esclusa de mantenimiento secundaria.
->
 > Cubierta ocho.
 
 Kovak llegó en un transporte desde la Alejandro. La esclusa ya había sido aislada. Dos agentes de seguridad custodiaban la entrada. El cadáver seguía donde había sido encontrado. Alférez Liam Foster. Veintisiete años. Especialista en comunicaciones.
@@ -578,7 +569,7 @@ Kovak odiaba las respuestas que terminaban con "posible". Volvió a mirar al cad
 
 —¿Conflictos personales?
 
-—Ninguno conocidos.
+—Ninguno conocido.
 
 Cada respuesta hacía la situación más extraña. Los suicidas suelen dejar preguntas. Aquel hombre no había dejado ninguna.
 
@@ -606,7 +597,7 @@ El oficial tragó saliva.
 
 —Sonaba entusiasmado.
 
-Silencio. Kovak volvió a mirar al muerto. Entusiasmado. Sin antecedentes. Sin motivo. Y en una sección de la nave donde no tenía nada que hacer.
+Kovak volvió a mirar al muerto. Entusiasmado. Sin antecedentes. Sin motivo. Y en una sección de la nave donde no tenía nada que hacer.
 
 No tenía una prueba. Ni siquiera era una pista. Tenía una incomodidad. Una de esas pequeñas cosas que no pertenecían al informe. Pero que se negaban a desaparecer. Se incorporó lentamente.
 
@@ -624,7 +615,7 @@ El oficial frunció el ceño.
 
 —¿Y usted qué cree?
 
-Kovak permaneció varios segundos en silencio.
+Kovak tardó varios segundos en responder.
 
 —Creo que alguien quería que pareciera un accidente.
 
@@ -646,7 +637,7 @@ La psicóloga sonrió.
 
 —Promete ser entretenido.
 
-Helena cerró la puerta. Permaneció unos segundos en silencio. Parecía irritada. No asustada. Enojada.
+Helena cerró la puerta. Permaneció unos segundos de espalda, en silencio. Parecía irritada. No asustada. Enojada.
 
 —Llevan días describiéndolo mal.
 
@@ -674,7 +665,7 @@ Helena se dejó caer en una silla.
 
 —Porque no es un murmullo.
 
-Yulia permaneció en silencio.
+Yulia no respondió de inmediato.
 
 —¿Qué es entonces?
 
@@ -708,7 +699,7 @@ Helena la señaló.
 
 Yulia dejó escapar una risa.
 
-—No sabía cómo explicarlo mejor.
+—No sabría cómo explicarlo mejor.
 
 —Pues es importante.
 
@@ -718,9 +709,7 @@ Helena se inclinó hacia delante.
 
 La sonrisa desapareció del rostro de Yulia. Porque ésa también había sido su conclusión.
 
-—El otro día vi una conexión entre dos informes médicos. Algo pequeño. Nada importante.
-
-—Y durante unos segundos me pareció una idea brillante.
+—El otro día vi una conexión entre dos informes médicos. Algo pequeño. Nada importante. Y durante unos segundos me pareció una idea brillante.
 
 Helena asintió. Con demasiada rapidez.
 
@@ -730,7 +719,7 @@ Helena asintió. Con demasiada rapidez.
 
 —Exactamente.
 
-La antropóloga permaneció unos segundos en silencio.
+La antropóloga apartó la mirada y medito antes de continuar.
 
 —No aparece una idea nueva.
 
@@ -816,7 +805,7 @@ Cho observó la mesa.
 
 Kovak activó una imagen de la esclusa.
 
-—El alférez Ethan Walker murió por descompresión.
+—El alférez Liam Foster murió por descompresión.
 
 Nadie respondió.
 
@@ -832,7 +821,7 @@ Algunas miradas se cruzaron alrededor de la mesa.
 
 —Temo que sí, capitán.
 
-Cho apoyó los codos sobre la mesa. El silencio se volvió incómodo.
+Cho apoyó los codos sobre la mesa.
 
 —¿Pruebas?
 
@@ -860,7 +849,7 @@ Kovak asintió.
 
 —¿Cómo lo sabes? —preguntó Helena.
 
-—Porque llevo treinta años de servicio en seguridad.
+—Porque llevo años de servicio en seguridad.
 
 La sala quedó en silencio.
 
@@ -883,8 +872,6 @@ Finalmente cerró el informe.
 Cho recorrió la mesa con la mirada.
 
 —¿Qué más tenemos?
-
-—Muy bien —dijo Cho—. ¿Qué más?
 
 Varela levantó una mano.
 
@@ -934,7 +921,7 @@ Toda la mesa se volvió hacia ella.
 
 —Tardanzas, cambios de turno, ausencias breves. Nada grave individualmente. Pero se han convertido en un patrón.
 
-Cho miró automáticamente a Maarten. El navegante en jefe permanecía en silencio.
+Cho miró automáticamente a Maarten. El navegante en jefe no decía nada.
 
 —¿Algo que añadir?
 
@@ -990,13 +977,11 @@ Buscó las palabras.
 
 »Como si hubiera menos ruido. Como si la idea quisiera llegar a algún sitio y tú simplemente la siguieras.
 
-Helena permaneció inmóvil. Porque era exactamente la misma sensación que había intentado describirle a Yulia. Pero ella no tenía punto de comparación. Y ahora acababa de escucharla en boca de otra persona. Eso le gustó menos de lo que estaba dispuesta a admitir.
+Helena permaneció inmóvil. Porque era exactamente la misma sensación que había intentado describirle a Yulia. Pero ella no tenía punto de comparación. Y ahora acababa de escucharla en boca de otra persona. Eso no le gustó.
 
-El silencio se prolongó unos segundos.
+Cho, miró a los presentes y se dirigió a Selkar.
 
-Fue Cho quien lo rompió.
-
-—¿Tiene sentido para usted? —preguntó mirando a Selkar.
+—¿Tiene sentido para usted?
 
 El navegante narimi tardó unos segundos en responder.
 
@@ -1030,7 +1015,9 @@ Patel levantó inmediatamente la cabeza.
 
 —Es una oportunidad científica única.
 
-—Estoy consciente.
+Cho sostuvo su mirada unos segundos.
+
+—Si nos vamos ahora, habrá otras oportunidades.
 
 La respuesta fue tranquila. Y precisamente por eso sonó definitiva.
 
@@ -1062,7 +1049,7 @@ Tharek la ignoró.
 
 —Lo extraordinario de ese planeta no es que exista. Lo extraordinario es que aparezca precisamente ahora.
 
-La sala quedó en silencio.
+Todos le atendían esperando una explicación.
 
 —¿Insinúa que es una trampa? —preguntó Helena.
 
@@ -1086,7 +1073,7 @@ Cho sostuvo la mirada unos segundos.
 
 »Dr. Takoda, tiene 18 horas.
 
-»Maarten, partimos esta noche.
+»Maarten, partimos mañana por la noche.
 
 La conversación quedó cerrada.
 
@@ -1110,11 +1097,11 @@ Cho negó con la cabeza.
 
 —No tenemos idea cómo salir de aquí.
 
-»No sabemos qué está pasando. Ni quién mató a Walker.
+»No sabemos qué está pasando. Ni quién mató a Foster.
 
 »Y no sabemos dónde está la nave que vinimos a buscar. ¿Los rescatamos o prolongamos su agonía? ¿Sabrán lo de los campos amortiguadores? Probablemente, tienen casi toda la tripulación de la Ojos de Ohmán.
 
-El silencio se prolongó unos segundos.
+Cho hizo una pausa.
 
 —Todavía operamos con normalidad —dijo Pieter finalmente.
 
@@ -1166,19 +1153,19 @@ Pieter soltó un gruñido.
 
 —Una discusión filosófica.
 
-—Hasta que deja de serlo.
+—Hasta que deje de serlo.
 
 Nadie respondió.
 
-—¿Cree que están relacionados con la muerte de Walker? —preguntó Cho.
+—¿Cree que están relacionados con la muerte de Foster? —preguntó Cho.
 
 Kovak se tomó unos segundos.
 
 —No puedo demostrarlo. Pero si me pide una opinión...
 
-—Entiendo.
+—Sí, lo entiendo.
 
-El silencio se instaló en la sala. Pieter no parecía sorprendido. Cho tampoco.
+Pieter no parecía sorprendido. Cho tampoco.
 
 —Entonces proceda como si tuviera razón.
 
@@ -1208,7 +1195,7 @@ Una nueva pantalla apareció sobre la mesa.
 
 —Bien, igual, mantengamos esto entre nosotros.
 
-»Inventen una manera de justificarlo, alguna capacitación, algún ejercicio de alerta que requiera la  presencia rotativa del personal, no sé.
+»Inventen una manera de justificarlo, alguna capacitación, algún ejercicio de alerta que requiera la  presencia rotativa del personal, no sé, sean creativos.
 
 Kovak asintió.
 
@@ -1224,17 +1211,17 @@ La reunión terminó allí. Pero mientras abandonaban la sala, ninguno de los tr
 
 ---
 
-La sala de recreación tres originalmente había sido diseñada para juegos de mesa, proyecciones y reuniones informales. Ahora parecía otra cosa. 
+La sala de recreación tres originalmente había sido diseñada para juegos de mesa, proyecciones y reuniones informales. Ahora parecía otra cosa.
 
 Helena permaneció junto a la puerta intentando decidir qué era exactamente. Las luces habían sido atenuadas. Alguien había cubierto parte de los paneles metálicos con telas. Varias lámparas portátiles proyectaban una iluminación cálida. El aire olía a cítricos y madera de sándalo.
 
-Una música lenta llenaba el espacio. No tenía letra y eran pocos instrumentos. No parecía pertenecer a ninguna cultura reconocible. Solamente una sucesión de acordes largos y pausados. 
+Una música lenta llenaba el espacio. No tenía letra y eran pocos instrumentos. No parecía pertenecer a ninguna cultura reconocible. Solamente una sucesión de acordes largos y pausados.
 
 La antropóloga sonrió involuntariamente.
 
 —Esto parece una mezcla de terapia grupal, retiro espiritual y fraude piramidal.
 
-—Lo sé.
+—Sí, puede ser.
 
 La voz de Maarten apareció a su lado. El navegante sostenía una taza de alguna bebida caliente.
 
@@ -1246,7 +1233,7 @@ Helena giró la cabeza.
 
 —También es exactamente lo que diría alguien que duerme mejor desde que empezó.
 
-Aquello la hizo callar. La sala estaba bastante concurrida. Técnicos. Personal de servicios. Algunos investigadores. Incluso varios oficiales subalternos. Compartían cojines. Mantas. Almohadones. Nadie parecía obligado a estar allí. Nadie parecía fanático.
+Aquello la hizo callar. La sala estaba bastante concurrida, eran más de cuarenta y siete. Técnicos. Personal de servicios. Algunos investigadores. Incluso varios oficiales subalternos. Compartían cojines. Mantas. Almohadones. Nadie parecía obligado a estar allí. Nadie parecía fanático.
 
 La mayoría simplemente parecía cansada.
 
@@ -1280,29 +1267,25 @@ Maarten observó a los asistentes.
 
 —Nadie.
 
-—Eso no es una respuesta.
-
-—Es la única que tengo.
-
 Maarten observó la sala.
 
-—La gente trae cosas.
+—La gente viene espontáneamente y trae cosas.
 
-—Música.
+»Música.
 
-—Infusiones.
+»Infusiones.
 
-—Ideas.
+»Ideas.
 
-—Luego alguien propone una reunión.
+»Luego alguien propone una reunión.
 
-Helena tomó algunas notas. Aquello le gustaba menos de lo que estaba dispuesta a admitir. Porque los cultos suelen tener líderes. Las conspiraciones suelen tener líderes. Aquello no. Aquello parecía estar creciendo por sí solo.
+Helena tomó algunas notas. Aquello le incomodó más de lo que esperaba. Porque los cultos suelen tener líderes. Las conspiraciones suelen tener líderes. Aquello no. Aquello parecía estar creciendo por sí solo.
 
 —¿Ves? —preguntó Maarten.
 
 —¿Qué?
 
-—La misma cara que ponemos todos la primera vez.
+—Tenés la misma cara que pusimos todos la primera vez.
 
 En el centro de la sala una mujer hablaba en voz baja.
 
@@ -1312,15 +1295,13 @@ En el centro de la sala una mujer hablaba en voz baja.
 
 »No tienen que entenderlo ahora.
 
-»Sólo dejen de pelearse con ello un rato.
+»Sólo dejen de pelearse con ello por un rato.
 
-Los asistentes cerraron los ojos. La respiración de la sala comenzó a sincronizarse lentamente. 
+Los asistentes cerraron los ojos. La respiración de la sala comenzó a sincronizarse lentamente.
 
 Helena observó a Maarten. No parecía estar meditando, ni rezando. Daba la impresión de estar escuchando algo. Aquella idea la hizo estremecer. La mujer que coordinaba la reunión guardó silencio. Durante unos segundos nadie habló. La sala quedó sumida en una extraña quietud.
 
-Helena esperaba incomodidad. En cambio sintió otra cosa. Alivio. Como si el ruido constante de los últimos días se hubiera alejado unos pasos. No desaparecido. Solo alejado. 
-
-Comprendió inmediatamente por qué aquellas reuniones estaban creciendo. No porque convencieran a nadie. Porque ayudaban. Y eso era mucho más peligroso.
+La incomodidad de Helena se convirtió en otra cosa. Alivio. Como si el ruido constante de los últimos días se hubiera alejado unos pasos. No desaparecido. Solo alejado. Comprendió inmediatamente por qué aquellas reuniones estaban creciendo. No porque convencieran a nadie. Porque ayudaban. Y eso era mucho más peligroso.
 
 Abrió su libreta. Anotó una frase. «No prometen respuestas.» Dudó un instante. Luego añadió: «Prometen descanso.»
 
@@ -1350,7 +1331,7 @@ Abrió finalmente los ojos.
 
 —Busca alivio.
 
-La frase cayó sobre la sala como una piedra. Porque nadie pudo negar que era cierta. Maarten señaló discretamente a los asistentes.
+La frase tuvo el impacto de las verdades dichas en forma simple. Maarten señaló discretamente a los asistentes.
 
 —Mira a tu alrededor.
 
@@ -1396,13 +1377,13 @@ Miró alrededor de la sala. Después a Helena.
 
 —O quizá ésa sea exactamente la parte peligrosa.
 
-El silencio regresó entre ambos. Y, por primera vez desde que había entrado, Helena dejó de observar aquella reunión como antropóloga. Empezó a observarla como una advertencia.
+Y, por primera vez desde que había entrado, Helena dejó de observar aquella reunión como antropóloga. Empezó a observarla como una advertencia.
 
 ---
 
 La mañana encontró a la flota preparándose para partir. La estrella amarilla seguía ocupando una pequeña parte de la pantalla principal. Durante la noche la flota se había alejado lo suficiente, para alcanzar la zona segura de salto.
 
-En el puente reinaba una tranquilidad extraña. No era optimismo. Era alivio. Walker estaba muerto. El Murmullo continuaba. La Santa Sofía seguía desaparecida. Pero al menos volvían a moverse.
+En el puente reinaba una tranquilidad extraña. No era optimismo. Era alivio. Foster estaba muerto. El Murmullo continuaba. La Santa Sofía seguía desaparecida. Pero al menos volvían a moverse.
 
 Cho ocupó su asiento.
 
@@ -1414,7 +1395,7 @@ Maarten levantó la vista desde su consola.
 
 La imagen táctica cambió. Una compleja red de trayectorias apareció proyectada sobre la pantalla. Varela frunció el ceño.
 
-—Eso no se parece a la propuesta de anoche.
+—Eso no se parece a la propuesta de ayer.
 
 —No.
 
@@ -1446,17 +1427,17 @@ Varela revisó rápidamente los datos. Aquello tampoco le gustó.
 
 —Sí.
 
-—¿Es segura?
+—¿Es seguro?
 
 Varela tardó unos segundos en responder.
 
 —Más segura que la anterior.
 
-La respuesta provocó un silencio incómodo. Porque nadie esperaba escuchar aquello. Cho terminó siendo el primero en asentir.
+La respuesta provocó una mirada incómoda. Porque nadie esperaba escuchar aquello. Cho terminó siendo el primero en asentir.
 
 —Entonces vámonos.
 
-Maarten no sonrió. Pulsó una serie de comandos. 
+Maarten no sonrió. Pulsó una serie de comandos.
 
 Helena observó la escena sin decir nada. Durante la sesión de la noche anterior había escuchado hablar de alivio. De compañía. Claridad. Ahora observaba a Maarten. Y no podía evitar preguntarse si aquello era exactamente lo mismo. La voz del oficial táctico interrumpió sus pensamientos.
 
@@ -1484,11 +1465,11 @@ Una membrana del mismo tono de amarillo creció desde el centro de la formación
 
 —¿Armas?
 
-Breve silencio.
+Siguió una breve pausa.
 
 —Sí, capitán. Hay disparos.
 
-El puente quedó en silencio. Todos entendieron la gravedad de aquellas palabras. Cho ya estaba de pie.
+Todos entendieron la gravedad de aquellas palabras. Cho ya estaba de pie.
 
 —En pantalla.
 
@@ -1520,8 +1501,6 @@ Cho giró hacia el oficial táctico.
 
 —Mantiene rumbo. Sin daños estructurales.
 
-—Por ahora.
-
 Un segundo canal de comunicaciones se abrió automáticamente. La imagen apareció entre ruido digital. Un teniente ensangrentado ocupó la pantalla.
 
 —Capitán.
@@ -1552,7 +1531,7 @@ Aquello fue peor.
 
 —Sí, capitán.
 
-Nadie habló. Porque de repente todo encajaba. Walker. Las reuniones. Las ausencias. Las meditaciones. Los informes de Kovak. Habían llegado tarde. O justo a tiempo.
+Nadie habló. Porque de repente todo encajaba. Foster. Las reuniones. Las ausencias. Las meditaciones. Los informes de Kovak. Habían llegado tarde. O justo a tiempo.
 
 —¿Exigencias?
 
@@ -1560,7 +1539,7 @@ Esta vez el teniente pareció sorprendido.
 
 —Quieren regresar.
 
-Silencio.
+Cho miró al oficial de comunicaciones como buscando confirmación.
 
 —¿Qué?
 
@@ -1570,21 +1549,23 @@ La imagen volvió a temblar.
 
 —Quieren dirigirse al corredor gravitacional.
 
-—Afirman que la expedición está perdida.
+—Afirman que la misión está perdida.
 
 Cho cerró los ojos durante apenas un segundo. Justo el tiempo suficiente.
 
 —¿Quién dirige la acción?
 
-—No lo sabemos.
+—No lo sabemos. No hay un líder identificado.
 
-—No hay un líder identificado. Están en la puerta del puente.
+Se escucharon golpes en la puerta.
+
+—Están en la puerta del puente.
 
 Aquello tampoco sorprendió a David Kovak. Permanecía inmóvil. Como si hubiera esperado exactamente esa respuesta.
 
 —Capitán. Intentan tomar la nave. Debemos actuar.
 
-El capitán observó la pantalla táctica. Después la Magallanes. Después los sectores en rojo. Finalmente volvió a mirar al jefe de seguridad.
+El capitán observó la pantalla táctica. Después la Magallanes. Los sectores en rojo. Finalmente volvió a mirar al jefe de seguridad.
 
 —Entonces demuéstreme que tenía razón.
 
@@ -1606,19 +1587,11 @@ Otro silencio.
 
 —A la orden, señor.
 
-Kovak cerró el canal.
-
-Cho lo observó durante un instante.
-
-Había aprobación en su mirada.
-
-Y preocupación.
-
-Porque el jefe de seguridad acababa de confirmar exactamente aquello que más había querido evitar.
+Kovak cerró el canal. Cho lo observó durante un instante. Había aprobación en su mirada. Aprobación y preocupación. Porque el jefe de seguridad acababa de confirmar exactamente aquello que más había querido evitar.
 
 Nadie festejó el salto. Porque por primera vez desde que habían entrado en la Confluencia, la amenaza no estaba en la Confluencia. Estaba a bordo.
 
-El puente permaneció en silencio. Todos observaban la pantalla táctica. Los sectores rojos seguían parpadeando sobre la silueta de la Magallanes. Una cubierta. Después otra. Lentamente comenzaron a apagarse. Nadie comentó nada.
+Todos observaban la pantalla táctica. Los sectores rojos seguían parpadeando sobre la silueta de la Magallanes. Una cubierta. Después otra. Lentamente comenzaron a apagarse. Nadie comentó nada.
 
 Media hora después el canal volvió a abrirse. Esta vez la imagen era estable. El mayor Parker apareció en pantalla. Tenía el uniforme manchado de sangre. No parecía suya.
 
@@ -1632,9 +1605,9 @@ Parker tardó unos segundos en responder. Como si necesitara comprobar las cifra
 
 —Siete muertos.
 
-La palabra cayó sobre el puente como una losa, muchos cerraron los ojos.
+Muchos cerraron los ojos.
 
-»Doce heridos graves.
+—Doce heridos graves.
 
 »Veintitrés heridos leves.
 
@@ -1642,7 +1615,7 @@ La palabra cayó sobre el puente como una losa, muchos cerraron los ojos.
 
 —Qué las estrellas recuerden sus nombres—, se escuchó en voz baja. No eran bajas enemigas, eran humanos de la Alianza Sagitario. Hermanos y compañeros de toda la vida.
 
-Cho cerró los ojos durante un instante. Walker. Siete muertos más. Todo en menos de tres días.
+Cho cerró los ojos durante un instante. Foster. Siete muertos más. Todo en menos de tres días.
 
 —¿El puente?
 
@@ -1678,15 +1651,23 @@ Parker tragó saliva.
 
 —Que intentaban salvar a la expedición.
 
-El silencio volvió a extenderse por el puente. Porque nadie escuchó fanatismo. Se escuchó convicción. Y eso era peor.
+En el puente todos se miraron. Porque nadie escuchó fanatismo. Se escuchó convicción. Y eso era peor.
 
 —Entendido, buen trabajo Mayor.
 
-Cho finalizó la comunicación. La pantalla desapareció. Nadie habló durante varios segundos. Finalmente fue David Kovak quien rompió el silencio.
+Cho finalizó la comunicación. La pantalla desapareció. Nadie habló durante varios segundos. Finalmente fue David Kovak quien habló.
 
 —Ya tienen líderes.
 
-—La situación está bajo control. Patel organice la atención a los heridos. Pieter tiene el puente. Estaré en mi despacho.
+—La situación está bajo control.
+
+»Patel organice la atención a los heridos.
+
+»Maarten, llévenos a la sombra.
+
+»Pieter tiene el puente.
+
+»Estaré en mi despacho.
 
 ---
 —No deberías estar aquí.
@@ -1697,7 +1678,7 @@ Cho no se giró.
 
 Yulia se acercó hasta quedar a su lado. Durante unos segundos ambos observaron las estrellas.
 
-—Siete muertos. Ocho con Walker.
+—Siete muertos. Ocho con Liam.
 
 La psicóloga no respondió. Porque no era una cifra. Era una confesión.
 
@@ -1717,15 +1698,15 @@ Yulia lo observó unos segundos.
 
 Cho apoyó ambas manos sobre la barandilla.
 
-—Antes era sencillo.
+—Se suponía que era sencillo.
 
 —¿La misión?
 
 Cho asintió.
 
-—Encontrarlos. Rescatarlos. Volver a casa.
+—Entrar, explorar, encontrarlos, rescatarlos y volver a casa.
 
-El silencio se instaló entre ambos.
+Hizo una pausa, Yulia la respetó.
 
 —Ahora ni siquiera estoy seguro de lo que significa un rescate.
 
@@ -1737,7 +1718,7 @@ Tomó aire lentamente.
 
 —¿Qué voy a hacer? ¿Rescatarlos?
 
-Silencio.
+La miró deseando que ella tuviera la respuesta.
 
 —¿Qué pasa si ya están perdidos?
 
@@ -1745,7 +1726,7 @@ Bajó la vista y negó con la cabeza.
 
 —Empiezo a sonar igual que Tharek.
 
-Silencio.
+Cerró los puños en el aire, en señal de frustración.
 
 —Ya no sé si existe una versión de esta historia en la que volvamos a casa. Deberíamos intentar eso primero.
 
@@ -1756,8 +1737,6 @@ Yulia no respondió. Porque tampoco sabía si existía. Cho observó las estrell
 Tomó aire lentamente.
 
 —Y aun así sigo pensando en continuar.
-
-Aquello era más una confesión que una reflexión.
 
 —¿Y eso le preocupa?
 
@@ -1773,7 +1752,7 @@ El capitán tardó mucho en responder.
 
 —Porque ya no estoy seguro de si es valentía.
 
-Silencio.
+Cho no evadió la consecuencia de sus palabras y la miró directamente.
 
 —¿Y qué crees que es?
 
@@ -1798,3 +1777,10 @@ Esta vez fue Yulia quien guardó silencio. Cho no estaba cuestionando la misión
 Cho no respondió.
 
 Y por primera vez desde que lo conocía, Yulia comprendió que el capitán realmente estaba considerando regresar.
+
+---
+
+## Capítulo 08 - Silencio
+
+> Día 41 de la misión
+> Día 26 en la Confluencia
