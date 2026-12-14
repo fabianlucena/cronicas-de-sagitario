@@ -1224,4 +1224,577 @@ La reunión terminó allí. Pero mientras abandonaban la sala, ninguno de los tr
 
 ---
 
+La sala de recreación tres originalmente había sido diseñada para juegos de mesa, proyecciones y reuniones informales. Ahora parecía otra cosa. 
 
+Helena permaneció junto a la puerta intentando decidir qué era exactamente. Las luces habían sido atenuadas. Alguien había cubierto parte de los paneles metálicos con telas. Varias lámparas portátiles proyectaban una iluminación cálida. El aire olía a cítricos y madera de sándalo.
+
+Una música lenta llenaba el espacio. No tenía letra y eran pocos instrumentos. No parecía pertenecer a ninguna cultura reconocible. Solamente una sucesión de acordes largos y pausados. 
+
+La antropóloga sonrió involuntariamente.
+
+—Esto parece una mezcla de terapia grupal, retiro espiritual y fraude piramidal.
+
+—Lo sé.
+
+La voz de Maarten apareció a su lado. El navegante sostenía una taza de alguna bebida caliente.
+
+—Y, sin embargo, funciona.
+
+Helena giró la cabeza.
+
+—Eso es exactamente lo que diría alguien que asiste regularmente.
+
+—También es exactamente lo que diría alguien que duerme mejor desde que empezó.
+
+Aquello la hizo callar. La sala estaba bastante concurrida. Técnicos. Personal de servicios. Algunos investigadores. Incluso varios oficiales subalternos. Compartían cojines. Mantas. Almohadones. Nadie parecía obligado a estar allí. Nadie parecía fanático.
+
+La mayoría simplemente parecía cansada.
+
+—¿Y qué hacen exactamente?
+
+—Hablar.
+
+—Escuchar.
+
+—Compartir experiencias.
+
+—¿Eso es todo?
+
+—A veces respiramos.
+
+Helena soltó una carcajada.
+
+—Magnífica innovación científica.
+
+—No te rías.
+
+—Lo digo en serio.
+
+Maarten observó a los asistentes.
+
+—Durante semanas todos fingimos que estábamos bien.
+
+—Ahora al menos dejamos de fingir.
+
+—¿Quién organiza esto? —preguntó Helena.
+
+—Nadie.
+
+—Eso no es una respuesta.
+
+—Es la única que tengo.
+
+Maarten observó la sala.
+
+—La gente trae cosas.
+
+—Música.
+
+—Infusiones.
+
+—Ideas.
+
+—Luego alguien propone una reunión.
+
+Helena tomó algunas notas. Aquello le gustaba menos de lo que estaba dispuesta a admitir. Porque los cultos suelen tener líderes. Las conspiraciones suelen tener líderes. Aquello no. Aquello parecía estar creciendo por sí solo.
+
+—¿Ves? —preguntó Maarten.
+
+—¿Qué?
+
+—La misma cara que ponemos todos la primera vez.
+
+En el centro de la sala una mujer hablaba en voz baja.
+
+—No intenten controlar los pensamientos.
+
+»No tienen que resolverlo ahora.
+
+»No tienen que entenderlo ahora.
+
+»Sólo dejen de pelearse con ello un rato.
+
+Los asistentes cerraron los ojos. La respiración de la sala comenzó a sincronizarse lentamente. 
+
+Helena observó a Maarten. No parecía estar meditando, ni rezando. Daba la impresión de estar escuchando algo. Aquella idea la hizo estremecer. La mujer que coordinaba la reunión guardó silencio. Durante unos segundos nadie habló. La sala quedó sumida en una extraña quietud.
+
+Helena esperaba incomodidad. En cambio sintió otra cosa. Alivio. Como si el ruido constante de los últimos días se hubiera alejado unos pasos. No desaparecido. Solo alejado. 
+
+Comprendió inmediatamente por qué aquellas reuniones estaban creciendo. No porque convencieran a nadie. Porque ayudaban. Y eso era mucho más peligroso.
+
+Abrió su libreta. Anotó una frase. «No prometen respuestas.» Dudó un instante. Luego añadió: «Prometen descanso.»
+
+—Ésa fue la primera conclusión a la que llegó mi abuelo —dijo Maarten sin abrir los ojos.
+
+Helena levantó la vista.
+
+—¿Perdón?
+
+El navegante sonrió.
+
+—Cuando estudiaba religiones.
+
+—No sabía que tu abuelo estudiara religiones.
+
+—No las estudiaba.
+
+—Las perseguía.
+
+Aquello despertó la curiosidad profesional de Helena.
+
+—¿Y qué descubrió?
+
+—Que la mayoría de la gente no busca la verdad.
+
+Abrió finalmente los ojos.
+
+—Busca alivio.
+
+La frase cayó sobre la sala como una piedra. Porque nadie pudo negar que era cierta. Maarten señaló discretamente a los asistentes.
+
+—Mira a tu alrededor.
+
+Helena lo hizo. Vio agotamiento. Miedo. Insomnio. Soledad. Personas que llevaban semanas dudando de sus propios sentidos. Y que por primera vez encontraban un lugar donde podían decirlo en voz alta sin sentirse locas.
+
+—No buscan respuestas —continuó Maarten—. Buscan compañía.
+
+Por primera vez, Helena comprendió lo que había querido decir Tharek con la Promesa de Vhakar. Era una promesa mucho más sencilla. «No estás solo.» Y precisamente por eso resultaba tan difícil resistirse.
+
+La sesión terminó poco después. La gente empezó a levantarse. Algunos conversaban. Otros sonreían. Parecían más descansados que al entrar. Más ligeros.
+
+Helena cerró la libreta.
+
+—¿Y funciona?
+
+Maarten tardó unos segundos en responder.
+
+—Sí.
+
+Aquello la sorprendió. Esperaba una evasiva. Esperaba un «quizás». El Maarten preconfluencia habría dicho «quizás». No aquella certeza.
+
+—¿De verdad?
+
+—Claro.
+
+La respuesta fue tan natural que resultó inquietante.
+
+—Duermo mejor.
+
+—Pienso con más claridad.
+
+—Los dolores de cabeza son menos frecuentes.
+
+Helena sintió una incomodidad repentina. Porque todas aquellas cosas eran reales. No eran ilusiones.
+
+—Entonces quizá Tharek se equivoca.
+
+La sonrisa desapareció poco a poco del rostro de Maarten.
+
+—Quizá.
+
+Miró alrededor de la sala. Después a Helena.
+
+—O quizá ésa sea exactamente la parte peligrosa.
+
+El silencio regresó entre ambos. Y, por primera vez desde que había entrado, Helena dejó de observar aquella reunión como antropóloga. Empezó a observarla como una advertencia.
+
+---
+
+La mañana encontró a la flota preparándose para partir. La estrella amarilla seguía ocupando una pequeña parte de la pantalla principal. Durante la noche la flota se había alejado lo suficiente, para alcanzar la zona segura de salto.
+
+En el puente reinaba una tranquilidad extraña. No era optimismo. Era alivio. Walker estaba muerto. El Murmullo continuaba. La Santa Sofía seguía desaparecida. Pero al menos volvían a moverse.
+
+Cho ocupó su asiento.
+
+—Informe de navegación.
+
+Maarten levantó la vista desde su consola.
+
+—Ruta cargada y lista.
+
+La imagen táctica cambió. Una compleja red de trayectorias apareció proyectada sobre la pantalla. Varela frunció el ceño.
+
+—Eso no se parece a la propuesta de anoche.
+
+—No.
+
+—¿La recalculaste?
+
+—Sí.
+
+—¿Cuánto tardaste?
+
+Maarten pareció pensarlo.
+
+—No mucho.
+
+La respuesta no convenció a nadie. Maarten se encogió de hombros.
+
+—Parecía bastante evidente.
+
+Helena levantó la vista de sus notas. No era evidente. Durante la reunión anterior nadie había encontrado aquella solución. Ahora estaba allí. Completa. Elegante. Funcional. Como si siempre hubiese estado esperando que alguien la encontrara.
+
+—¿La has comprobado? —preguntó Cho.
+
+—Sí señor.
+
+Varela revisó rápidamente los datos. Aquello tampoco le gustó.
+
+—Maldita sea.
+
+—¿Funciona? —preguntó Cho.
+
+—Sí.
+
+—¿Es segura?
+
+Varela tardó unos segundos en responder.
+
+—Más segura que la anterior.
+
+La respuesta provocó un silencio incómodo. Porque nadie esperaba escuchar aquello. Cho terminó siendo el primero en asentir.
+
+—Entonces vámonos.
+
+Maarten no sonrió. Pulsó una serie de comandos. 
+
+Helena observó la escena sin decir nada. Durante la sesión de la noche anterior había escuchado hablar de alivio. De compañía. Claridad. Ahora observaba a Maarten. Y no podía evitar preguntarse si aquello era exactamente lo mismo. La voz del oficial táctico interrumpió sus pensamientos.
+
+—Punto de salto confirmado.
+
+—Campos estables.
+
+—Flota sincronizada.
+
+Cho apoyó una mano sobre el apoyabrazos.
+
+—Proceda.
+
+Una membrana del mismo tono de amarillo creció desde el centro de la formación hasta envolverla y ya se encontraban ante el nuevo sistema. Otra estrella amarilla.
+
+—Capitán, disturbios en la Magallanes.
+
+—¿Qué clase de disturbios?
+
+—Seguridad informa de enfrentamientos en la cubierta tres.
+
+—¿Cuántos implicados?
+
+—No lo saben todavía.
+
+—¿Armas?
+
+Breve silencio.
+
+—Sí, capitán. Hay disparos.
+
+El puente quedó en silencio. Todos entendieron la gravedad de aquellas palabras. Cho ya estaba de pie.
+
+—En pantalla.
+
+La proyección táctica sustituyó al mapa de navegación. La silueta de la Magallanes apareció sobre la mesa. Varios sectores parpadeaban en rojo.
+
+—¿Qué está pasando exactamente?
+
+—Todavía no lo sabemos con certeza. Han apagado los sensores de la cubiertas tres, cuatro y cinco.
+
+—¿Seguridad?
+
+—Sin contacto estable.
+
+La respuesta llegó entre interferencias.
+
+—Cubierta tres comprometida.
+
+—Repito.
+
+—Cubierta tres comprometida.
+
+Una detonación apagada resonó a través del canal. Después gritos. La comunicación volvió a cortarse.
+
+—Maldita sea.
+
+Cho giró hacia el oficial táctico.
+
+—¿Estado de la nave?
+
+—Mantiene rumbo. Sin daños estructurales.
+
+—Por ahora.
+
+Un segundo canal de comunicaciones se abrió automáticamente. La imagen apareció entre ruido digital. Un teniente ensangrentado ocupó la pantalla.
+
+—Capitán.
+
+—Informe.
+
+—Grupo numeroso. Ya tomaron la cubierta dos, intentan alcanzar el puente, están debajo de nosotros.
+
+—¿Cuántos?
+
+—No lo sabemos. Son muchos.
+
+Cho apenas reaccionó.
+
+—¿Identificados?
+
+El oficial dudó.
+
+—Sí. Me informan algunas bajas en la cubierta dos.
+
+Aquello fue peor.
+
+—¿Personal de la tripulación?
+
+—Sí, capitán.
+
+—¿San Antonio?
+
+—Sí, capitán.
+
+Nadie habló. Porque de repente todo encajaba. Walker. Las reuniones. Las ausencias. Las meditaciones. Los informes de Kovak. Habían llegado tarde. O justo a tiempo.
+
+—¿Exigencias?
+
+Esta vez el teniente pareció sorprendido.
+
+—Quieren regresar.
+
+Silencio.
+
+—¿Qué?
+
+—Dicen que todavía podemos volver.
+
+La imagen volvió a temblar.
+
+—Quieren dirigirse al corredor gravitacional.
+
+—Afirman que la expedición está perdida.
+
+Cho cerró los ojos durante apenas un segundo. Justo el tiempo suficiente.
+
+—¿Quién dirige la acción?
+
+—No lo sabemos.
+
+—No hay un líder identificado. Están en la puerta del puente.
+
+Aquello tampoco sorprendió a David Kovak. Permanecía inmóvil. Como si hubiera esperado exactamente esa respuesta.
+
+—Capitán. Intentan tomar la nave. Debemos actuar.
+
+El capitán observó la pantalla táctica. Después la Magallanes. Después los sectores en rojo. Finalmente volvió a mirar al jefe de seguridad.
+
+—Entonces demuéstreme que tenía razón.
+
+Kovak abrió un canal de comunicación.
+
+—Mayor Parker.
+
+—Sí, señor.
+
+—Recupere el puente.
+
+Breve silencio.
+
+—Use la fuerza mínima necesaria.
+
+Otro silencio.
+
+—Si no es suficiente, tiene autorización para escalar.
+
+—A la orden, señor.
+
+Kovak cerró el canal.
+
+Cho lo observó durante un instante.
+
+Había aprobación en su mirada.
+
+Y preocupación.
+
+Porque el jefe de seguridad acababa de confirmar exactamente aquello que más había querido evitar.
+
+Nadie festejó el salto. Porque por primera vez desde que habían entrado en la Confluencia, la amenaza no estaba en la Confluencia. Estaba a bordo.
+
+El puente permaneció en silencio. Todos observaban la pantalla táctica. Los sectores rojos seguían parpadeando sobre la silueta de la Magallanes. Una cubierta. Después otra. Lentamente comenzaron a apagarse. Nadie comentó nada.
+
+Media hora después el canal volvió a abrirse. Esta vez la imagen era estable. El mayor Parker apareció en pantalla. Tenía el uniforme manchado de sangre. No parecía suya.
+
+—Puente asegurado.
+
+No era una noticia para celebrar.
+
+—¿Bajas?
+
+Parker tardó unos segundos en responder. Como si necesitara comprobar las cifras antes de pronunciarlas.
+
+—Siete muertos.
+
+La palabra cayó sobre el puente como una losa, muchos cerraron los ojos.
+
+»Doce heridos graves.
+
+»Veintitrés heridos leves.
+
+»Diecinueve detenidos.
+
+—Qué las estrellas recuerden sus nombres—, se escuchó en voz baja. No eran bajas enemigas, eran humanos de la Alianza Sagitario. Hermanos y compañeros de toda la vida.
+
+Cho cerró los ojos durante un instante. Walker. Siete muertos más. Todo en menos de tres días.
+
+—¿El puente?
+
+—Recuperado.
+
+—¿La nave?
+
+—Bajo control.
+
+—¿Daños?
+
+—Ninguno.
+
+Parker vaciló.
+
+—Capitán.
+
+—¿Sí?
+
+—La mayoría de ellos se rindieron.
+
+Aquello llamó la atención de todos.
+
+—¿Resistencia organizada?
+
+—Muy poca. Cuando comprendieron que no lograrían tomar la nave dejaron las armas.
+
+Cho observó la pantalla.
+
+—¿Declaraciones?
+
+Parker tragó saliva.
+
+—Que intentaban salvar a la expedición.
+
+El silencio volvió a extenderse por el puente. Porque nadie escuchó fanatismo. Se escuchó convicción. Y eso era peor.
+
+—Entendido, buen trabajo Mayor.
+
+Cho finalizó la comunicación. La pantalla desapareció. Nadie habló durante varios segundos. Finalmente fue David Kovak quien rompió el silencio.
+
+—Ya tienen líderes.
+
+—La situación está bajo control. Patel organice la atención a los heridos. Pieter tiene el puente. Estaré en mi despacho.
+
+---
+—No deberías estar aquí.
+
+Cho no se giró.
+
+—Lo mismo digo.
+
+Yulia se acercó hasta quedar a su lado. Durante unos segundos ambos observaron las estrellas.
+
+—Siete muertos. Ocho con Walker.
+
+La psicóloga no respondió. Porque no era una cifra. Era una confesión.
+
+—Y probablemente no serán los últimos.
+
+—Probablemente no.
+
+—¿Porqué me afecta tanto? ¿Es el murmullo?
+
+—No.
+
+—¿Entonces?
+
+Yulia lo observó unos segundos.
+
+—Porque es un buen hombre.
+
+Cho apoyó ambas manos sobre la barandilla.
+
+—Antes era sencillo.
+
+—¿La misión?
+
+Cho asintió.
+
+—Encontrarlos. Rescatarlos. Volver a casa.
+
+El silencio se instaló entre ambos.
+
+—Ahora ni siquiera estoy seguro de lo que significa un rescate.
+
+Cho tomó un vaso con agua.
+
+—Si la encontramos. Si sigue existiendo. Si seguimos siendo capaces de encontrarla.
+
+Tomó aire lentamente.
+
+—¿Qué voy a hacer? ¿Rescatarlos?
+
+Silencio.
+
+—¿Qué pasa si ya están perdidos?
+
+Bajó la vista y negó con la cabeza.
+
+—Empiezo a sonar igual que Tharek.
+
+Silencio.
+
+—Ya no sé si existe una versión de esta historia en la que volvamos a casa. Deberíamos intentar eso primero.
+
+Yulia no respondió. Porque tampoco sabía si existía. Cho observó las estrellas.
+
+—Ocho muertos. La expedición se está fragmentando. No sabemos cómo salir. No sabemos qué está haciendo la Confluencia.
+
+Tomó aire lentamente.
+
+—Y aun así sigo pensando en continuar.
+
+Aquello era más una confesión que una reflexión.
+
+—¿Y eso le preocupa?
+
+Cho soltó una risa sin humor.
+
+—Me aterra.
+
+Yulia lo observó.
+
+—¿Por qué?
+
+El capitán tardó mucho en responder.
+
+—Porque ya no estoy seguro de si es valentía.
+
+Silencio.
+
+—¿Y qué crees que es?
+
+Cho observó las estrellas durante varios segundos.
+
+—No lo sé. ¿Obsesión? ¿Culpa? ¿Orgullo? ¿El Murmullo?
+
+Negó lentamente con la cabeza.
+
+—Y si no soy capaz de distinguir la diferencia…
+
+Negó lentamente con la cabeza.
+
+—… entonces quizás no debería ser yo quien tome la decisión.
+
+Esta vez fue Yulia quien guardó silencio. Cho no estaba cuestionando la misión. Estaba cuestionándose a sí mismo.
+
+—Entonces no es la misión lo que está en duda —dijo finalmente.
+
+—Es usted.
+
+Cho no respondió.
+
+Y por primera vez desde que lo conocía, Yulia comprendió que el capitán realmente estaba considerando regresar.
