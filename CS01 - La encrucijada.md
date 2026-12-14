@@ -3102,7 +3102,7 @@ El primero lanzó un empujón. Y la diplomacia oficialmente terminó. Un kallami
 
 —¡Estoy intentando ayudar!
 
-Aquello tampoco ayudó. Una silla cayó. Alguien protestó. Alguien más protestó porque el primero protestaba. Una mesa cercana decidió rendirse hacia el suelo. Al otro lado del local dos figuras ya se habían puesto en movimiento. El comandante Pieter Malan Primer Oficial de la expedición avanzaba con la resignación de quien había previsto exactamente aquello. A su lado el teniente comandante Samuel Lewinski Jefe de seguridad.
+Aquello tampoco ayudó. Una silla cayó. Alguien protestó. Alguien más protestó porque el primero protestaba. Una mesa cercana decidió rendirse hacia el suelo. Al otro lado del local dos figuras ya se habían puesto en movimiento. El comandante Pieter Malan Primer Oficial de la expedición avanzaba con la resignación de quien había previsto exactamente aquello. A su lado el teniente comandante David Kovak Jefe de seguridad.
 
 —Te debo veinte —dijo el Pieter.
 
@@ -3112,7 +3112,7 @@ Aquello tampoco ayudó. Una silla cayó. Alguien protestó. Alguien más protest
 
 —Los humanos siempre superan expectativas.
 
-Llegaron al grupo justo cuando Takoda era empujado accidentalmente por tercera vez. Lewinski inmovilizó a un kallamita. El primer oficial separó a otro. Durante unos tres segundos pareció que recuperarían el control. Los kallamitas optaron por recuperar su honor.
+Llegaron al grupo justo cuando Takoda era empujado accidentalmente por tercera vez. Kovak inmovilizó a un kallamita. El primer oficial separó a otro. Durante unos tres segundos pareció que recuperarían el control. Los kallamitas optaron por recuperar su honor.
 
 Y todo empeoró. Las puertas del local se abrieron. Entraron los agentes de seguridad de la estación. Uno observó la escena. Miró al segundo agente.
 
@@ -3202,7 +3202,7 @@ Ya fuera del salón el capitán abrió su comunicador:
 
 ---
 
-La sala de situación de la Alejandro estaba en silencio. Un silencio incómodo. Un silencio que no mejoraba al observar a los presentes. Varela tenía el pómulo amoratado. Takoda lucía un corte poco elegante sobre una ceja. Maarten parecía perfectamente normal. Aquello resultaba irritante. Lewinski tenía el uniforme rasgado en una manga. Malan exhibía un hematoma creciente en la mandíbula. Nadie parecía especialmente orgulloso de sí mismo.
+La sala de situación de la Alejandro estaba en silencio. Un silencio incómodo. Un silencio que no mejoraba al observar a los presentes. Varela tenía el pómulo amoratado. Takoda lucía un corte poco elegante sobre una ceja. Maarten parecía perfectamente normal. Aquello resultaba irritante. Kovak tenía el uniforme rasgado en una manga. Malan exhibía un hematoma creciente en la mandíbula. Nadie parecía especialmente orgulloso de sí mismo.
 
 La puerta se abrió. Jun Cho entró en la sala. Observó el grupo. Después volvió a observarlo.
 
@@ -3230,7 +3230,7 @@ Malan tardó unos segundos.
 
 —Técnicamente, fue una disputa cultural.
 
-Cho giró la cabeza hacia Lewinski.
+Cho giró la cabeza hacia Kovak.
 
 —¿Y la versión real?
 
@@ -3240,7 +3240,7 @@ Cho observó de nuevo los rostros.
 
 —¿Participaron todos?
 
-—No —dijo Lewinski.
+—No —dijo Kovak.
 
 Cho asintió.
 
@@ -3248,7 +3248,7 @@ Cho asintió.
 
 —La estación sufrió algún daño colateral.
 
-—Lewinski.
+—Kovak.
 
 —Considero importante la precisión de los hechos.
 
@@ -3264,7 +3264,7 @@ Se hizo un silencio. Takoda levantó un dedo.
 
 —¿Cuáles son esos daños materiales?
 
-Lewinski consultó la tableta.
+Kovak consultó la tableta.
 
 —Tres mesas.
 
@@ -3286,7 +3286,7 @@ Cho le hizo una mirada de silencio. Luego señaló a Takoda, Maarten y Varela.
 
 —De estos tres podía esperarlo. De hecho, habría estado preocupado si no hubieran estado implicados.
 
-Takoda pareció tomárselo como un cumplido. No lo era. Cho desplazó la mirada hacia Pieter Malan y Samuel Lewinski.
+Takoda pareció tomárselo como un cumplido. No lo era. Cho desplazó la mirada hacia Pieter Malan y David Kovak.
 
 —Pero un primer oficial y un jefe de seguridad.
 
@@ -3392,7 +3392,7 @@ Rahal observó a Varela.
 
 —Eso es exactamente lo que me preocupa.
 
-Cho giró hacia Lewinski.
+Cho giró hacia Kovak.
 
 —Comandante, acompañe a la almirante a sus alojamientos.
 
@@ -3590,7 +3590,7 @@ La formación apareció finalmente completa sobre la mesa táctica. Era casi her
 
 —Demasiada escolta para una recepción diplomática —dijo Pieter.
 
-—Y demasiado poca para una emboscada —contestó Samuel.
+—Y demasiado poca para una emboscada —contestó David.
 
 Cho permaneció observando la representación táctica. No sentía temor. Aquello era demasiado deliberado para resultar amenazante. Una amenaza habría apuntado armas. Una advertencia no necesitaba hacerlo.
 
@@ -4921,7 +4921,7 @@ Maarten estudió los datos durante unos segundos. Finalmente asintió.
 
 La escolta confirmó la maniobra. Todo parecía bajo control. Y precisamente por eso nadie vio venir la marea. Pasó la primera ola de gravedad, luego una segunda, la tercera fue algo inverosímil de simular. Empujó a la Shackleton directamente hacia la Alejandro.
 
-La sacudida fue fuerte, quizás por el golpe, quizás por la ola de gravedad que la había precedido. Helena sintió que el suelo desaparecía bajo sus pies durante una fracción de segundo. Las alarmas llenaron el puente. Durante un instante nadie supo qué había ocurrido. Las pantallas parpadearon. Varias estaciones perdieron alimentación. Alguien cayó contra una consola. El jefe de seguridad Lewinski terminó en el suelo junto a una barandilla.
+La sacudida fue fuerte, quizás por el golpe, quizás por la ola de gravedad que la había precedido. Helena sintió que el suelo desaparecía bajo sus pies durante una fracción de segundo. Las alarmas llenaron el puente. Durante un instante nadie supo qué había ocurrido. Las pantallas parpadearon. Varias estaciones perdieron alimentación. Alguien cayó contra una consola. El jefe de seguridad Kovak terminó en el suelo junto a una barandilla.
 
 —¡Impacto! —gritó una voz.
 
@@ -6821,7 +6821,7 @@ Y aquello, comprendió Helena, era exactamente el problema. Porque una enfermeda
 
 ---
 
-La segunda reunión del día era mucho más pequeña, y mucho más importante. Helena reconoció a casi todos los presentes: el capitán Cho, el primer Oficial Pieter Malan, el jefe de seguridad Samuel Lewinski. Las doctoras Patel y Yulia, y el jefe de ingenieros Varela. Faltaba Maarten. El médico de la Formosa, a través del enlace, algunos especialistas médicos más. Nadie había llevado café. Aquello decía bastante sobre el estado de ánimo general. Una pantalla mostraba varias simulaciones operativas suspendidas sobre la mesa. Helena apenas las entendía. Pero los resultados parecían bastante claros. Ninguna de ellas era buena.
+La segunda reunión del día era mucho más pequeña, y mucho más importante. Helena reconoció a casi todos los presentes: el capitán Cho, el primer Oficial Pieter Malan, el jefe de seguridad David Kovak. Las doctoras Patel y Yulia, y el jefe de ingenieros Varela. Faltaba Maarten. El médico de la Formosa, a través del enlace, algunos especialistas médicos más. Nadie había llevado café. Aquello decía bastante sobre el estado de ánimo general. Una pantalla mostraba varias simulaciones operativas suspendidas sobre la mesa. Helena apenas las entendía. Pero los resultados parecían bastante claros. Ninguna de ellas era buena.
 
 —Reduciendo actividad científica no conseguimos nada significativo —explicó Varela.
 
@@ -6895,7 +6895,7 @@ Su voz permanecía tranquila. Eso la hacía más peligrosa.
 
 —Estoy proponiendo prolongar significativamente el tiempo disponible. Eso es exactamente lo que propongo.
 
-La sala quedó inmóvil. Lewinski soltó una risa seca. Sin humor alguno.
+La sala quedó inmóvil. Kovak soltó una risa seca. Sin humor alguno.
 
 —Fantástico.
 

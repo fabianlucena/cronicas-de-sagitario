@@ -11,7 +11,7 @@
 | Dr. Takoda Sinclair     | Xenobiólogo                                       | Humano         |                      |             |
 | Dra. Yulia Melnyk       | Psicóloga clínica                                 | Humana         |                      |             |
 | Pieter Malan            | Primer oficial                                    | Sagitario      | Comandante           |             |
-| Samuel Lewinski         | Jefe de seguridad                                 | Sagitario      | Teniente Comandante. |             |
+| David Kovak             | Jefe de seguridad                                 | Sagitario      | Teniente Comandante. |             |
 | Embajador Adrien Moreau | Embajador sagitariano perdido                     |                |                      |             |
 | Virglio Aresh           | Embajador Narimi                                  | Narimis        |                      | Conciliar   |
 | Custodio                |                                                   | Custodios      |                      | Recordar    |
@@ -291,7 +291,7 @@ Su filosofía profesional podría resumirse en:
 
 ---
 
-### Samuel Lewinski
+### David Kovak
 
 **Cargo:** Jefe de Seguridad de la _Alejandro_
 
@@ -310,13 +310,13 @@ Su filosofía profesional podría resumirse en:
 
 #### Personalidad
 
-Mientras Malan previene problemas, Lewinski los contiene.
+Mientras Malan previene problemas, Kovak los contiene.
 
 Malan se pregunta:
 
 > "¿Cómo evitamos este desastre?"
 
-Lewinski se pregunta:
+Kovak se pregunta:
 
 > "¿Cuántos formularios voy a tener que rellenar cuando ocurra?"
 
@@ -336,7 +336,7 @@ Los imagino así:
 >
 > —Técnicamente ninguno.
 >
-> —Samuel.
+> —David.
 >
 > —Cinco.
 >

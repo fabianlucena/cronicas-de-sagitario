@@ -518,15 +518,15 @@ La alarma llegó desde la corbeta Amundsen cuando el equipo de exploración llev
 >
 > Cubierta ocho.
 
-Pieter llegó en un transporte desde la Alejandro. La esclusa ya había sido aislada. Dos agentes de seguridad custodiaban la entrada. El cadáver seguía donde había sido encontrado. Alférez Liam Foster. Veintisiete años. Especialista en comunicaciones.
+Kovak llegó en un transporte desde la Alejandro. La esclusa ya había sido aislada. Dos agentes de seguridad custodiaban la entrada. El cadáver seguía donde había sido encontrado. Alférez Liam Foster. Veintisiete años. Especialista en comunicaciones.
 
-Pieter observó el cuerpo durante unos segundos. La causa inmediata de la muerte parecía evidente. Descompresión. La puerta exterior había sido abierta mientras el alférez permanecía dentro del compartimento. La muerte debió ser casi instantánea.
+Kovak observó el cuerpo durante unos segundos. La causa inmediata de la muerte parecía evidente. Descompresión. La puerta exterior había sido abierta mientras el alférez permanecía dentro del compartimento. La muerte debió ser casi instantánea.
 
 —¿Trabajaba aquí? —preguntó.
 
 —No, señor.
 
-Pieter levantó la vista.
+Kovak levantó la vista.
 
 —¿Cómo dice?
 
@@ -540,11 +540,11 @@ El oficial de guardia negó con la cabeza.
 
 —No lo sabemos.
 
-Pieter recorrió lentamente la esclusa. Todo parecía normal. Demasiado normal. Los controles funcionaban. Los cierres funcionaban. Las cámaras funcionaban. Al menos en teoría.
+Kovak recorrió lentamente la esclusa. Todo parecía normal. Demasiado normal. Los controles funcionaban. Los cierres funcionaban. Las cámaras funcionaban. Al menos en teoría.
 
 —Muéstreme los registros.
 
-La secuencia apareció sobre la pared. Foster entrando. La puerta cerrándose. Un minuto de actividad rutinaria. Después una pérdida de imagen. La grabación regresaba justo cuando las alarmas de descompresión comenzaban a sonar. Pieter observó los datos una segunda vez.
+La secuencia apareció sobre la pared. Foster entrando. La puerta cerrándose. Un minuto de actividad rutinaria. Después una pérdida de imagen. La grabación regresaba justo cuando las alarmas de descompresión comenzaban a sonar. Kovak observó los datos una segunda vez.
 
 No encontró nada.
 
@@ -562,7 +562,7 @@ El oficial dudó.
 
 —Posible.
 
-Pieter odiaba las respuestas que terminaban con "posible". Volvió a mirar al cadáver. Algo seguía sin encajar.
+Kovak odiaba las respuestas que terminaban con "posible". Volvió a mirar al cadáver. Algo seguía sin encajar.
 
 —¿Familia?
 
@@ -596,7 +596,7 @@ El oficial consultó su terminal.
 
 —Hablaron del planeta.
 
-Pieter lo miró.
+Kovak lo miró.
 
 —¿Del planeta?
 
@@ -606,7 +606,7 @@ El oficial tragó saliva.
 
 —Sonaba entusiasmado.
 
-Silencio. Pieter volvió a mirar al muerto. Entusiasmado. Sin antecedentes. Sin motivo. Y en una sección de la nave donde no tenía nada que hacer.
+Silencio. Kovak volvió a mirar al muerto. Entusiasmado. Sin antecedentes. Sin motivo. Y en una sección de la nave donde no tenía nada que hacer.
 
 No tenía una prueba. Ni siquiera era una pista. Tenía una incomodidad. Una de esas pequeñas cosas que no pertenecían al informe. Pero que se negaban a desaparecer. Se incorporó lentamente.
 
@@ -616,7 +616,7 @@ No tenía una prueba. Ni siquiera era una pista. Tenía una incomodidad. Una de 
 
 —¿Accidente?
 
-Pieter miró la esclusa. Después el cuerpo. Después los registros.
+Kovak miró la esclusa. Después el cuerpo. Después los registros.
 
 —Eso dirá el informe.
 
@@ -624,7 +624,7 @@ El oficial frunció el ceño.
 
 —¿Y usted qué cree?
 
-Pieter permaneció varios segundos en silencio.
+Kovak permaneció varios segundos en silencio.
 
 —Creo que alguien quería que pareciera un accidente.
 
@@ -807,3 +807,421 @@ Su expresión se endureció.
 —Empieza cuando dejas de preguntarte de dónde vienen tus pensamientos.
 
 ---
+
+La reunión de situación del día siguiente comenzó con una atmósfera completamente distinta. El optimismo del descubrimiento del planeta había dominado todas las conversaciones durante algunas horas. La muerte del alférez las había terminado.
+
+Cho observó la mesa.
+
+—Informe de la Amundsen.
+
+Kovak activó una imagen de la esclusa.
+
+—El alférez Ethan Walker murió por descompresión.
+
+Nadie respondió.
+
+—¿Accidente? —preguntó Cho.
+
+—No.
+
+La respuesta llegó demasiado rápido.
+
+Algunas miradas se cruzaron alrededor de la mesa.
+
+—Y supongo que también descartamos el suicidio.
+
+—Temo que sí, capitán.
+
+Cho apoyó los codos sobre la mesa. El silencio se volvió incómodo.
+
+—¿Pruebas?
+
+Kovak tardó unos segundos en responder.
+
+—Ninguna. Tampoco tenemos sospechosos, ni motivo.
+
+Kovak amplió la imagen de la esclusa.
+
+—No tenía ninguna razón para estar allí. No tenemos antecedentes médicos documentados. No hay problemas disciplinarios. Ningún indicio de conducta suicida.
+
+»Tampoco hay signos de lucha. No encontramos rastros útiles.
+
+Hizo una pausa.
+
+—Supongo que hay testigos, pero todos en la Amundsen dicen no saber nada.
+
+—Entonces tenemos testigos.
+
+Kovak asintió.
+
+—Y tenemos un asesino.
+
+—Sí, capitán.
+
+—¿Cómo lo sabes? —preguntó Helena.
+
+—Porque llevo treinta años de servicio en seguridad.
+
+La sala quedó en silencio.
+
+—Las personas no caminan voluntariamente hacia su propia muerte porque sí.
+
+Nadie discutió aquello. Porque nadie conocía mejor el oficio que Kovak.
+
+—Todavía no puedo demostrarlo.
+
+»Pero alguien quiso que pareciera un accidente.
+
+Cho permaneció unos segundos observando la imagen de la esclusa.
+
+Finalmente cerró el informe.
+
+—Continúe la investigación.
+
+—Sí, capitán.
+
+Cho recorrió la mesa con la mirada.
+
+—¿Qué más tenemos?
+
+—Muy bien —dijo Cho—. ¿Qué más?
+
+Varela levantó una mano.
+
+—Ayer tuvimos que llamar la atención a personal de mantenimiento.
+
+Patel levantó una ceja.
+
+—¿Otra pelea?
+
+—No. Meditación.
+
+La médica parpadeó.
+
+—¿Perdón?
+
+—Abandonaron sus puestos durante cuarenta minutos para asistir a una de esas reuniones, que están proliferando en la nave.
+
+Algunas sonrisas aparecieron alrededor de la mesa. Kovak no sonrió.
+
+—No veo el problema.
+
+—Yo tampoco lo veía.
+
+Varela consultó una tableta.
+
+—Hasta que descubrí que no era un caso aislado.
+
+—¿Cuántos?
+
+—Cuarenta y siete personas.
+
+Eso eliminó las sonrisas.
+
+—¿Cuarenta y siete?
+
+—Entre las tres naves.
+
+Cho se acomodó en su asiento. Aquello empezaba a sonar distinto.
+
+—¿Navegación? —preguntó.
+
+Selkar asintió.
+
+—También hemos tenido incidentes de disciplina.
+
+Toda la mesa se volvió hacia ella.
+
+—Tardanzas, cambios de turno, ausencias breves. Nada grave individualmente. Pero se han convertido en un patrón.
+
+Cho miró automáticamente a Maarten. El navegante en jefe permanecía en silencio.
+
+—¿Algo que añadir?
+
+—No.
+
+La respuesta fue seca. Y eso también resultó extraño. El silencio fue interrumpido por la intervención de Takoda.
+
+—Por cierto, capitán, si me permite, hay otra cosa.
+
+—Adelante.
+
+El explorador dudó.
+
+—No sé cómo explicarlo.
+
+Varias personas sonrieron. Era una frase demasiado habitual últimamente.
+
+—Inténtalo.
+
+Takoda observó la mesa.
+
+—En el planeta...
+
+Volvió a dudar.
+
+—Era más claro.
+
+Nadie dijo nada. Patel fue la primera.
+
+—¿Qué era más claro?
+
+—El Murmullo.
+
+Silencio.
+
+Yulia soltó un gruñido de frustración.
+
+—Por supuesto.
+
+—¿Qué? —preguntó Cho.
+
+—Que yo debí ir.
+
+—Yo debí asistir —dijo Patel.
+
+Takoda ignoró el comentario.
+
+—No era más fuerte ni más intenso.
+
+Buscó las palabras.
+
+—Era más fácil mantener una línea de pensamiento.
+
+»Como si hubiera menos ruido. Como si la idea quisiera llegar a algún sitio y tú simplemente la siguieras.
+
+Helena permaneció inmóvil. Porque era exactamente la misma sensación que había intentado describirle a Yulia. Pero ella no tenía punto de comparación. Y ahora acababa de escucharla en boca de otra persona. Eso le gustó menos de lo que estaba dispuesta a admitir.
+
+El silencio se prolongó unos segundos.
+
+Fue Cho quien lo rompió.
+
+—¿Tiene sentido para usted? —preguntó mirando a Selkar.
+
+El navegante narimi tardó unos segundos en responder.
+
+—Sí.
+
+Aquello bastó. Cho se recostó en su asiento.
+
+—Muy bien.
+
+Recorrió la mesa con la mirada.
+
+—Tenemos un posible asesinato.
+
+»Problemas crecientes de disciplina.
+
+»Y ahora sabemos que la influencia parece intensificarse fuera de los campos amortiguadores.
+
+Nadie discutió el resumen. Porque era difícil hacerlo sonar mejor de lo que realmente era.
+
+—Suspendemos todas las visitas al planeta.
+
+Patel levantó inmediatamente la cabeza.
+
+—¿Capitán?
+
+—Hasta nuevo aviso.
+
+—Todavía no hemos estudiado ni una décima parte de la biosfera.
+
+—Lo sé.
+
+—Es una oportunidad científica única.
+
+—Estoy consciente.
+
+La respuesta fue tranquila. Y precisamente por eso sonó definitiva.
+
+Yulia intercambió una mirada con Patel. Ambas parecían igual de decepcionadas.
+
+—Yo también quería bajar —murmuró la médica.
+
+—Ya somos dos —respondió Yulia.
+
+Cho ignoró el comentario.
+
+—Mientras no entendamos qué está ocurriendo, la expedición permanecerá bajo la protección de los campos amortiguadores.
+
+Yulia intercambió una mirada con Patel. Ambas parecían igual de decepcionadas.
+
+—Es una decisión prudente.
+
+Todos se volvieron hacia Tharek. El delegado permanecía inmóvil.
+
+—¿Por qué no me sorprende que opine eso? —preguntó Patel.
+
+—Porque han confundido una oportunidad con una prueba.
+
+Patel puso los ojos en blanco.
+
+—Por supuesto.
+
+Tharek la ignoró.
+
+—Lo extraordinario de ese planeta no es que exista. Lo extraordinario es que aparezca precisamente ahora.
+
+La sala quedó en silencio.
+
+—¿Insinúa que es una trampa? —preguntó Helena.
+
+—No.
+
+Aquello sorprendió a todos.
+
+—Digo que no lo sabemos.
+
+Miró a Cho.
+
+—Y cuando no comprendemos un fenómeno, la prudencia suele prolongar más la vida que la curiosidad.
+
+—Pero somos humanos, no podemos evitarlo.
+
+Cho sostuvo la mirada unos segundos.
+
+—Mi responsabilidad es con esta nave y la misión. En ese orden.
+
+»Continuaremos la investigación desde órbita, y luego nos vamos.
+
+»Dr. Takoda, tiene 18 horas.
+
+»Maarten, partimos esta noche.
+
+La conversación quedó cerrada.
+
+---
+
+La reunión terminó oficialmente unos minutos después. Cho pidió a Pieter y Kovak que permanecieran en la sala. La puerta se cerró detrás del último oficial. Durante unos segundos nadie habló.
+
+Cho observó la pantalla apagada.
+
+—Encontramos un planeta imposible. Tenemos un muerto. Y seguimos sin saber dónde está la Santa Sofía.
+
+Pieter no respondió. Cho apoyó los antebrazos sobre la mesa.
+
+—Y empiezo a preguntarme si sirve de algo encontrarla.
+
+Aquello consiguió llamar la atención de ambos.
+
+—Capitán... —empezó Pieter.
+
+Cho negó con la cabeza.
+
+—No tenemos idea cómo salir de aquí.
+
+»No sabemos qué está pasando. Ni quién mató a Walker.
+
+»Y no sabemos dónde está la nave que vinimos a buscar. ¿Los rescatamos o prolongamos su agonía? ¿Sabrán lo de los campos amortiguadores? Probablemente, tienen casi toda la tripulación de la Ojos de Ohmán.
+
+El silencio se prolongó unos segundos.
+
+—Todavía operamos con normalidad —dijo Pieter finalmente.
+
+—Pero ¿Qué tan rápido está cambiando?
+
+—Más rápido de lo que me gustaría confirmarle, capitán.
+
+Pieter intercambió una mirada con Kovak. Fue este quien continuó.
+
+—Lo que más me preocupa es un grupo que se hace llamar San Antonio.
+
+Cho levantó la vista.
+
+—¿La gente de las reuniones?
+
+—Sí.
+
+—Siguen creciendo.
+
+Activó una pantalla. Aparecieron nombres. Distribución de turnos. Naves. Departamentos.
+
+—Tienen integrantes en las seis naves de la flota.
+
+»Todavía no podemos identificar a un líder visible. No hay estructura formal, ni objetivos declarados.
+
+Cho observó los datos.
+
+—Suena más a un grupo de apoyo que a una amenaza.
+
+—Por ahora.
+
+La respuesta fue inmediata.
+
+—Pero ya están cuestionando algunos de los principios fundacionales de la Alianza.
+
+—¿Qué principios?
+
+—Libertad. Unidad. Autoridad. Disciplina.
+
+—Puedo entender lo de autoridad y disciplina, pero ¿libertad y unidad?
+
+—Hemos escuchado que la libertad individual corrompe a las personas.
+
+»Y que la unidad de la Alianza no es más que una herramienta comercial para someter a los más desprotegidos.
+
+»También cuestionan la obligación de obedecer órdenes cuando entran en conflicto con convicciones personales.
+
+Pieter soltó un gruñido.
+
+—Una discusión filosófica.
+
+—Hasta que deja de serlo.
+
+Nadie respondió.
+
+—¿Cree que están relacionados con la muerte de Walker? —preguntó Cho.
+
+Kovak se tomó unos segundos.
+
+—No puedo demostrarlo. Pero si me pide una opinión...
+
+—Entiendo.
+
+El silencio se instaló en la sala. Pieter no parecía sorprendido. Cho tampoco.
+
+—Entonces proceda como si tuviera razón.
+
+Kovak asintió.
+
+—Hay otra cuestión.
+
+—Adelante.
+
+—Necesitamos actuar antes de que aparezca un liderazgo visible.
+
+Cho lo observó unos segundos.
+
+—¿Qué propone?
+
+—Discreción.
+
+Una nueva pantalla apareció sobre la mesa.
+
+—Refuerzo de seguridad en los puentes de las seis naves. Rotación de las guardias entre naves. Supervisión cruzada de personal sensible. Y monitorización discreta de los miembros más activos del grupo.
+
+—Normalmente, las naves de la Alianza tienen autonomía individual.
+
+»¿Algunos de los capitanes de las otras naves está comprometido?
+
+—Hasta donde sabemos, no, señor.
+
+—Bien, igual, mantengamos esto entre nosotros.
+
+»Inventen una manera de justificarlo, alguna capacitación, algún ejercicio de alerta que requiera la  presencia rotativa del personal, no sé.
+
+Kovak asintió.
+
+—Por ahora no quiero arrestos, interrogatorios, ninguna medida visible.
+
+Cho se puso en pie.
+
+—Si la situación empeora, quiero saberlo antes que nadie.
+
+—Sí, capitán.
+
+La reunión terminó allí. Pero mientras abandonaban la sala, ninguno de los tres estaba pensando en el planeta. Todos pensaban en la misma pregunta. Si Kovak tenía razón, la amenaza más peligrosa de la expedición ya no estaba en la Confluencia. Estaba a bordo.
+
+---
+
+
