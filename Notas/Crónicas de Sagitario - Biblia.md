@@ -1413,7 +1413,7 @@ Por ello sigue siendo una región peligrosa incluso para civilizaciones técnica
 **Nombre kallamita:** Vrek  
 **Nombre sagitariano común:** Kenorundum  
 **Nombre comercial más difundido:** Casimip  
-**Denominación científica:** Carburo de Silicio Microcavitario (CSM)
+**Denominación científica:** Carburo de Silicio Microcavitario Dopado (CSMD)
 
 El vrek es un material cristalino asociado a los fenómenos kenogravitacionales naturales observados en la Confluencia Abisal. Aunque puede encontrarse en otras regiones de la galaxia, las mayores concentraciones conocidas aparecen en sistemas situados dentro o en las proximidades de la Confluencia.
 
