@@ -1,4 +1,4 @@
-# CS01 - Capítulo 08 - Silencio - Notas narrativas
+# CS01 - Capítulo 09 - Naufragio - Notas narrativas
 
 ## Capítulo 09 - Naufragio
 
