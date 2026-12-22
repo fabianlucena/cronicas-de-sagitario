@@ -1,5 +1,6 @@
+# CS01 - La encrucijada, notas narrativas
 
----
+## Diálogos
 
 ### Sobre los hijos
 
@@ -429,7 +430,7 @@ Varela tardó unos segundos en comprender.
 
 —Usted trabajaba para la nave.
 
-—Eso suena sospechosamente rOhmántico para un capitán.
+—Eso suena sospechosamente romántico para un capitán.
 
 —Lo sé.
 

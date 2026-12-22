@@ -1,1558 +1,1243 @@
-# CS01 - Capítulo 09 - Naufragio
+# CS01 - Capítulo 10 - A la deriva
 
-## Capítulo 09 - Naufragio
+> Día 51 de la misión
+> Día 36 en la Confluencia
 
-> Día 46 de la misión
-> Día 31 en la Confluencia
+La Amundsen permanecía unida al transporte mediante las amarras mecánicas. Ambas naves habían alcanzado la posición prevista y los últimos cálculos de navegación estaban completos. A su alrededor, la membrana negra del puente temporal terminaba de expandirse, aislándolas del resto del universo.
 
-La membrana del puente comenzó a perder su coloración. Las estrellas aparecieron lentamente, primero como manchas difusas, después como puntos definidos sobre la oscuridad.
+En el puente, Selkar supervisaba los indicadores de estabilidad mientras los ingenieros comprobaban por última vez los sistemas de propulsión.
 
-La Alejandro emergió del tránsito acompañada por sus cinco naves de escolta.
-
-—Tránsito completado —informó Maarten—. Desfase temporal nominal. Formación completa.
-
-Cho observó el cielo a través del ventanal. No había ninguna estrella dominante. Aquello era inusual. Desde que habían abandonado el Sistema Solar, todos sus saltos habían terminado en las proximidades de alguna estrella. Las grandes masas proporcionaban los gradientes gravitacionales que facilitaban el tránsito.
-
-Esta vez el destino era algo diferente. Un punto situado entre varios sistemas estelares.
-
-—Astrometría —ordenó Cho.
-
-—Verificando.
-
-Maarten examinó las referencias.
-
-—Posición confirmada. Estamos en las coordenadas previstas.
-
-—¿Y nuestro destino?
-
-—Delante de nosotros, capitán.
-
-Cho contempló el ventanal.
-
-No distinguía nada extraordinario.
-
-—Eso esperaba.
-
-Maarten sonrió.
-
-—No dije que pudiera verse.
-
-Una comunicación apareció en la consola de operaciones.
-
-—Fragata Formosa ha iniciado el reconocimiento gravitacional.
-
-—Mantengan la formación.
-
-La Formosa estaba especialmente equipada para operaciones científicas. Sus instrumentos podían realizar observaciones mucho más detalladas que los sistemas ordinarios de navegación. Comenzó a desplegar sus sensores.
-
-Sobre la mesa de navegación de la Alejandro apareció una representación tridimensional de la región.
-
-Varias estrellas enanas ocupaban posiciones alejadas entre sí. Entre ellas, una distribución irregular de planetas gigantes y otros cuerpos masivos formaba una estructura aproximadamente elíptica, casi circular.
-
-Cho examinó la proyección.
-
-—Una configuración curiosa.
-
-—Bastante —respondió Maarten.
-
-—¿Natural?
-
-—No veo motivos para pensar lo contrario.
-
-La Formosa comenzó a transmitir los primeros resultados. Las masas conocidas aparecieron sobre el mapa. Después, sus campos gravitacionales calculados. Finalmente, las mediciones reales.
-
-Las dos representaciones no coincidían.
-
-—Alejandro, aquí Formosa. Tenemos una discrepancia en los gradientes. Repitiendo las mediciones.
-
-Cho observó cómo desaparecía la primera representación. La Formosa inició una segunda serie de mediciones, utilizando diferentes referencias y reconstruyendo el campo desde varios puntos de observación. El resultado fue prácticamente idéntico.
-
-—Alejandro, confirmamos la anomalía.
-
-—Adelante, Formosa.
-
-—La distribución de masas no explica los gradientes observados. Esta anomalía es particularmente inusual. Todos esos cuerpos comparten prácticamente la misma órbita, pero sus posiciones no corresponden a ningún punto de equilibrio. Una formación así no debería ser estable. Y, aunque lo fuera, la gravedad en el centro de masa debería anularse prácticamente por completo. Aquí parece haber un máximo. Creo que ni Lagrange sabría qué hacer con esto.
-
-—¿Quién? —preguntó Selkar.
-
-—Un matemático terrestre que estudió los equilibrios gravitacionales —respondió Maarten.​‌
-
-—¿Tienen alguna hipótesis?
-
-—Estamos trabajando en ello. Solicitamos autorización para ampliar el reconocimiento.
-
-—Concedida. Pero no se aproximen al interior de la región.
-
-—Recibido.
-
-La representación comenzó a cambiar.
-
-Los gradientes medidos formaban una estructura compleja. Algunas trayectorias convergían hacia una región central. Otras describían curvas cerradas. Varias parecían regresar hacia puntos próximos a sus posiciones iniciales.
-
-Cho observó las líneas.
-
-—¿Qué estoy viendo?
-
-—Todavía no estamos seguros, capitán —respondió la Formosa—. Pero hay algo interesante.
-
-Una trayectoria apareció destacada. Después otra. Y otra. Todas terminaban regresando hacia el interior.
-
-—¿Órbitas?
-
-—Algunas sí. Otras son trayectorias de escape calculadas.
-
-—No parecen escapar.
-
-—Ese es precisamente el problema.
-
-Maarten se acercó a la representación.
-
-—¿Han calculado trayectorias fuera del plano?
-
-—En todas las direcciones.
-
-La imagen se transformó en un volumen tridimensional. Las líneas continuaban describiendo recorridos cerrados o regresando hacia la región central.
-
-—¿Ninguna salida? —preguntó Cho.
-
-—Ninguna trayectoria de escape operativamente viable con los parámetros convencionales.
-
-Cho observó nuevamente el espacio exterior. No había nada que indicara la existencia de aquella estructura. Ninguna barrera. Ninguna singularidad. Ningún objeto que pareciera especialmente peligroso. Solamente estrellas lejanas y una región aparentemente vacía.
-
-—Formosa, ¿qué ocurriría si una nave entrara ahí?
-
-—Podría permanecer en el interior.
-
-—¿Y salir?
-
-—No disponemos de una solución de escape en un tiempo razonable.
-
-Cho contempló nuevamente las trayectorias.
-
-—Entonces estamos viendo una trampa.
-
-—Es una descripción bastante precisa, capitán.
-
-Antes de que pudiera responder, la oficial de comunicaciones levantó la vista.
-
-—Capitán, recibimos una transmisión.
-
-—¿De la Formosa?
-
-—Negativo.
-
-—¿Origen?
-
-La oficial consultó sus instrumentos.
-
-—Del interior de la anomalía.
-
-Cho se incorporó ligeramente.
-
-—Adelante.
-
-Una señal débil llenó el puente. Era una transmisión de auxilio. La señal llegó acompañada de interferencias. Una voz cansada, apenas audible, comenzó a repetirse por los altavoces del puente.
-
-—A cualquier nave que reciba esta transmisión, solicitamos asistencia. Repito, solicitamos asistencia. Nuestros sistemas energéticos están fallando. Tenemos pasajeros a bordo.
-
-Cho hizo una señal a comunicaciones.
-
-—Identifíquense. Aquí el crucero Alejandro, de la Alianza Sagitario. Recibimos su transmisión.
-
-Hubo una pausa.
-
-—¿Alejandro? ¿Han dicho crucero?
-
-—Afirmativo. Estamos acompañados por cinco naves de escolta. ¿Cuál es su situación?
-
-La respuesta tardó varios segundos.
-
-—Estamos atrapados. Hemos perdido la capacidad de navegación y nuestras reservas energéticas están prácticamente agotadas.
-
-—Transmitan su posición.
-
-—No se aproximen. Repito, no se aproximen.
-
-Cho intercambió una mirada con Maarten.
-
-—Necesitamos conocer su posición para poder ayudarlos.
-
-—No se aproximen —repitió la voz, esta vez con mayor firmeza—. Estamos dentro de una anomalía gravitacional. Cualquier nave que ingrese quedará atrapada.
-
-—Conocemos la anomalía. Estamos estudiándola.
-
-—Entonces comprenderán que no deben intentar alcanzarnos.
-
-Cho observó la representación tridimensional que continuaba recibiendo datos de la Formosa.
-
-—¿Cuántas personas llevan a bordo?
-
-—Ochenta y cinco. Setenta peregrinos y quince tripulantes.
-
-La oficial de comunicaciones levantó la vista.
-
-—Capitán, hemos identificado la señal. Es un transporte civil.
-
-En la pantalla apareció la imagen de una nave pequeña, de casco alargado, con varias estructuras exteriores que parecían añadidas durante sucesivas reparaciones.
-
-—Vamos a enviarles asistencia.
-
-—Agradecemos su intención, capitán, pero no podemos permitir que arriesguen otra nave.
-
-—No les he dicho que vayamos a enviar una nave.
-
-Silencio.
-
-—¿Entonces?
-
-Cho miró a Maarten.
-
-—¿Podemos abrir un puente de abastecimiento?
-
-El navegante examinó los gradientes.
-
-—Quizás. Uno pequeño. Tendremos que calcularlo.
-
-—Háganlo.
-
-—Capitán —intervino la Formosa—, recomendamos extremar las precauciones. La región presenta un confinamiento tridimensional. Una apertura convencional podría generar una transferencia gravitacional considerable.
-
-—Recibido, Formosa. Necesito una solución para enviar suministros, no para trasladar una fragata.
-
-—Estamos trabajando en ello.
-
-Cho volvió a las comunicaciones.
-
-—Preparen un inventario de sus necesidades inmediatas. Energía, oxígeno, agua, alimentos y medicamentos. Todo lo que necesiten para mantener operativos sus sistemas.
-
-—Capitán, no sé cuánto tiempo podremos resistir.
-
-—Entonces empecemos por averiguarlo.
-
-—Nuestro reactor principal está apagado. Los acumuladores apenas sostienen los sistemas vitales. Hemos desconectado prácticamente todo lo demás.
-
-Varela se aproximó a la consola.
-
-—¿Tienen capacidad para recibir acumuladores externos?
-
-—Sí. Nuestro ingeniero puede adaptar las conexiones.
-
-—Bien. Necesitaré las especificaciones de sus sistemas energéticos.
-
-—Se las enviaremos.
-
-Cho observó nuevamente la imagen del transporte.
-
-—Una última pregunta.
-
-—Adelante.
-
-—¿Cómo terminaron ahí?
-
-La respuesta tardó más de lo esperado.
-
-—Colapsó nuestro puente durante el tránsito.
-
-Maarten levantó la vista.
-
-—¿En qué punto del recorrido?
-
-—No lo sabemos. Perdimos las referencias antes de emerger.
-
-—¿Conservan los registros de navegación?
-
-—Algunos.
-
-—Envíenlos también.
-
-—¿Cree que podrán reconstruir nuestra trayectoria?
-
-Maarten observó la representación de la trampa.
-
-—Quizás.
-
-La voz del otro extremo pareció recuperar algo de esperanza.
-
-—¿Eso significa que podrían encontrar una salida?
-
-Maarten tardó unos segundos en responder.
-
-—Desgraciadamente no. Pero podremos comprender mejor cómo llegaron y aprender a evitarlo.
-
-El silencio regresó a las comunicaciones.
-
-Cho intervino antes de que la conversación terminara.
-
-—Vamos a hacer todo lo posible por ayudarlos. Pero necesito que comprendan algo.
-
-—¿Qué cosa, capitán?
-
-En la mente de Cho resonaba el lema de la nave: «Nadie queda atrás»
-
-—No vamos a abandonar a ochenta y cinco almas sin intentar una solución.
-
-La respuesta llegó casi inmediatamente.
-
-—Y nosotros no queremos convertirlas en ciento setenta.
-
-Cho permaneció inmóvil unos instantes. La expedición tiene más de diez mil personas, después comprendió que su interlocutor no podía verlo.
-
-—Entendido.
-
-Cerró el canal y se volvió hacia sus oficiales.
-
-—Bien. Tenemos ochenta y cinco personas atrapadas, una nave entrando en muerte fría y una anomalía gravitacional que todavía no comprendemos.
-
-Observó a Maarten.
-
-—Necesito una ruta.
-
-Después miró a Varela.
-
-—Y mientras la encontramos, necesito mantenerlos vivos.
-
-Varela ya estaba revisando las especificaciones que acababan de llegar.
-
-—Eso último quizás pueda conseguirlo, capitán.
-
-Cho asintió.
-
-—Entonces empiece por ahí.
-
----
-
-Los primeros suministros llegaron poco después.
-
-La tripulación del transporte confirmó la recepción de acumuladores, alimentos y material médico. Sus sistemas vitales recuperaron cierta estabilidad, aunque el reactor principal continuaba apagado.
-
-Varela examinó los informes.
-
-—Con esto podrán resistir.
-
-—Continúe enviando suministros.
-
-Cho volvió su atención a la representación de la anomalía.
-
-La Formosa había completado nuevas mediciones. La región de confinamiento aparecía ahora delimitada por una superficie irregular, aproximadamente elíptica casi esférica.
-
-—Formosa, informe.
-
-—Hemos confirmado un volumen de confinamiento de aproximadamente diecisiete unidades astronómicas de diámetro.
-
-Maarten levantó la vista.
-
-—Más allá de la órbita de Júpiter. Casi como la de Saturno.
-
-—Correcto —respondió la Formosa—. El campo presenta un mínimo local hacia uno de los flancos y un importante máximo en la región central. Las trayectorias de salida requieren superar gradientes que exceden las capacidades habituales de propulsión.
-
-—¿Y los impulsores kenogravitatorios?
-
-—No encontramos ninguna trayectoria útil. Los gradientes disponibles conducen nuevamente hacia el interior.
-
-Cho observó las líneas que convergían sobre la representación.
-
-—¿Entonces no pueden salir?
-
-—No mediante los procedimientos convencionales. Es como intentar navegar contra viento y marea en un vórtice que supera cualquier velocidad operativa.
-
-Una nueva comunicación llegó desde el transporte.
-
-—Alejandro, hemos recibido los suministros. Les estamos muy agradecidos.
-
-—¿Cómo están sus pasajeros?
-
-—Mejor que hace unas horas, capitán. Aunque seguimos sin poder abandonar la región.
-
-—Estamos trabajando en ello.
-
-—Nosotros también.
-
-Cho observó la pantalla.
-
-—Explíquese.
-
-—Estamos en órbita espiral.
-
-Maarten se volvió inmediatamente hacia la representación.
-
-—¿Desde cuándo?
-
-—Desde que comprendimos dónde habíamos aparecido. Hemos estado modificando nuestra trayectoria con los propulsores disponibles.
-
-—Transmitan los parámetros orbitales.
-
-Los datos aparecieron sobre la mesa. Maarten los examinó. La Formosa comenzó a procesarlos simultáneamente. Una trayectoria espiral surgió desde la posición del transporte. Describía sucesivas revoluciones alrededor del centro, alejándose lentamente hacia el exterior.
-
-La simulación continuó extendiéndose. La escala temporal comenzó a aumentar.
-
-—Alejandro, aquí Formosa. Hemos calculado la trayectoria.
-
-—Adelante.
-
-—Con esos parámetros necesitarán aproximadamente trescientos cincuenta mil años para abandonar el confinamiento.
-
-El silencio se prolongó unos segundos.
-
-—¿Nos pueden ayudar con algo de empuje? —preguntaron desde el transporte.
-
-Maarten examinó los cálculos.
-
-—Incluso si lográramos llevarlos a velocidades relativistas, podríamos reducir el tiempo a unos siglos.
-
-—¿Siglos?
-
-—Aproximadamente, quizás décadas.
-
-La respuesta tardó en llegar.
-
-—No disponemos de tanto tiempo —añadió Varela.
-
-Cho contempló la trayectoria espiral. Era una solución. Matemáticamente correcta. Y completamente inútil.
-
-—¿Cuánto combustible les queda? —preguntó.
-
-—Prácticamente nada. Consumimos nuestras reservas intentando modificar la órbita.
-
-—Entonces dejen de hacerlo.
-
-—Capitán...
-
-—Conserven la energía. Nosotros buscaremos otra solución.
-
-La comunicación terminó.
-
-Cho permaneció observando la espiral que continuaba dibujándose sobre la mesa.
-
-—Tres ciento cincuenta mil años —murmuró.
-
-Maarten asintió.
-
-—La trayectoria funciona.
-
-—No parece una solución.
-
-—No lo es para ellos.
-
-Cho se volvió hacia sus oficiales.
-
-—Necesitamos algo mejor.
-
-Cho observó a sus oficiales.
-
-—Quiero que estudien todas las alternativas. Consulten con la Formosa y soliciten los recursos que necesiten.
-
-Se volvió hacia Varela.
-
-—Mantenga el abastecimiento del transporte.
-
-Después miró a Maarten.
-
-—Nos reunimos en tres horas en Astrometría para evaluar las posibilidades.
-
-—Sí, capitán.
-
-—Bien. Tienen trabajo.
-
----
-
-En la sala de astrometría, la mesa holográfica era considerablemente más grande y estaba rodeada de pantallas que mostraban los datos en tiempo real. La representación tridimensional de la anomalía dominaba el centro de la estancia. Sobre ella se superponían las mediciones de la Formosa y varias trayectorias de escape, todas ellas descartadas.
-
-Cho entró acompañado por Malan. Maarten y Varela aguardaban junto a varios especialistas. Una oficial de la Formosa participaba mediante un enlace holográfico.
-
-—Bien, señores. ¿Qué tenemos?
-
-—Una trampa gravitacional de diecisiete unidades astronómicas de diámetro —respondió Maarten—. Ninguna trayectoria convencional permite abandonarla en un tiempo razonable.
-
-—¿Propulsión convencional?
-
-—Insuficiente —respondió Varela.
-
-—¿Remolque?
-
-—Si entramos, quedamos atrapados. Y desde fuera no podemos ejercer suficiente tracción.
-
-—Entonces necesitamos sacar a esas personas sin introducir otra nave.
-
-—Eso pensamos —respondió Varela.
-
-Cho observó la representación de la anomalía. Numerosos objetos de distintos tamaños aparecían dispersos alrededor del transporte. Otros seguían trayectorias orbitales más próximas al centro.
-
-Señaló una de las agrupaciones.
-
-—¿Qué son esos objetos? No parecen asteroides.
-
-El oficial de astrometría amplió la imagen. Las siluetas comenzaron a adquirir formas reconocibles. Eran naves a la deriva, apagadas, pero aparentemente intactas. Algunas superaban el tamaño de una fragata. Otras apenas alcanzaban las dimensiones de una cápsula de salvamento.
-
-—¡Buena vista, capitán! No son asteroides, son restos de otras naves. Probablemente quedaron atrapadas hace mucho tiempo.
-
-Cho examinó las imágenes.
-
-—No parecen destruidas.
-
-—No lo están, al menos no todas. La trampa no destruye las naves. Simplemente impide que escapen. Hemos examinado todas las que encontramos buscando sobrevivientes. Hace mucho que se enfriaron.
-
-Cho volvió a observar el transporte.
-
-—No dejaremos que otra se enfríe.
-
-La representación cambió. Apareció un puente entre el transporte y una posición segura.
-
-—Proponemos evacuarlos mediante cápsulas de salvamento.
-
-—¿A través de un puente?
-
-—Sí. Cinco cápsulas de veinte plazas.
-
-—¿Cómo las impulsamos?
-
-Varela señaló una estructura junto al transporte.
-
-—Una carga de reacción. Expulsamos masa hacia atrás y utilizamos el impulso para lanzar cada cápsula a través del puente.
-
-Malan examinó el esquema.
-
-—¿Un cañón?
-
-—Yo diría como una catapulta —respondió Varela.
-
-La oficial de la Formosa intervino.
-
-—El problema es la estabilidad del puente. La atracción gravitacional del confinamiento se propagará hacia el extremo exterior.
-
-—Solamente necesitamos cinco disparos para evacuarlos a todos.
-
-Varela activó una segunda representación. Un campo envolvió la membrana.
-
-—Pretendemos aislarlo mediante un campo amortiguador.
-
-Maarten negó con la cabeza.
-
-—Eso colapsará el puente.
-
-—Lo sabemos. Estamos estudiando cómo resolver esa incompatibilidad.
-
-—Y todavía necesitan montar el sistema de lanzamiento dentro de una nave prácticamente sin energía —añadió Malan.
-
-—Podemos enviar los componentes. La tripulación del transporte tendrá que instalarlos. Entiendo que son ingenieros competentes.
-
-Cho observó las cinco cápsulas suspendidas sobre la representación.
-
-—¿Cuánto tiempo necesitan entre lanzamientos?
-
-—Todavía no lo sabemos —respondió Varela—. Dependerá de la estabilidad del puente.
-
-—¿Y si colapsa durante uno?
-
-Maarten respondió:
-
-—Podríamos perder la cápsula. No podemos garantizar dónde emergería. Pero podríamos ubicarla y reintentar la catapulta.
-
-Cho permaneció unos instantes en silencio.
-
-—¿Probabilidades de éxito?
-
-—Todavía no podemos calcularlas.
-
-—Entonces continúen trabajando. Quiero una propuesta completa antes de autorizar cualquier prueba.
-
-Varela asintió.
-
-—Sí, capitán.
-
-Cho observó una última vez la representación.
-
-—Cinco disparos. Ochenta y cinco personas.
-
-Se volvió hacia los especialistas.
-
-—No podemos permitirnos fallar ninguno.
-
-Abandonó la sala acompañado por Malan. Detrás de ellos, los oficiales regresaron a sus cálculos. La Operación Catapulta ya había iniciado, los peregrinos serían rescatados.
-
----
-
-En otro sector de la nave donde los narimi suelen reunirse con frecuencia, Rheakar, Tharek y Selkar se sentaban junto a una mesa holográfica. Rheakar observaba la representación de la anomalía que Selkar había proyectado.
-
-La navegante llevaba algún tiempo estudiando los datos de la Formosa. Había reconstruido los gradientes y calculado una trayectoria que atravesaba el confinamiento hasta alcanzar una posición segura.
-
-—¿Es posible? —preguntó Rheakar.
-
-—Sí.
-
-—¿Estás segura?
-
-—He realizado maniobras semejantes muchas veces. Esta es más desafiante, pero sí.
-
-Tharek, que hasta entonces había permanecido en silencio, levantó la vista.
-
-—¿De qué están hablando?
-
-Selkar amplió la representación.
-
-—Un puente temporal. Podemos alcanzar el transporte y remolcarlo fuera del confinamiento.
-
-—¿Y por qué no lo han comunicado a los sagitarianos?
-
-—Porque todavía no hemos decidido hacerlo —respondió Rheakar.
-
-Tharek observó a ambos.
-
-—¿Decidido qué?
-
-—Si debemos intervenir.
-
-El delegado contempló la trayectoria.
-
-—¿Qué riesgos implica?
-
-—Considerables —respondió Selkar—. Necesitaríamos entrar en la trampa, alcanzar el transporte y remolcarlo mediante un puente temporal. La masa adicional complicaría el tránsito.
-
-—¿Podemos perder la nave?
-
-—Sí.
-
-—¿Y a su tripulación?
-
-Selkar asintió. Tharek se volvió hacia Rheakar.
-
-—Entonces no hay nada que discutir.
-
-—¿Por qué?
-
-—Porque son impíos.
-
-Rheakar permaneció en silencio.
-
-—No son simples viajeros extraviados —continuó Tharek—. Son peregrinos. Personas que han elegido acercarse voluntariamente a Vhakar. Conocen nuestras advertencias, conocen los relatos y saben lo que aguarda en la Confluencia. Y aun así continúan buscándolo.
-
-—También son náufragos —respondió Rheakar.
-
-—Son impuros que se dirigen hacia la fuente de la corrupción.
-
-Selkar apartó la vista de la representación.
-
-—No tenemos pruebas de que estén infectados.
-
-—¿Necesitas esperar a que manifiesten los síntomas? —replicó Tharek—. La Peste comienza mucho antes de que alguien reconozca estar enfermo. Primero llega la curiosidad. Después, las promesas. Finalmente, la obediencia.
-
-Tharek señaló la pequeña representación del transporte.
-
-—Y ahora pretenden que arriesguemos nuestras vidas para que puedan continuar.
-
-—No nos han pedido eso —respondió Rheakar.
-
-—Han solicitado auxilio.
-
-—Y han advertido que nadie debe entrar a rescatarlos.
-
-—Entonces al menos conservan algo de juicio.
-
-Rheakar contempló la trayectoria.
-
-—Elegir un camino peligroso también implica aceptar sus consecuencias.
-
-—Exactamente —respondió Tharek—. No tenemos ninguna obligación de corregir sus decisiones.
-
-—Es cierto.
-
-—Ni de arriesgar nuestras vidas por ellos.
-
-—También es cierto.
-
-Tharek lo observó con desconcierto.
-
-—¿Estamos de acuerdo?
-
-—Sobre nuestras obligaciones, sí.
-
-—¿Entonces?
-
-Rheakar levantó la mirada.
-
-—Estamos discutiendo qué clase de personas somos cuando nadie nos obliga a hacer nada.
-
-Tharek guardó silencio.
-
-—No confundas la compasión con la debilidad —continuó Rheakar—. Podemos considerar equivocado su camino sin desear que mueran en él.
-
-—Si los salvamos, continuarán su búsqueda de Vhakar.
-
-—Es posible.
-
-—Los estaremos ayudando a alcanzar aquello de lo que intentamos protegerlos.
-
-—No estamos decidiendo su destino, Tharek.
-
-—Quizás deberíamos.
-
-—No nos corresponde.
-
-El delegado negó lentamente con la cabeza.
-
-—Hablas como un sagitariano.
-
-Rheakar no respondió inmediatamente.
-
-—Hace poco estábamos atrapados en cápsulas de salvamento —dijo finalmente—. Nuestra nave había sido destruida. No sabíamos si alguien vendría a buscarnos.
-
-—Nuestra situación era diferente.
-
-—Lo era.
-
-—Nosotros no habíamos elegido entrar en la Confluencia.
-
-—No.
-
-—Ni perseguíamos las promesas de Vhakar.
-
-—Tampoco.
-
-—Entonces no puedes compararnos.
-
-Rheakar lo observó.
-
-—No estoy comparando nuestras decisiones. Estoy recordando que seguimos vivos porque alguien decidió ayudarnos.
-
-Tharek apartó la mirada.
-
-—Nuestro destino es luchar y morir por la verdad no por Vhakar. Le dieron más tiempo a Vhakar para seducirnos.
-
-Durante unos segundos, el único movimiento en la sala fue el de la trayectoria proyectada por Selkar.
-
-Finalmente, Rheakar se volvió hacia la navegante.
-
-—¿Qué necesitamos?
-
-—Una corbeta. Propulsión convencional suficiente para completar el tránsito. Especialistas familiarizados con nuestros procedimientos y una tripulación capaz de trabajar con nosotros.
-
-—¿Probabilidades?
-
-—Todavía no puedo calcularlas con precisión. Necesitaré conocer las características específicas de la corbeta y la masa del transporte.
-
-—Pero consideras que es posible.
-
-—Sí.
-
-Rheakar contempló una última vez la trayectoria.
-
-—Entonces hablaremos con Cho.
-
-Tharek se incorporó.
-
-—Rheakar.
-
-—¿Sí?
-
-—Sigues sin comprenderlo. No estamos hablando solamente de salvar a ochenta y cinco personas. Estamos hablando de devolverlas al camino de la corrupción.
-
-—Lo comprendo perfectamente.
-
-—Entonces sabes lo que estás haciendo.
-
-—Sí.
-
-Rheakar desactivó la representación.
-
-—Estoy intentando que ochenta y cinco personas sigan vivas para poder elegir.
-
-Selkar recogió sus instrumentos. Ambos se dirigieron hacia la salida. Tharek permaneció junto a la mesa.
-
-—Que Ohmán juzgue vuestra decisión.
-
-Rheakar se detuvo un instante.
-
-—Así será.
-
-Y abandonó la sala, para unirse a ellos.
-
----
-
-La Operación Catapulta había avanzado considerablemente.
-
-Varela supervisaba los cálculos del sistema de lanzamiento mientras Maarten revisaba las condiciones de estabilidad del puente. Sobre la mesa aparecían cinco cápsulas de salvamento, cada una con capacidad para veinte personas, y una estructura de amortiguación que rodeaba el extremo situado dentro del confinamiento.
-
-—La carga de reacción es suficiente —informó Varela—. El problema sigue siendo el puente.
-
-—El campo amortiguador lo colapsará —respondió Maarten.
-
-—Entonces tendremos que encontrar la modulación correcta para estabilizarlo. Pudimos hacerlo con la resonancia de la confluencia, podremos con esto.
-
-La puerta se abrió.
-
-Rheakar y Selkar ingresaron en la sala.
-
-—Capitán Cho —anunció Rheakar—. Solicitamos autorización para presentar una operación de rescate.
-
-Cho levantó la vista.
-
-—Estamos preparando una.
-
-—Lo sabemos.
-
-—¿Y qué proponen?
-
-Selkar observó la representación.
-
-—Antes, ¿podemos examinar su proyecto?
-
-Varela intercambió una mirada con Maarten.
-
-—Por supuesto.
-
-La navegante se aproximó a la mesa. Estudió la posición del puente, el campo amortiguador y las trayectorias de las cápsulas.
-
-—¿Pretenden aislar el puente mediante un campo de amortiguación?
-
-—Exactamente —respondió Varela.
-
-—Eso lo colapsará.
-
-Maarten cruzó los brazos. Varela levantó la vista.
-
-—Estamos trabajando para resolverlo.
-
-Selkar examinó nuevamente la representación.
-
-—No es un problema de estabilización. Los campos amortiguadores impiden mantener abierto un puente. Esa es su función principal.
-
-—Eso ya lo sabemos —respondió Varela, esta vez con menos paciencia.
-
-—Y aunque consiguieran resolverlo, necesitarían preparar cinco cápsulas, construir un sistema de lanzamiento y realizar cinco tránsitos consecutivos.
-
-—También lo sabemos.
-
-Selkar se volvió hacia Cho.
-
-—Capitán, esta operación no funcionará. Ni siquiera podrán sacar el primero.
-
-El silencio se prolongó unos segundos.
-
-Varela desactivó una de las representaciones.
-
-—¿Y ustedes tienen una alternativa?
-
-—Sí —respondió Rheakar.
-
-Cho lo observó.
-
-—La escucho.
-
-—Podemos ingresar en el confinamiento.
-
-—Eso no me gusta.
-
-—Podemos ingresar en el confinamiento, alcanzar el transporte y remolcarlo hasta una posición segura.
-
-Maarten negó con la cabeza.
-
-—Eso ya lo hemos descartado. Cualquier nave que ingrese quedará atrapada.
-
-—Mediante un puente convencional, sí —respondió Selkar.
-
-Maarten la observó con interés.
-
-—¿Qué clase de puente propone?
-
-—Un puente temporal.
-
-La palabra produjo un breve silencio.
-
-—¿Un desplazamiento hacia el futuro? —preguntó Maarten.
-
-—Exactamente.
-
-—¿Para qué?
-
-Selkar amplió la representación de la anomalía.
-
-—Un puente convencional permite que la influencia gravitacional del destino se propague hacia el origen y así tracciona la nave. En el confinamiento es imposible mantener una trayectoria de escape segura. Tendríamos que salir cerca de una estrella de neutrones y no hay ninguna en esta región.
-
-—Lo sabemos —respondió Maarten.
-
-—Pero si configuramos un desplazamiento temporal superior al tiempo que tardaría la luz en recorrer la separación entre ambos extremos por espacio normal, el puente se vuelve unidireccional.
-
-Maarten dejó de observar la representación.
-
-Ahora miraba directamente a Selkar.
-
-—La causalidad impide la propagación desde el destino futuro hacia el origen. Y así evitamos el ingreso de escombros.
-
-—Correcto.
-
-—Entonces tampoco podemos utilizar su atracción gravitacional para completar el tránsito.
-
-—Tendremos que utilizar propulsión convencional.
-
-Varela examinó la distancia indicada.
-
-—La propulsión aumenta la entropía del puente y lo colapsa. Lo hemos hecho a nivel experimental, pero nunca a esta escala.
-
-—Tenemos formas de medirlo y compensarlo.
-
-Maarten se dirigió a Selkar.
-
-—¿Y por qué no nos dieron esta información en la escuela de navegación?
-
-—No sé, no estuve ahí. Pero esta información se considera secreto de Estado.
-
-—¿Y ahora nos la están revelando?
-
-—Por agradecimiento. Y porque la necesitamos.
-
-Cho interrumpió la discusión
-
-—Estamos hablando de varias unidades astronómicas.
-
-—Entre los extremos exteriores sí —aclaró Selkar—. No dentro del puente.
-
-Maarten asintió lentamente.
-
-—La distancia efectiva será mucho menor.
-
-—Exactamente.
-
-Cho observó a ambos navegantes.
-
-—¿Están diciendo que podemos sacar el transporte completo?
-
-—Sí —respondió Rheakar.
-
-—¿Sin evacuar a sus pasajeros?
-
-—Sin evacuar a nadie.
-
-Varela contempló las cinco cápsulas suspendidas sobre la mesa.
-
-Después volvió a mirar a Selkar.
-
-—¿Y qué nave piensan utilizar?
-
-—Una corbeta —respondió Rheakar.
-
-—¿Con qué tripulación?
-
-—La habitual, acompañada por nuestros especialistas.
-
-Cho permaneció unos instantes en silencio.
-
-—¿Han realizado antes una maniobra semejante?
-
-—Muchas veces —respondió Selkar— es la maniobra normal para salir de nuestro sistema.
-
-Maarten recordó los doce días hasta la zona de salto para salir de Narimi, pero eligió no iniciar una nueva discusión.
-
-—¿Y en una región como esta?
-
-—No.
-
-—Entonces todavía no sabemos si funcionará.
-
-—Necesitamos completar los cálculos —admitió Selkar—. Pero conocemos el procedimiento.
-
-Maarten comenzó a modificar la representación.
-
-El puente convencional desapareció. En su lugar apareció una trayectoria temporal que conectaba el interior del confinamiento con una posición exterior.
-
-Varela observó cómo las cinco cápsulas quedaban fuera del esquema.
-
-—Bien, parece que pasamos de la Catapulta a esta…
-
-Rheakar respondió:
-
-—Montaña Rusa.
-
-Maarten levantó la vista.
-
-—¿Montaña Rusa?
-
-—Es una traducción aproximada —explicó Selkar.
-
-Cho contempló la nueva trayectoria.
-
-—Bien. Quiero saber qué necesitamos, cuánto tardaremos y qué riesgos asumiremos.
-
-Se volvió hacia Varela.
-
-—Mantenga la Catapulta en desarrollo hasta que tengamos la alternativa calculada.
-
-Después miró a Selkar.
-
-—Y usted, navegante, demuéstreme que su montaña rusa puede sacarnos de ahí.
-
-Selkar asintió.
-
-—Con mucho gusto, capitán.
-
-Maarten volvió a observar el puente temporal. Por primera vez desde que habían comenzado a estudiar la anomalía, parecía genuinamente sorprendido.
-
-Varela, en cambio, continuaba mirando las cinco cápsulas. Habían dedicado horas a diseñar una operación para evacuar a ochenta y cinco personas. Los narimi acababan de proponer llevarse la nave completa.
-
----
-
-Maarten examinaba los cálculos junto a ella. Varela supervisaba los parámetros de propulsión, mientras los especialistas de la Formosa transmitían nuevas mediciones.
-
-—Necesitamos conocer la distancia hasta el límite del confinamiento —indicó Selkar.
-
-—Depende de la dirección —respondió la Formosa—. La distribución no es uniforme.
-
-—Busquen la trayectoria más favorable.
-
-La representación comenzó a girar. Varias líneas aparecieron y desaparecieron mientras los sistemas comparaban los gradientes. Finalmente, una quedó destacada.
-
-—Seis unidades astronómicas hasta el borde —informó la Formosa.
-
-—¿Podemos acercarnos más al borde?
-
-—Ese es el mínimo gravitacional local, es el punto óptimo de origen.
-
-Selkar examinó la trayectoria.
-
-—Necesitaremos alejarnos más del borde.
-
-—¿Cuánto? —preguntó Maarten.
-
-—Lo suficiente para que el extremo de llegada permanezca fuera de las resonancias y asegurar el punto de salida.
-
-—Tres unidades adicionales deberían proporcionar un margen razonable —intervino la Formosa.
-
-Selkar asintió.
-
-—Entonces calcularemos nueve unidades astronómicas.
-
-Maarten introdujo los parámetros.
-
-—Setenta y cinco minutos luz, aproximadamente.
-
-—Necesitamos superar ese intervalo —respondió Selkar—. De lo contrario, el puente continuará siendo un puente bidireccional normal.
-
-—¿Cuánto propone?
-
-—Cinco minutos adicionales.
-
-Varela levantó la vista.
-
-—¿Cinco minutos?
-
-—Un margen de seguridad. Formará parte de la configuración del puente.
-
-Maarten observó los resultados.
-
-—Entonces la nave aparecerá después de transcurrido ese tiempo.
-
-—Correcto.
-
-—Y durante ese tiempo no podremos comunicarnos.
-
-—No desde el origen —aclaró Selkar—. El destino futuro no puede transmitir información hacia el pasado.
-
-Cho, que había permanecido escuchando, intervino.
-
-—¿Y cuánto tardarán en atravesarlo?
-
-—Eso depende de la nave que utilicemos —respondió Selkar—. Y de la masa que debamos remolcar.
-
-Varela activó una nueva representación.
-
-—Tenemos tres corbetas disponibles. La Amundsen, la Shackleton y la Magallanes.
-
-Las características de las tres aparecieron sobre la mesa.
-
-—¿Cuál recomienda? —preguntó Cho.
-
-Varela examinó los datos.
-
-—La Amundsen es la más rápida. Sus propulsores están en mejores condiciones para soportar un régimen de trabajo prolongado.
-
-—Entonces utilicemos la Amundsen.
-
-Selkar comenzó a introducir los nuevos parámetros.
-
-—Necesitaré las especificaciones completas de sus sistemas de propulsión.
-
-—Ya las tiene —respondió Varela.
-
-La navegante observó los datos.
-
-—¿Y la masa del transporte?
-
-Maarten respondió.
-
-—Estamos trabajando con la estimación de la Formosa. Todavía no conocemos su masa exacta.
-
-—¿Y si mejor transportamos todos a la Amundsen y dejamos el transporte?
-
-—Podemos hacerlo —respondió Varela—. Pero tendríamos que llevarlos a un lugar seguro antes de continuar la expedición.
-
-—Además está el tema del transporte.
-
-**—**¿Qué pasa con el transporte?
-
-—Para su tripulación es su hogar —intervino Selkar—. No todos están dispuestos a abandonarlo.
-
-Cho observó la representación.
-
-—Entonces no salvaremos solamente a las personas. También salvaremos su hogar.
-
-—Es un transporte pequeño, la variación de masa no compromete el resultado de la misión.
-
-Selkar asintió y continuó calculando.
-
-La representación mostró dos naves unidas mediante amarras mecánicas. Una membrana comenzó a expandirse hasta envolverlas completamente.
-
-Varela examinó el conjunto.
-
-—No podemos utilizar tracción gravitacional para remolcarlos.
-
-—Lo sé —respondió Selkar—. Necesitaremos amarras físicas.
-
-—La Amundsen tendrá que proporcionar todo el empuje.
-
-—Exactamente.
-
-Los cálculos continuaron durante varios minutos.
-
-Finalmente, Maarten levantó la vista.
-
-—Quince minutos.
-
-Cho observó la representación.
-
-—¿De tránsito?
-
-—Aproximadamente. Utilizando los propulsores convencionales de la Amundsen y considerando la masa estimada del transporte.
-
-Rheakar se volvió hacia Selkar.
-
-—¿Es mucho?
-
-—Sí.
-
-—¿Cuánto?
-
-—Más de lo que recomendaría. He visto puentes abiertos por más de veinte minutos, pero en condiciones experimentales.
-
-Varela examinó las proyecciones.
-
-—Los propulsores pueden mantener ese régimen durante quince minutos, pero estaremos muy cerca de sus límites operativos.
-
-—¿Y el puente? —preguntó Cho.
-
-Selkar amplió los indicadores de estabilidad.
-
-—Ese es el verdadero problema.
-
-Maarten asintió.
-
-—La propulsión convencional aumentará la entropía de la estructura.
-
-—Podemos compensar parte de las perturbaciones —respondió Selkar—. Pero cuanto más tiempo permanezcamos dentro, más difícil resultará mantener su integridad.
-
-—¿Probabilidades de éxito?
-
-Selkar observó los resultados.
-
-—Todavía no tenemos suficientes datos para calcularlas con precisión.
-
-Cho contempló las dos naves suspendidas dentro de la membrana.
-
-—¿Qué necesitan para mejorar esos cálculos?
-
-—La masa real del transporte, sus puntos de anclaje y una evaluación de los propulsores de la Amundsen —respondió Selkar.
-
-—Varela, encárguese.
-
-—Sí, capitán.
-
-Rheakar se aproximó a la representación.
-
-—También necesitaremos personal narimi familiarizado con estos procedimientos.
-
-—¿Cuántos? —preguntó Cho.
-
-—Selkar, ocho ingenieros y seis oficiales de operaciones, ya se han ofrecido voluntarios.
-
-Cho asintió.
-
-—Asumirá el mando operativo de la misión.
-
-—¿Yo? —respondió Rheakar.
-
-—Sí, usted.
-
-El capitán lo observó unos instantes.
-
-—Es una nave de la Armada Sagitariana.
-
-—Y la tripulación está bajo mi responsabilidad. Pero usted tiene la experiencia para dirigir esta operación.
-
-Cho volvió la mirada hacia Selkar.
-
-—¿Es necesario que sea usted quien navegue?
-
-—He realizado esta maniobra muchas veces.
-
-—No le he preguntado eso.
-
-—Entonces sí, capitán. Debo hacerlo.
-
-—Yo también iré.
-
-Todos volvieron sus miradas hacia Tharek.
-
-—Antes de ser delegado, fui navegante. Y de los mejores, si la modestia me lo permite. Tengo más experiencia que Selkar en esta maniobra.
-
-—¿Es cierto?
-
-Rheakar asintió.
-
-—El delegado tiene una larga experiencia en navegación, capitán.
-
-—¿Y usted considera que puede ser útil?
-
-—Sin duda.
-
-Cho volvió a mirar a Tharek.
-
-—Entonces bienvenido a bordo.
-
-Finalmente, se volvió hacia Rheakar.
-
-—La Amundsen estará a sus órdenes durante el rescate.
-
-Rheakar inclinó ligeramente la cabeza.
-
-—Acepto la responsabilidad.
-
-—Espero que comprenda lo que significa.
-
-—Perfectamente.
-
-Cho observó una última vez la representación.
-
-—Bien, señores. Tenemos una operación.
-
-Se volvió hacia Varela.
-
-—Preparen la Amundsen.
-
-Después miró a Selkar.
-
-—Complete los cálculos.
-
-Y finalmente a Rheakar.
-
-—Quiero a todos de regreso.
-
-El maestre asintió.
-
-—Ese también es nuestro propósito, capitán.
-
-Cho abandonó la sala. Sobre la mesa permanecieron las dos operaciones. La Catapulta, con sus cinco cápsulas. Y Montaña Rusa, con dos naves atravesando un puente temporal. Por primera vez, la expedición disponía de dos planes de rescate.
-
-Durante las siguientes treinta y seis horas, los equipos de ingeniería y navegación trabajaron conjuntamente para completar los preparativos. Se verificaron los sistemas de propulsión, se ajustaron los parámetros del puente y se realizaron las últimas simulaciones.
-
-Finalmente, la Amundsen estaba lista para ingresar en el confinamiento, con Rheakar al mando operativo y Selkar a cargo de la navegación.
-
----
-
-La preparación había terminado. La Amundsen estaba lista para ingresar en el confinamiento, con Rheakar al mando operativo y Selkar a cargo de la navegación.
-
-En el puente de la Alejandro, Cho observaba la representación de ambas naves.
-
-—Amundsen, aquí Alejandro. ¿Situación?
-
-—Tripulación completa, capitán —respondió Rheakar—. Sistemas operativos. Estamos preparados.
-
-—Proceda cuando esté listo.
-
-—Recibido.
-
-Selkar revisó las coordenadas por última vez.
-
-—Destino confirmado.
-
-—Inicien el salto.
-
-La membrana comenzó a expandirse alrededor de la Amundsen. Durante unos instantes adquirió la coloración característica del interior del confinamiento.
-
-Después desapareció.
-
-En la Alejandro, la representación de la corbeta se extinguió y reapareció casi inmediatamente junto al transporte. Se sintió la atracción de la trampa a través del puente.
-
-—Alejandro, aquí Amundsen. Tránsito completado. Posición confirmada.
-
-Cho asintió.
-
-—Bienvenidos a la trampa.
-
-—Gracias, capitán. Esperamos no prolongar nuestra estancia.
-
-***
-
-Desde el puente de la Amundsen, el transporte parecía todavía más pequeño que en las imágenes de la Formosa.
-
-Su casco alargado mostraba modificaciones realizadas durante años de servicio. Conductos exteriores, módulos y estructuras añadidas rompían la simetría original de la nave.
-
-Selkar examinó las lecturas.
-
-—La trayectoria coincide con los parámetros transmitidos.
-
-—¿Podemos aproximarnos?
-
-—Sí.
-
-—Proceda.
-
-La Amundsen comenzó a acercarse lentamente.
-
-—Transporte civil, aquí corbeta Amundsen. Solicitamos autorización para aproximación y remolque.
-
-La respuesta llegó casi inmediatamente.
-
-—¿Amundsen?, les advertimos que no ingresaran.
-
-—Recibimos su advertencia.
-
-—Ahora también están atrapados.
-
-—Resolveremos juntos este problema.
-
-Hubo un breve silencio.
-
-—¿Qué necesitan de nosotros?
-
-—Preparar sus puntos de anclaje. Vamos a remolcarlos hasta una posición adecuada para realizar un salto.
-
-—¿Un salto? No tenemos capacidad para abrir un puente.
-
-—Nosotros nos encargaremos de eso.
-
-—¿Y cómo piensan salir?
-
-—Todavía tenemos trabajo por delante. Primero necesitamos asegurar ambas naves.
-
-El capitán del transporte tardó unos segundos en responder.
-
-—Entendido. Prepararemos las amarras.
-
-***
-
-Los equipos de la Amundsen inspeccionaron los puntos de anclaje del transporte. Algunos necesitaron refuerzos. La vieja nave había sido construida para soportar años de servicio y reparaciones, pero no para una maniobra semejante.
-
-Varela supervisaba los trabajos desde la Alejandro.
-
-—Amundsen, recomendamos distribuir la carga entre los anclajes principales y secundarios.
-
-—Recibido —respondió Rheakar.
-
-—No quiero que arranquen medio casco cuando comiencen a tirar.
-
-Las amarras terminaron de instalarse. Los sistemas comprobaron la tensión y la distribución de esfuerzos. Selkar examinó los resultados.
-
-—Podemos comenzar el remolque. Tómenlo con calma. Tenemos dieciocho horas por delante hasta alcanzar la posición de salto.
-
-No era una línea recta. La ruta aprovechaba los gradientes disponibles para desplazar lentamente ambas naves hacia una posición más favorable dentro del confinamiento.
-
-—Inicien el remolque.
-
-Los impulsores de la Amundsen comenzaron a modificar suavemente la trayectoria de ambas naves. Las amarras conservaron la separación prevista mientras el transporte acompañaba el movimiento.
-
-Después ambas naves comenzaron a desplazarse juntas.
-
-—Remolque establecido —informó operaciones—. Tensión dentro de los parámetros previstos.
-
-—Esta es la parte sencilla —observó Selkar—. El impulso actúa sobre ambas naves. Las amarras solamente mantienen la formación. Cuando utilicemos los propulsores las pondremos a prueba.
-
-Selkar observó la trayectoria.
-
-—Mantengan el régimen. No necesitamos llegar antes. Necesitamos llegar con la nave intacta.
-
-***
-
-La Amundsen mantuvo un impulso moderado, corrigiendo periódicamente su trayectoria conforme cambiaban los gradientes. Desde la Alejandro y la Formosa los especialistas intercambiaban datos con Selkar, ajustando los parámetros del futuro salto.
-
-En el transporte, sus quince tripulantes trabajaban para mantener los sistemas esenciales. Los suministros enviados por la flota habían mejorado las condiciones de habitabilidad, pero el reactor principal aún requería trabajo para ponerlo en línea.
-
-Los setenta peregrinos permanecían a bordo. Algunos observaban por las ventanas la corbeta que los arrastraba lentamente a través de la oscuridad. Comparada con su transporte, les parecía una nave enorme. Otros descansaban.
-
-Por primera vez desde el naufragio, tenían motivos para creer que abandonarían aquella región.
-
-***
-
-Diecisiete horas después, Selkar comenzó a preparar los últimos cálculos.
-
-—Nos aproximamos a la posición prevista.
-
-Rheakar examinó la trayectoria.
-
-—¿Tiempo restante?
-
-—Cincuenta y seis minutos.
-
-—Informe a la Alejandro.
-
-La comunicación se estableció inmediatamente.
-
-—Alejandro, aquí Amundsen. Remolque estable. Alcanzaremos la posición de salto dentro de cincuenta y cinco minutos.
-
-—Recibido, Rheakar —respondió Cho—. ¿Estado de ambas naves?
-
-—Sin incidencias importantes. Amarras estables. Impulsores operativos. Propulsores listos.
-
-—¿Y los peregrinos?
-
-—Preparados para el tránsito.
-
-Cho observó los indicadores.
-
-—Bien. Comenzaremos los preparativos de recuperación.
-
-—Entendido.
-
-Rheakar cerró la comunicación y se volvió hacia Selkar.
-
-—¿Estamos listos?
-
-—Todavía no.
-
-—¿Qué falta?
-
-Selkar señaló la representación del puente temporal.
-
-—Terminar de configurar la membrana y sincronizar los propulsores convencionales.
-
-—¿Algún problema?
-
-—Ninguno que no hayamos previsto.
-
-Rheakar observó la pequeña nave que continuaba unida a la Amundsen.
-
-—Entonces terminemos.
-
-Selkar volvió a sus cálculos.
-
-Las dos naves continuaron avanzando lentamente hacia la posición de salto.
-
----
-
-La Amundsen alcanzó la posición de salto.
-
-—Posición confirmada —informó Selkar—. Podemos comenzar.
+—Puente establecido. Ambas naves dentro del perímetro.
 
 Rheakar observó los indicadores.
 
-—¿Todo listo?
+—Señores, el viaje ha comenzado. A partir de ahora, solamente podemos avanzar.
 
-—Sí, señor.
+»Enciendan propulsores.
 
-—¿Puente?
+Los propulsores comenzaron a trabajar. Las amarras se tensaron y la Amundsen inició lentamente su recorrido, arrastrando el transporte hacia el destino.
 
-—Configuración temporal completa. Destino confirmado.
+—Empuje nominal. Integridad estable.
 
-Rheakar activó las comunicaciones.
+Selkar examinó la respuesta del puente.
 
-—Alejandro, aquí Amundsen. Estamos en posición. Solicitamos autorización para iniciar Montaña Rusa.
+—Mantengan el régimen.
 
-—Autorizados, Rheakar. Buena suerte.
+La membrana permanecía completamente negra. No había estrellas, referencias ni señales del destino. Solamente los instrumentos permitían determinar que ambas naves avanzaban.
 
-—Gracias, capitán. Nos veremos al otro lado.
+—Tiempo estimado de tránsito, quince minutos —informó operaciones.
 
-La comunicación terminó. Selkar inició la apertura.
+Rheakar asintió.
 
-La membrana negra comenzó a expandirse alrededor de ambas naves. A diferencia de los puentes habituales, no adquirió la coloración del destino. Parecía como si un agujero negro estuviera devorando ambas naves hasta que desaparecieron en su interior.
+—Que sean quince.
 
-En la Alejandro, la señal de la Amundsen desapareció de los sistemas de comunicación.
+Rheakar activó el canal con el transporte.
 
-—Aún puedo verla por el telescopio —observó Helena.
+—Transporte, aquí Amundsen. ¿Cómo están?
 
-—Y seguirá viéndola durante otros setenta y cinco minutos. Es el tiempo que la luz tarda en llegar hasta nosotros.
+—Bien, capitán. Los pasajeros están tranquilos, aunque debo admitir que estamos algo nerviosos. Nunca habíamos atravesado un puente de estos. Es como atravesar un túnel sin luz y ninguna referencia.
 
-Cho contempló el cronómetro.
+—Mejor que sigan sin ver nada extraño.
 
-La espera había comenzado.
+—¿Todo marcha según lo previsto?
+
+—Por ahora, sí. Mantengan el canal abierto.
+
+—Entendido, capitán.
+
+Durante los primeros minutos, la maniobra transcurrió sin dificultades.
+
+Los propulsores mantenían la aceleración prevista. Las amarras soportaban el esfuerzo y la integridad del puente permanecía dentro de los parámetros calculados.
+
+Selkar supervisaba las pequeñas fluctuaciones que aparecían en los indicadores.
+
+—La temperatura del puente aumenta. Estamos acumulando perturbaciones.
+
+—¿Dentro de lo previsto?
+
+—Sí. Los compensadores están respondiendo.
+
+—Preferiría que estuviera más baja —observó Tharek.
+
+Rheakar observó el cronómetro.
+
+Cuatro minutos.
+
+—Continúen.
+
+***
+
+La primera alarma apareció poco después.
+
+—Integridad del puente descendiendo.
+
+Selkar examinó las lecturas.
+
+—Aumenten la compensación.
+
+—Compensadores al máximo del régimen nominal.
+
+Durante unos segundos, la integridad dejó de disminuir.
+
+Después volvió a caer.
+
+—La perturbación continúa aumentando.
+
+Tharek observó los indicadores.
+
+—La temperatura está aumentando demasiado rápido. ¿Han considerado la resonancia del reactor del transporte?
+
+Selkar examinó las lecturas.
+
+—Está apagado.
+
+—Eso no significa que el vrek no esté introduciendo perturbaciones residuales.
+
+Selkar revisó los parámetros.
+
+—Podría contribuir, pero nuestros propulsores siguen siendo la principal fuente de entropía.
+
+—¿Podemos reducir la contribución de los propulsores? —preguntó Rheakar.
+
+—Sí, pero perderemos aceleración y prolongaremos el tránsito.
+
+—¿Y eso?
+
+—Aumentará la exposición del puente a las perturbaciones acumuladas.
+
+Rheakar contempló los indicadores.
+
+—Entonces mantengan el régimen.
+
+Selkar no respondió inmediatamente.
+
+—Por ahora.
+
+***
+
+Ocho minutos.
+
+—Combustible por debajo del sesenta por ciento.
+
+Rheakar volvió la cabeza.
+
+—¿Hemos recorrido la mitad?
+
+—Un poco más.
+
+La integridad del puente continuaba disminuyendo.
+
+—Reduzcan el empuje un diez por ciento —ordenó Selkar.
+
+Los indicadores respondieron.
+
+La temperatura se estabilizó.
+
+—Integridad estabilizándose.
+
+—¿Tiempo restante?
+
+—La estimación aumenta.
+
+—¿Cuánto?
+
+—No podemos determinarlo con precisión mientras continúen las fluctuaciones.
+
+Rheakar observó la representación de ambas naves.
+
+Seguían unidas.
+
+El transporte continuaba detrás de la Amundsen, sujeto por las amarras mecánicas.
+
+—¿Podemos recuperar el empuje?
+
+—Si lo hacemos, volveremos a desestabilizar el puente.
+
+—¿Alternativas?
+
+Selkar examinó los cálculos.
+
+—Podemos disminuir todavía más la aceleración.
+
+—¿Y completar el tránsito?
+
+El silencio se prolongó unos segundos.
+
+Uno de los ingenieros intervino.
+
+—Podríamos liberar el transporte.
+
+Rheakar lo observó.
+
+—Explíquese.
+
+—Sin la masa adicional, la Amundsen recuperaría capacidad de aceleración. Reduciríamos el consumo y podríamos completar el tránsito antes de que la integridad alcance valores críticos.
+
+—¿Y el transporte?
+
+—Quedaría dentro del puente.
+
+—¿Podría completar el recorrido?
+
+—No dispone de propulsión. Probablemente, vuelva a la trampa.
+
+Rheakar contempló las dos naves representadas sobre la consola.
+
+—Entonces lo abandonaríamos.
+
+Nadie respondió.
+
+—¿Alguna otra alternativa?
+
+—Interrumpir el empuje —respondió Selkar—. Pero probablemente quedaríamos atrapados dentro del confinamiento.
+
+Rheakar observó a los oficiales.
+
+—Quiero escuchar sus opiniones.
+
+Las respuestas llegaron sin vacilaciones.
+
+Nadie propuso liberar las amarras.
+
+Nadie quiso abandonar el transporte.
+
+—Continuaremos juntos —concluyó Rheakar.
+
+Selkar volvió a sus cálculos.
+
+—Entonces necesitamos otra forma de mantener el empuje.
+
+***
+
+Diez minutos.
+
+—Temperatura llegando a valores críticos.
+
+Selkar examinó los indicadores.
+
+—Debemos apagar la propulsión un par de segundos.
+
+—Eso es —intervino Tharek.
+
+Todos lo miraron.
+
+—Podemos intentar una propulsión pulsada.
+
+Rheakar lo observó.
+
+—Explíquese.
+
+—Es una técnica que usábamos cuando las naves tenían una limitada capacidad de compensación.
+
+—Después la historia. Ahora la técnica.
+
+—Interrumpimos el empuje durante intervalos breves para permitir que el puente recupere estabilidad. Después aplicamos pulsos de mayor potencia para compensar la aceleración perdida.
+
+Un ingeniero examinó los parámetros.
+
+—Los propulsores no soportarán ese régimen. Ya se encuentran al límite. Me gustaría que la Formosa realice las simulaciones.
+
+—Lo sé. Pero estamos por nuestra cuenta.
+
+—Superaremos sus límites térmicos.
+
+—También lo sé.
+
+Rheakar observó la proyección.
+
+—¿Funcionará?
+
+—Puede funcionar —respondió Selkar—. Pero destruiremos los propulsores.
+
+—¿Antes o después de completar el tránsito?
+
+—Eso no lo puedo asegurar, señor.
+
+Rheakar asintió.
+
+—Proceda.
+
+Los propulsores se apagaron. La aceleración desapareció.
+
+—¿Amundsen? ¿Siguen ahí que sucede?
+
+—Estamos realizando maniobras para estabilizar el puente.
+
+—Por un instante creí que los habíamos perdido.
+
+Durante unos segundos, los indicadores de integridad comenzaron a recuperarse.
+
+—Temperatura en descenso.
+
+—Primer pulso preparado.
+
+—Adelante.
+
+Los motores respondieron con una potencia muy superior a la nominal.
+
+Las amarras transmitieron el esfuerzo al transporte.
+
+—Temperatura crítica.
+
+—Interrumpan.
+
+Los propulsores se apagaron nuevamente.
+
+—Recuperación confirmada.
+
+Selkar examinó los resultados.
+
+—Funciona.
+
+—¿Podemos mantenerlo?
+
+—Mientras resistan los motores.
+
+***
+
+Doce minutos.
+
+—Temperatura crítica en los propulsores principales.
+
+—Continúen.
+
+Un nuevo pulso recorrió los sistemas. Los indicadores de temperatura se elevaron bruscamente y una alarma apareció en la consola de ingeniería.
+
+—El propulsor tres ya no responde.
+
+—Redistribuyan el empuje.
+
+Los ingenieros modificaron la secuencia, repartiendo la carga entre los propulsores restantes. La Amundsen continuó avanzando, aunque cada impulso exigía más a los sistemas que todavía respondían.
+
+—El puente se recupera adecuadamente entre pulsos.
+
+Selkar examinó las oscilaciones. La temperatura descendía durante los intervalos sin propulsión, pero cada recuperación era ligeramente más lenta que la anterior.
+
+—Mantengan la sincronización.
+
+El siguiente pulso comenzó según lo previsto. Apenas unos segundos después, una nueva alarma interrumpió los informes.
+
+—Incendio en el propulsor siete.
+
+—Corten su alimentación. Activen los sistemas de extinción.
+
+Los indicadores del propulsor cambiaron de estado mientras los sistemas automáticos aislaban la sección afectada.
+
+—Propulsor siete aislado.
+
+—¿Empuje disponible?
+
+—Por debajo del necesario para mantener la aceleración prevista.
+
+Rheakar observó el cronómetro.
+
+Trece minutos.
+
+—Continúen con los restantes.
+
+***
+
+Las alarmas comenzaron a sucederse. Cada pulso exigía más a los motores que todavía respondían. Los ingenieros redistribuían la potencia mientras Selkar ajustaba los intervalos para conservar la integridad del puente.
+
+—Hemos perdido otro propulsor.
+
+—¿Cuánto empuje queda?
+
+—Insuficiente para mantener la aceleración.
+
+Rheakar examinó los indicadores.
+
+—Usen también los propulsores de maniobra.
+
+Buscó la mirada de Tharek. El delegado asintió.
+
+—¿Capitán?
+
+—¿Cuánto falta?
+
+—Muy poco.
+
+—Entonces no los necesitaremos durante mucho tiempo. Usen todo lo que pueda propulsar la nave. Si alguien puede tirar piedras hacia atrás, que empiece ahora.
+
+La orden produjo una breve vacilación.
+
+Los propulsores de maniobra constituían la última capacidad de control de la corbeta. Utilizarlos en aquellas condiciones significaba arriesgar también esos sistemas.
+
+Rheakar comprendía las consecuencias. No necesitaba explicarlas. La tripulación tampoco.
+
+Los indicadores de maniobra comenzaron a encenderse.
+
+—Empuje adicional disponible.
+
+—Incorpórenlo a la secuencia —ordenó Selkar.
+
+La Amundsen continuó avanzando.
+
+***
+
+Catorce minutos.
+
+—Temperatura del puente en valores críticos.
+
+—Mantengan la sincronización.
+
+—Estamos perdiendo propulsores.
+
+—Utilicen los que queden.
+
+Un nuevo pulso. La temperatura del puente aumentó bruscamente.
+
+—Interrumpan.
+
+Los motores se apagaron. Esta vez la recuperación fue mucho más lenta. Selkar observó los indicadores.
+
+—Necesitamos otro impulso.
+
+—¿Combustible?
+
+—Diez por ciento, señor. Tenemos para noventa segundos.
+
+—Enciendan los propulsores y agoten todo el combustible.
+
+—Los sistemas térmicos no lo soportarán. Perderemos los propulsores.
+
+—El puente colapsará.
+
+Rheakar se volvió hacia el ingeniero de la nave.
+
+—¿Expulsar el helio de la cámara ayudaría a estabilizar el puente?
+
+—Reduciría la temperatura, capitán. Pero perderíamos la cámara de kenogravedad y todos los sistemas que dependen de ella.
+
+Rheakar observó los indicadores.
+
+—Hemos pasado los dos tercios del tránsito, confío en que el colapso nos deje fuera del confinamiento.
+
+Selkar preparó la secuencia.
+
+—Todos los sistemas disponibles. Potencia máxima.
+
+Los indicadores comenzaron a cambiar de color.
+
+—Pulso preparado.
+
+Rheakar observó una última vez la representación del transporte.
+
+Las amarras continuaban unidas.
+
+—Ejecute.
+
+La Amundsen entregó todo el empuje que le quedaba.
+
+Las alarmas se multiplicaron.
+
+—Temperatura fuera de escala.
+
+—Fallo de propulsión principal.
+
+—Perdiendo sistemas de maniobra.
+
+—Integridad del puente crítica.
+
+—Expulsen el helio de la cámara.
+
+Selkar mantuvo la vista fija en los indicadores.
+
+—Un poco más.
+
+La última lectura de aceleración comenzó a disminuir.
+
+—Propulsores fuera de servicio.
+
+—Cámara de kenogravedad apagada.
+
+Las pantallas parpadearon.
+
+—¡Selkar!
+
+La navegante no respondió. La membrana comenzó a desvanecerse. Después desapareció. Los instrumentos se apagaron. Y la Amundsen quedó en silencio.
 
 ---
 
-Todavía no había noticias de la Amundsen. Helena consultó el cronómetro por tercera vez. Veintisiete minutos. Había intentado concentrarse en los informes médicos del transporte, pero terminaba regresando a la misma pantalla.
+Durante unos segundos nadie habló.
 
-Finalmente se levantó. Necesitaba caminar. Abandonó la sala de operaciones y recorrió los pasillos de la Alejandro. A su alrededor, la tripulación continuaba trabajando, aunque las conversaciones parecían haberse reducido al mínimo. Técnicos transportaban equipos, oficiales intercambiaban informes y pequeños vehículos de servicio circulaban entre las cubiertas.
+La iluminación de emergencia apenas permitía distinguir los rostros. Los paneles permanecían apagados y el silencio de los propulsores resultaba más inquietante que las alarmas que acababan de desaparecer.
 
-Ochenta y cinco personas viajaban hacia un futuro que todavía no había llegado. Con ellas iba una tripulación que había decidido arriesgar su propia nave para rescatarlas.
+Rheakar se incorporó lentamente.
 
-Y el resto de la expedición no podía hacer absolutamente nada.
+—Informe de situación.
 
-Al pasar frente a una de las salas de observación, Helena advirtió que había varias personas reunidas en su interior. La puerta permanecía abierta. Un pequeño grupo había formado un círculo junto al ventanal. Algunas personas estaban sentadas, otras permanecían de pie. La mayoría mantenía los ojos cerrados y la frente mirando hacia arriba. Otros tomados de la mano, mirando hacia abajo. Se detuvo.
+—Sin propulsión, capitán. Cámara apagada. Todos los sistemas fuera de línea.
 
-Una oficial que observaba desde la entrada la reconoció.
+—¿El transporte?
+
+—No podemos saberlo.
+
+—¿Dónde estamos? ¿Fue un colapso o una salida?
+
+Nadie respondía. El puente de mando permanecía en silencio.
+
+Rheakar buscó a Selkar.
+
+La navegante permanecía inclinada sobre su consola, intentando recuperar alguna lectura, pero estaba apagada.
+
+—¿Seguimos dentro?
+
+Selkar no respondió.
+
+—¡Que alguien mire por las ventanas!
+
+Un oficial se apresuró hacia el ventanal. Durante unos instantes observó las estrellas.
+
+—Estamos fuera, capitán.
+
+Rheakar soltó lentamente el aire.
+
+—¿Puede decirme dónde?
+
+—No conozco estas estrellas, capitán.
+
+—¿Situación de la nave?
+
+—Completamente inutilizada.
+
+»Estamos a la deriva.
+
+»Estamos entrando en muerte fría.
+
+—Máquinas está revisando los sistemas de emergencia.
+
+—Comuníquenme con el transporte. Supongo que esta nave dispone de un equipo de comunicación de emergencia, si no traigan uno de alguna cápsula.
+
+—Si capitán. Estoy activando el equipo de emergencia. Demora unos minutos.
+
+Poco después, los sistemas auxiliares comenzaron a responder. La iluminación de emergencia recuperó intensidad y algunas consolas volvieron a encenderse.
+
+—Transporte, aquí Amundsen. ¿Siguen con nosotros?
+
+—Sí, capitán. Estamos afuera.
+
+Rheakar observó las primeras lecturas.
+
+—¿Ya tenemos sensores? ¿Situación?
+
+—Las amarras continúan bajo tensión. Sensores exteriores fuera de línea. Comunicaciones limitadas.
+
+Rheakar observó los indicadores.
+
+—Preparen las cápsulas de escape. Evacuación en treinta minutos.
+
+—¡Flota a la vista!
+
+La voz llegó desde el otro extremo del puente.
+
+Rheakar volvió la cabeza.
+
+—¿Qué ha dicho?
+
+—¡La flota, capitán! ¡La Alejandro y las demás!
+
+Selkar abandonó su consola y se acercó al ventanal.
+
+A lo lejos, cinco puntos luminosos mantenían una formación que conocían demasiado bien.
+
+La navegante observó las estrellas que los rodeaban.
+
+Después miró a Rheakar.
+
+—Lo conseguimos.
+
+Rheakar contempló la formación durante unos instantes.
+
+Había dado todas las órdenes que podía dar. Ahora solamente quedaba esperar a que los encontraran.
+
+----
+
+—Bienvenidos al espacio normal. Con su permiso, vamos a remolcarlos hasta nuestros puertos.
+
+La comunicación llegó acompañada de una imagen de la flota. Desde las ventanas del transporte, los peregrinos comenzaron a distinguir las naves que se aproximaban. Primero reconocieron a la Amundsen, todavía unida a ellos mediante las amarras mecánicas. Después aparecieron las otras corbetas y las dos fragatas.
+
+Y finalmente, la Alejandro.
+
+Al principio algunos creyeron que se trataba de una estación espacial. Su silueta ocupaba una extensión considerable del campo visual y, a medida que se acercaban, comenzaron a distinguir estructuras que no esperaban encontrar en una nave: grandes hangares, plataformas de servicio, compuertas de dimensiones extraordinarias y numerosas luces distribuidas a lo largo del casco.
+
+Uno de los peregrinos se acercó al ventanal.
+
+—¿Eso también es una nave?
+
+—Eso parece —respondió otro.
+
+—Pero es enorme.
+
+El capitán del transporte observó la imagen que acababa de aparecer en su consola. Reconoció la insignia de la Alianza Sagitario y la identificación del crucero.
+
+—Es la Alejandro.
+
+—¿La que nos habló cuando estábamos atrapados?
+
+—La misma.
+
+Durante unos instantes nadie dijo nada.
+
+Habían pasado días contemplando la Amundsen desde sus ventanas. Les había parecido una nave formidable, mucho mayor que su viejo transporte. Ahora, al verla avanzar junto al crucero, comprendieron que apenas habían conocido una pequeña parte de aquella expedición.
+
+Las compuertas de uno de los hangares de la Alejandro comenzaron a abrirse.
+
+Un enjambre de remolcadores salió al espacio y se dirigió hacia las dos naves. Algunos se aproximaron al transporte mientras otros ocuparon posiciones alrededor de la Amundsen. Los equipos comprobaron los puntos de anclaje y, una vez aseguradas ambas embarcaciones, liberaron las amarras que las habían mantenido unidas durante el rescate.
+
+Por primera vez desde que se habían unido en el confinamiento, la Amundsen y el transporte dejaron de depender una de la otra.
+
+Los remolcadores comenzaron a guiarlas hacia el crucero.
+
+Desde las ventanas, los peregrinos observaron cómo la Alejandro crecía lentamente ante ellos. Las luces de sus hangares se hicieron más definidas. Pequeños vehículos de servicio circulaban alrededor de las compuertas y varias embarcaciones aguardaban su turno para ingresar.
+
+Uno de los viajeros contempló el movimiento durante unos segundos.
+
+—Parece una ciudad.
+
+El capitán del transporte asintió.
+
+—Una ciudad que vino a buscarnos.
+
+La nave continuó acercándose a las enormes compuertas abiertas.
+
+Después de tanto tiempo atrapados en una región de la que ninguna trayectoria parecía permitirles escapar, los peregrinos estaban a punto de entrar en un puerto.
+
+Y aquel puerto viajaba entre las estrellas.
+
+---
+
+Los remolcadores condujeron ambas naves hacia hangares contiguos de la Alejandro. El transporte avanzaba lentamente hacia una abertura que parecía demasiado grande incluso para una nave de su tamaño.
+
+Desde el puente, su capitán observaba las maniobras con una mezcla de curiosidad y desconcierto.
+
+—Alejandro, aquí transporte. ¿A qué puerto debemos acoplarnos?
+
+—No será necesario acoplarse. Vamos a recibirlos en uno de nuestros hangares interiores.
+
+—¿Dentro de la nave?
+
+—Afirmativo. Mantengan los sistemas de maniobra apagados. Nuestros remolcadores se encargarán de todo.
+
+El capitán contempló la enorme compuerta que se abría ante ellos.
+
+—¿Van a despresurizar un hangar completo para recibirnos?
+
+—Así es. Una vez dentro, cerraremos las compuertas y restableceremos la atmósfera.
+
+—Vaya. La mayoría de las estaciones no pueden hacer algo así...
+
+Los peregrinos se habían reunido junto a las ventanas. Algunos observaban los remolcadores que mantenían sujeto el transporte. Otros intentaban distinguir el interior del crucero.
+
+La nave cruzó lentamente el umbral del hangar. A ambos lados aparecieron plataformas de mantenimiento, grúas suspendidas y vehículos de servicio sujetos a sus estaciones. Varias embarcaciones menores ocupaban posiciones de estacionamiento, mientras numerosos equipos aguardaban detrás de las barreras de seguridad.
+
+El transporte descendió suavemente hasta quedar inmovilizado sobre una plataforma de atraque.
+
+—Transporte, posición asegurada. Procederemos al cierre de las compuertas y la presurización del hangar. Bienvenidos a bordo de la Alejandro.
+
+***
+
+En el hangar contiguo, la Amundsen presentaba un aspecto muy diferente.
+
+Los remolcadores la habían conducido hasta una plataforma de mantenimiento, donde permanecía completamente apagada. No había luces de navegación ni actividad visible en sus sistemas exteriores.
+
+Los flancos mostraban extensas zonas ennegrecidas. Varias cubiertas exteriores habían sufrido daños térmicos y alrededor de los propulsores principales podían distinguirse superficies deformadas por el calor. Algunos paneles del casco habían perdido su revestimiento y otros presentaban marcas de sobrecalentamiento.
+
+La corbeta que había partido perfectamente operativa regresaba convertida en una nave incapaz de maniobrar por sus propios medios.
+
+Los equipos de ingeniería aguardaban a que terminara la presurización del hangar para comenzar la inspección.
+
+***
+
+Cho recibió primero a los peregrinos.
+
+La compuerta del transporte se abrió y sus ocupantes comenzaron a descender por la pasarela. Personal médico y de asistencia los esperaba junto a los vehículos que los trasladarían a sus alojamientos.
+
+El capitán del transporte fue uno de los primeros en salir.
+
+Observó el hangar durante unos instantes antes de acercarse a Cho.
+
+—Capitán, en nombre de nuestros pasajeros y de mi tripulación, quiero agradecerle lo que han hecho por nosotros.
+
+Cho estrechó su mano.
+
+—Bienvenidos a bordo.
+
+—No sé cómo podremos agradecerles algo semejante.
+
+—Por ahora, descansando y permitiendo que nuestros médicos comprueben que todos se encuentran bien.
+
+El hombre asintió.
+
+—¿Y la Amundsen?
+
+Cho miró hacia las compuertas que comunicaban con el sector contiguo.
+
+—También está aquí. Estamos preparando su recuperación.
+
+—¿Su tripulación está bien?
+
+—Sin bajas. Todavía estamos evaluando la situación.
+
+El capitán del transporte guardó silencio.
+
+—Arriesgaron su nave por nosotros.
+
+Cho lo observó unos segundos.
+
+—Y consiguieron traerlos a casa.
+
+***
+
+Cuando terminó la recepción, Cho se dirigió al hangar contiguo acompañado por Malan y Varela.
+
+Las compuertas exteriores ya estaban cerradas y los indicadores de presión se aproximaban a los valores normales. Detrás de los ventanales de observación, la Amundsen descansaba sobre su plataforma.
+
+Varela se detuvo al verla.
+
+Durante unos segundos no dijo nada.
+
+Cho observó las marcas oscuras que recorrían el casco.
+
+—¿Qué opina?
+
+—Que han tenido mucha suerte.
+
+—¿Tan grave es?
+
+—Capitán, todavía no sé cómo consiguieron mantener operativos esos propulsores durante tanto tiempo.
+
+Las señales de seguridad cambiaron de color.
+
+—Presurización completa. Acceso autorizado.
+
+Las puertas interiores se abrieron y los primeros equipos de mantenimiento avanzaron hacia la corbeta. Otros comenzaron a preparar las conexiones de energía externa.
+
+Poco después se abrió una de las compuertas de la Amundsen.
+
+Rheakar apareció acompañado por Selkar y varios oficiales narimi y sagitarianos.
+
+Los primeros aplausos llegaron desde los equipos de mantenimiento que aguardaban junto a la plataforma. Alguien lanzó un grito de bienvenida y, casi inmediatamente, los demás comenzaron a sumarse.
+
+En pocos segundos, el hangar entero estaba aplaudiendo.
+
+Técnicos, ingenieros, oficiales y personal de servicio interrumpieron sus tareas para recibirlos. Algunos levantaban los brazos. Otros golpeaban las palmas con entusiasmo. Los vítores resonaban entre las enormes estructuras del hangar, mezclándose con los silbidos y las voces de quienes habían seguido el rescate desde la Alejandro.
+
+Los tripulantes de la Amundsen comenzaron a descender por la pasarela. Algunos sonrieron al encontrarse con aquella recepción. Otros parecían demasiado agotados para reaccionar inmediatamente. Habían pasado quince minutos luchando por mantener abierto un puente que amenazaba con colapsar, perdiendo propulsores y sacrificando sistemas hasta dejar su nave completamente inutilizada.
+
+Y habían regresado. Con el transporte. Y con sus ochenta y cinco ocupantes.
+
+Rheakar se detuvo un instante al pie de la pasarela. Observó a los hombres y mujeres que los recibían. Después volvió la vista hacia la Amundsen, inmóvil sobre la plataforma, con sus flancos ennegrecidos y los propulsores destruidos.
+
+Selkar permaneció a su lado. Durante unos segundos ninguno habló. Los aplausos continuaban.
+
+Cho se acercó a recibirlos.
+
+—Bienvenido de regreso, capitán.
+
+Rheakar inclinó ligeramente la cabeza.
+
+—Gracias, capitán.
+
+Cho observó la corbeta detrás de él. Sus flancos ennegrecidos y los propulsores destruidos hablaban por sí solos.
+
+—¿Qué le hizo a mi nave?
+
+Rheakar sostuvo su mirada.
+
+—Traje a todos a casa, capitán.
+
+Cho lo observó durante unos instantes.
+
+Después le extendió la mano. Rheakar correspondió al saludo, pero antes de que pudiera retirarla, Cho lo atrajo hacia sí y lo abrazó.
+
+El maestre tardó un instante en reaccionar. Finalmente, devolvió el abrazo. La ovación cobró fuerza y se prolongó durante un largo rato.
+
+Rheakar volvió la vista hacia la Amundsen.
+
+—Me temo que exigimos a sus sistemas más de lo que podían soportar
+
+Cho volvió a observar el casco ennegrecido.
+
+—Ninguna baja eso es una buena operación.
+
+Rheakar no respondió inmediatamente.
+
+—La Amundsen es una gran nave, nos trajo a todos a casa. Pero ha pagado un precio considerable.
+
+—Las naves pueden repararse, Rheakar.
+
+El maestre asintió lentamente.
+
+—Sí, capitán.
+
+Cho se volvió hacia Varela.
+
+—Necesito una estimación de reparaciones para hoy a las veinte horas.
+
+El ingeniero contempló la corbeta.
+
+—Sí, capitán. Permítanos energizar la nave y comenzar los diagnósticos.
+
+Varela se dirigió hacia los equipos de mantenimiento, que ya comenzaban a trabajar alrededor de la Amundsen.
+
+Cho volvió su atención hacia Rheakar.
+
+—Ahora, capitán, me gustaría que me contara cómo consiguieron regresar.
+
+***
+
+Helena había permanecido cerca de la pasarela, observando el reencuentro entre Cho y Rheakar. Cuando la ovación comenzó a disminuir, distinguió a Selkar entre los oficiales que descendían de la Amundsen.
+
+Se acercó sin esperar a que la navegante terminara de saludar a sus compañeros.
+
+—¡Selkar!
+
+La narimi volvió la cabeza.
 
 —Doctora Arce.
 
-—¿Qué hacen?
+Helena la abrazó.
 
-—Meditamos.
+Selkar permaneció inmóvil durante un instante, sorprendida por aquel contacto inesperado. Después, con cierta torpeza, correspondió al abrazo.
 
-Helena volvió la vista hacia el grupo.
+—¡Casi me muero de angustia! —exclamó Helena.
 
-—¿Por la Amundsen?
+—No era necesario, doctora. La operación estaba calculada.
 
-—Manifestando su regreso.
+Helena se apartó lo suficiente para mirarla.
 
-—¿Manifestando?
+—¡Setenta y cinco minutos dijeron! ¡No ochenta!
 
-—Que volverán sanos y salvos.
+Selkar parpadeó.
 
-Helena asintió. No le pareció extraño. Algunos tripulantes permanecían inmóviles. Otros respiraban lentamente, concentrados en sus pensamientos. Nadie parecía dirigir la reunión.
+—El desplazamiento temporal configurado era de ochenta minutos.
 
-—¿Llevan mucho tiempo?
+—¡Pues podrían haberlo explicado mejor!
 
-—Desde que comenzó el salto. Algunos se van, otros se incorporan.
+—Lo explicamos durante la reunión de planificación.
 
-Durante unos instantes consideró unirse a ellos. Finalmente decidió continuar caminando. No porque desaprobara lo que hacían. Simplemente necesitaba moverse.
+Helena abrió la boca para responder. Después la cerró.
 
-***
+—No es momento de discutir matemáticas.
 
-Cuando regresó a la sala de operaciones, el cronómetro marcaba cincuenta y seis minutos.
+—Son cinco minutos de diferencia —observó Selkar.
 
-Maarten continuaba frente a la mesa de navegación.
+—¡Cinco minutos interminables!
 
-—¿Alguna novedad? —preguntó Helena.
+Por primera vez desde que había descendido de la Amundsen, Selkar dejó escapar una pequeña sonrisa.
 
-—Ninguna. Y eso es bueno.
+—Lo siento, doctora.
 
-—¿Podemos saber si siguen dentro del puente?
+Helena volvió a abrazarla, esta vez brevemente.
 
-—No. La configuración temporal impide recibir información desde el destino futuro.
+—Me alegra que hayas regresado.
 
-—No me gusta.
+Selkar tardó un instante en responder.
 
-—A mí tampoco.
+—A mí también, Helena.
 
-La respuesta la sorprendió.
+A unos pasos de distancia, Tharek observaba el intercambio en silencio. Su expresión se endureció ligeramente cuando vio a Selkar corresponder al segundo abrazo. No dijo nada, pero tampoco apartó la mirada.
 
-Maarten continuó examinando los indicadores.
+La almirante Rahal había presenciado la escena desde el otro extremo del hangar. Conversaba con algunos miembros civiles de la expedición, personas cuya compañía había aprendido a apreciar durante las últimas semanas. Observó primero a Helena, después a Selkar y finalmente a Tharek.
 
-—Pero Selkar conoce esta clase de maniobras. Debemos confiar en ella.
+Había algo en aquella familiaridad que le resultaba difícil de interpretar. La cooperación entre ambas tripulaciones había sido extraordinaria, pero la rapidez con la que comenzaban a desaparecer ciertas distancias culturales no terminaba de tranquilizarla.
 
-Helena permaneció en silencio.
+No intervino.
 
-—Confío en Selkar —respondió finalmente—. Lo que no sé es si confío en esa trampa.
+Helena seguía hablando con Selkar, que por primera vez parecía haber olvidado durante unos instantes las formalidades de su cargo.
 
-***
+Rahal volvió la vista hacia la Amundsen.
 
-El tiempo continuó avanzando. Helena volvió a mirar el cronómetro. Setenta y cuatro minutos.
+La corbeta estaba destrozada.
 
-El cronómetro continuó avanzando. Finalmente alcanzó los setenta y cinco minutos.
-
-Helena esperó.
-
-Nada apareció.
-
-Volvió a mirar los números. Setenta y seis minutos.
-
-Después, la pantalla.
-
-Finalmente se volvió hacia Maarten.
-
-**—Ya pasaron los setenta y seis minutos. ¿Dónde están?**
+Y, sin embargo, todos habían regresado.
 
 ---
+
+La citación de la Almirante Rahal tomó a Cho por sorpresa. Desde el inicio de la misión, las reuniones habían sido informales, pero esta tenía la formalidad del escalafón.
+
+—Adelante capitán.
+
+—Con su permiso, almirante.
+
+—No estoy aquí para decirle cómo hacer su trabajo. Mi función es establecer un primer contacto, si llega a producirse, o mediar con el embajador si surgen disputas de autoridad. El mando operativo de esta expedición es suyo.
+
+—Lo sé, almirante.
+
+—Pero eso no significa que deba estar de acuerdo con todas sus decisiones.
+
+Cho guardó silencio.
+
+—Tengo serias dudas sobre la prudencia de arriesgar una nave de escolta para rescatar a unos viajeros. Y todavía más sobre la decisión de ponerla bajo el mando de un oficial narimi.
+
+—Rheakar es un oficial competente.
+
+—Eso no lo pongo en duda. Y él ha demostrado sobradamente
+ su capacidad. Pero no pertenece a nuestra Armada.
+
+—No, almirante.
+
+—Y le entregó una corbeta.
+
+—Le confié el mando operativo durante una misión de rescate. La autoridad sobre la nave y su tripulación continuó siendo mía y de su capitán.
+
+Rahal volvió a contemplar la Amundsen en su pantalla.
+
+—Una nave que ahora necesitará reparaciones considerables.
+
+—Sí.
+
+—Y que pudo haber perdido.
+
+—También.
+
+La almirante lo observó.
+
+—No parece especialmente preocupado por eso.
+
+—Estoy muy preocupado, almirante. Acabo de solicitar un informe de daños para las veinte horas.
+
+—No me refiero a las reparaciones, capitán.
+
+Cho comprendió.
+
+—Entiendo.
+
+Rahal permaneció en silencio unos segundos.
+
+—Hoy ha tenido suerte.
+
+—Sí, almirante.
+
+La respuesta pareció sorprenderla.
+
+—¿Lo reconoce?
+
+—Por supuesto. Los cálculos indicaban que la operación era posible. No que fuera segura.
+
+—Y aun así la autorizó.
+
+—Había ochenta y cinco personas atrapadas. Teníamos una posibilidad razonable de rescatarlas.
+
+—También tenía la posibilidad de perder otra nave.
+
+—Sí.
+
+—¿Y volvería a hacerlo?
+
+Cho observó en la pantalla la corbeta ennegrecida. Los ingenieros ya trabajaban a su alrededor.
+
+—Con la información que teníamos entonces, sí.
+
+Rahal sostuvo su mirada.
+
+—Esa respuesta me preocupa, capitán.
+
+—Lo comprendo.
+
+—No estoy segura de que lo comprenda.
+
+Cho tardó unos segundos en responder.
+
+—Almirante, no arriesgué la Amundsen porque creyera que sus tripulantes eran prescindibles. La arriesgué porque ellos comprendían los riesgos y decidieron asumirlos para salvar a otras personas.
+
+—La responsabilidad de esa decisión sigue siendo suya.
+
+—Completamente.
+
+Rahal cambió la imagen y observó el hangar del transporte, donde los últimos peregrinos eran acompañados hacia sus alojamientos. Reparó en un niño pequeño de unos nueve años, al que trasladaban en una camilla.
+
+—Espero que comprenda que una expedición no puede sobrevivir si arriesga sus recursos cada vez que encuentra a alguien necesitado de ayuda.
+
+—Lo comprendo.
+
+—Entonces, ¿dónde establece el límite?
+
+Cho permaneció pensativo unos instantes.
+
+—Espero no tener que averiguarlo en esta misión, almirante.
+
+Rahal lo observó con mayor atención.
+
+—Esperaba una respuesta más tranquilizadora.
+
+—Y me gustaría disponer de una.
+
+El silencio se prolongó.
+
+—Pero si alguna vez encuentro ese límite —continuó Cho—, espero reconocerlo antes de cruzarlo.
+
+La almirante volvió la vista hacia la Amundsen.
+
+—Eso espero yo también, capitán.
+
+Durante unos segundos permanecieron observando las imágenes de los equipos de mantenimiento.
+
+Finalmente, Rahal habló nuevamente.
+
+—Por cierto, capitán.
+
+—¿Sí, almirante?
+
+—Ha sido una operación extraordinaria.
+
+Cho la miró.
+
+—Gracias.
+
+—No confunda mi reconocimiento con mi aprobación.
+
+Cho esbozó una leve sonrisa.
+
+—Jamás se me ocurriría, almirante.
+
+***
+
+Los peregrinos habían sido trasladados a una de las salas de recepción de la Alejandro. El lugar era considerablemente más amplio que cualquier estancia de su transporte. Algunos permanecían sentados, descansando después del reconocimiento médico. Otros conversaban en pequeños grupos mientras el personal de servicio distribuía bebidas y alimentos.
+
+Por costumbre, prestaron poca atención a la membrana amarilla que recorrió la nave. La flota había reanudado su marcha y se encontraba ahora a un salto del Faro.
+
+Poco después sonaron las alarmas.
+
+Dos naves de patrulla cedinas habían intentado atacar el convoy. La escolta respondió de inmediato y las obligó a retirarse sin mayores dificultades.
+
+La alerta cesó.
+
+Los peregrinos intercambiaron algunas miradas, pero pronto retomaron sus conversaciones. Después de lo que acababan de vivir, aquel breve incidente apenas merecía su preocupación.
+
+Helena llegó acompañada por la almirante Rahal. Tharek caminaba unos pasos detrás.
+
+El capitán del transporte se incorporó al reconocerlas.
+
+—Almirante, doctora.
+
+Rahal inclinó ligeramente la cabeza.
+
+—Soy la almirante Amina Rahal, representante diplomática de la Alianza Sagitario en esta expedición.
+
+—Es un honor, almirante.
+
+—El honor es nuestro. Me alegra comprobar que todos han conseguido regresar.
+
+—Debo admitir que me sorprendió el ataque de esas patrullas. Parece que han hecho algunos enemigos.
+
+—Es la segunda vez que nos encontramos con ellos —respondió Rahal—. Hemos intentado establecer comunicaciones, pero nos atacan y después se retiran. ¿Los conocen?
+
+—Sí, son patrullas cedinas. Nunca hemos tenido problemas con ellos.
+
+Rahal intercambió una breve mirada con Tharek.
+
+El capitán del transporte observó a los peregrinos reunidos en la sala.
+
+—Todavía nos cuesta creer que hayamos conseguido salir de allí.
+
+Una mujer de edad madura se aproximó. Vestía ropas sencillas y llevaba el cabello recogido. Su expresión era serena, aunque el cansancio resultaba evidente.
+
+—Almirante, permítame agradecerle personalmente lo que han hecho.
+
+—¿Y usted es?
+
+—Una de las peregrinas. Durante el viaje he ayudado a organizar a los pasajeros.
+
+Rahal asintió.
+
+—Me alegra conocerla.
+
+La mujer observó a Tharek. Durante un instante ambos permanecieron inmóviles.
+
+—Delegado —saludó finalmente.
+
+—Peregrina —respondió Tharek, inclinando ligeramente la cabeza.
+
+Helena observó el intercambio. Había sido perfectamente cortés, aunque algo más formal de lo que esperaba.
+
+—Se conocen —observó.
+
+—Conocemos a los delegados de Narimis —respondió la mujer—. Hemos tenido ocasión de tratar con ellos durante nuestros viajes.
+
+Tharek no añadió nada. Rahal intervino antes de que la conversación continuara.
+
+—Me gustaría conocer sus planes. Entiendo que su destino original se encuentra dentro de la Confluencia.
+
+—Así es, almirante. A un salto más allá del Faro. El sistema más hermoso de toda la Confluencia.
+
+—¿Y todavía desean continuar? Después de sobrevivir a una experiencia extraordinariamente peligrosa.
+
+La peregrina asintió.
+
+—La comprendemos perfectamente, almirante. Pero nuestro destino no ha cambiado.
+
+Tharek levantó ligeramente la vista.
+
+—Algunos destinos deberían reconsiderarse después de una advertencia semejante.
+
+La mujer se volvió hacia él.
+
+—Lo hemos considerado, delegado. Es nuestro destino.
+
+Helena decidió intervenir.
+
+—¿Todos comparten esa decisión?
+
+—No puedo hablar por todos —respondió la peregrina—. Cada uno tiene sus motivos para viajar. Algunos buscan respuestas. Otros esperan encontrar algo que no han conseguido en sus mundos.
+
+—¿Y usted?
+
+La mujer sonrió apenas.
+
+—Yo quiero comprobar si las historias son ciertas.
+
+En el extremo opuesto de la sala, el personal médico acompañaba a un niño en una camilla.
+
+Una mujer caminaba junto a él, sosteniéndole la mano.
+
+—¿Se encuentra bien? —preguntó Helena.
+
+—Está cansado —respondió la mujer—. El viaje ha sido difícil para él.
+
+—¿Alguna enfermedad?
+
+La mujer vaciló.
+
+—Desde antes de embarcar.
+
+Helena observó al niño. Permanecía despierto y seguía con atención el movimiento de las personas que lo rodeaban.
+
+—Nuestros médicos pueden ayudarlo.
+
+—Ya lo están examinando. Se lo agradezco.
+
+La camilla continuó avanzando hacia las instalaciones médicas.
+
+Helena permaneció observándola unos segundos.
+
+Cuando volvió la vista, descubrió que Tharek también seguía al pequeño con la mirada.
+
+—¿Lo conoce? —preguntó.
+
+—No.
+
+—Parecía preocupado.
+
+—Es un niño enfermo, doctora.
+
+Helena asintió.
+
+—Sí. Supongo que tiene razón.
+
+La conversación continuó durante algunos minutos. Rahal formuló preguntas sobre el itinerario previsto, las necesidades de los pasajeros y las condiciones del transporte. El capitán respondió con la precisión de alguien acostumbrado a negociar con autoridades portuarias.
+
+Finalmente, la almirante dio por concluido el encuentro.
+
+—La Alejandro les proporcionará alojamiento y asistencia durante el trayecto. Su nave estará lista al llegar al Faro.
+
+—Le estamos muy agradecidos, almirante.
+
+Rahal inclinó la cabeza.
+
+—Descansen. Han tenido suficiente aventura por ahora.
+
+Cuando abandonaron la sala, Helena observó a Tharek.
+
+—No parece satisfecho.
+
+—No es una cuestión de satisfacción, doctora. Se trata de las consecuencias de nuestras decisiones.
+
+Tharek se despidió con una inclinación de cabeza y continuó por otro corredor.
+
+Rahal observó cómo se alejaba.
+
+—Un hombre de convicciones firmes.
+
+—Muy firmes —respondió Helena.
+
+—¿Le preocupa?
+
+Helena tardó unos segundos en responder.
+
+—Todavía no sé qué pensar de él.
+
+Rahal asintió.
+
+—Entonces sea prudente, doctora.
+
+---
+
+En el hangar, la corbeta permanecía inmóvil sobre su plataforma. Los ingenieros trabajaban en tres turnos rotativos, manteniendo la actividad durante las veinticuatro horas.
+
+—Capitán.
+
+Rheakar volvió la cabeza.
+
+—Doctora Arce.
+
+Helena se acercó al ventanal.
+
+—Ha quedado bastante maltrecha.
+
+—Sí.
+
+—¿Podrán repararla?
+
+—Sí. Ocho días para dejarla en óptimas condiciones. Debo reconocer que los sagitarianos son muy eficientes.
+
+Durante unos segundos observaron los trabajos.
+
+—Estuve pensando en la operación —dijo finalmente Helena.
+
+—¿Algún problema?
+
+—Una duda.
+
+Rheakar la observó.
+
+—Adelante.
+
+—Podría haberse automatizado la maniobra.
+
+—No habría funcionado. Tuvimos problemas durante el tránsito.
+
+—Los ingenieros del transporte podrían haberlos resuelto.
+
+—Quizás.
+
+Rheakar volvió a contemplar la Amundsen.
+
+—Pero no me parecía correcto pedirles que asumieran solos un riesgo que nosotros habíamos decidido correr.
+
+Helena permaneció en silencio unos instantes.
+
+—Podría haber programado todas las contingencias. Y habría evitado arriesgar su vida.
+
+—Sí.
+
+—Entonces, ¿por qué fue?
+
+Rheakar tardó unos segundos en responder.
+
+—Porque el liderazgo también implica compartir los padecimientos de aquellos por quienes asumimos responsabilidad.
+
+Helena lo observó.
+
+—Pero los peregrinos no estaban bajo su mando. Ni tenía obligación de rescatarlos.
+
+—Es cierto.
+
+Rheakar volvió la vista hacia la Amundsen.
+
+—Como dije alguna vez, se trata de qué clase de personas somos cuando no tenemos la obligación de hacer nada.
+
+Helena volvió la vista hacia la Amundsen.
+
+—Supongo que ahora tiene una respuesta.
+
+—Tengo una decisión —respondió Rheakar—. No estoy seguro de que sea lo mismo.
+
+Durante unos instantes permanecieron contemplando los trabajos de reparación.
+
+Finalmente, Helena sonrió.
+
+—Me alegra que haya regresado, capitán.
+
+—A mí también, doctora.
