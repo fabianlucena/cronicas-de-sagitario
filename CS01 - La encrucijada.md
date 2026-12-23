@@ -82,13 +82,13 @@ Era una grabación de voz. El Almirante observó al capitán Cho como inspeccion
 
 —Pocas personas conocen, al menos en teoría, la Confluencia. Lo pondremos al mando de un crucero de espacio profundo con escolta. Lo están preparando con equipo de exploración y rescate. Dos fragatas y tres corbetas de batalla.
 
-—¿Corsarios?
+—¿Habrán sido atacados por corsarios?
 
 —Es difícil pensar de un ataque de corsarios contra fragatas diplomáticas escoltadas. Los corsarios con oportunistas, esto parece una operación con inteligencia planificada. Ya se está negociando con Narimis un salvoconducto para ingresar a la Confluencia. Su primera misión será investigar el lugar del ataque.
 
 —Mi primera misión será reclutar a mi tripulación. Si voy a aventurarme a la Confluencia necesito gente de confianza.
 
-—Será su privilegio.
+—Se le concede ese privilegio, capitán.
 
 —¿Qué nave me otorgarán?
 
@@ -102,11 +102,11 @@ Era una grabación de voz. El Almirante observó al capitán Cho como inspeccion
 
 La lanzadera abandonó la ruta de aproximación principal y comenzó a describir una curva suave alrededor de la estación orbital. Cho observó en silencio, dirigió su rostro directo hacia la ventana y al estar seguro que nadie lo veía dibujo una sonrisa, un anhelo que ni siquiera él sabía que tenía. La estación ocupa buena parte del campo visual. Muelles de carga, anillos habitacionales, plataformas de mantenimiento y cientos de puntos luminosos moviéndose entre remolcadores, transportes y naves de servicio. Una verdadera ciudad espacial.
 
-Y allí, suspendida junto a uno de los brazos exteriores, estaba la nave. La Alejandro. Cho la conocía por los informes. También por su reputación. Había participado en operaciones de frontera, campañas de escolta y misiones de exploración durante décadas. Una de las famosas de la flota, pero pocos oficiales discutían su prestigio.
+Y allí, suspendida junto a uno de los brazos exteriores, estaba la nave. La Alejandro. Cho la conocía por los informes. También por su reputación. Había participado en operaciones de frontera, campañas de escolta y misiones de exploración durante décadas. Una de las más famosas de la flota, pocos oficiales discutían su prestigio.
 
-El casco reflejaba la luz de la estación en superficies impecables. Bajo la insignia del agujero negro supermasivo de la Alianza podían leerse las palabras: *«Hacia un destino fraterno gravitamos en solidaridad.»* Más adelante, pintado cerca de las compuertas principales, otro lema mucho más sencillo identificaba a la nave *«Nadie queda atrás.»* Cho no pudo evitar una leve sonrisa. Nunca un lema había encajado tan bien con una misión. A simple vista resultaba imposible distinguir las modificaciones recientes. Solamente un observador experto habría notado que varias secciones del blindaje no pertenecían exactamente al mismo lote de fabricación. Se habían reemplazado cubiertas completas tras daños sufridos en pasados combates. Otras secciones habían sido reconstruidas durante las sucesivas modernizaciones. La nave conservaba sus cicatrices. Pero las llevaba con orgullo.
+El casco reflejaba la luz de la estación en superficies impecables. Bajo la insignia del agujero negro supermasivo de la Alianza podían leerse las palabras: *«Hacia un destino fraterno gravitamos en solidaridad.»* Más adelante, pintado cerca de las compuertas principales, otro lema mucho más sencillo identificaba específicamente a la nave *«Nadie queda atrás.»* Cho no pudo evitar una leve sonrisa. Nunca un lema había encajado tan bien con una misión. A simple vista resultaba imposible distinguir las modificaciones recientes. Solamente un observador experto habría notado que varias secciones del blindaje no pertenecían exactamente al mismo lote de fabricación. Se habían reemplazado cubiertas completas tras daños sufridos en pasados combates. Otras secciones habían sido reconstruidas durante las sucesivas modernizaciones. La nave conservaba sus cicatrices. Pero las llevaba con orgullo.
 
-La lanzadera continuó descendiendo. No se dirigía hacia los grandes túneles de atraque. Cho observó el casco buscando el acceso asignado. No lo encontró. Eso le gustó, era exactamente como debía ser. La barquilla del capitán estaba tan integrada en la geometría de la nave que desde el exterior resultaba prácticamente invisible. Una discreta compuerta situada entre sensores y paneles de acceso ocupaba una sección del casco que la mayoría de los observadores jamás identificaría como una entrada. Era un acceso reservado al comandante y al cuerpo de mando. El resto de la tripulación embarcaba por las pasarelas principales, junto a cargamentos, suministros y personal técnico.
+La lanzadera continuó descendiendo. No se dirigía hacia los grandes túneles de atraque. Cho observó el casco buscando el acceso asignado. No lo encontró. Eso le gustó. Era exactamente como debía ser. La barquilla del capitán estaba tan integrada en la geometría de la nave que desde el exterior resultaba prácticamente invisible. Una discreta compuerta situada entre sensores y paneles de acceso ocupaba una sección del casco que la mayoría de los observadores jamás identificaría como una entrada. Era un acceso privado reservado al comandante y al cuerpo de mando. El resto de la tripulación embarcaba por las pasarelas principales, junto a cargamentos, suministros y personal técnico.
 
 ---
 
@@ -146,11 +146,11 @@ Llegaron a una sección abierta desde la que se apreciaba parte de una cubierta 
 
 —Actualización completa de sensores.
 
-—Nuevos laboratorios.
+»Nuevos laboratorios.
 
-—Refuerzo de comunicaciones.
+»Refuerzo de comunicaciones.
 
-—Campos amortiguadores compatibles con tecnología narimi.
+»Campos amortiguadores compatibles con tecnología narimi.
 
 Varela señaló una sección del mamparo.
 
@@ -202,7 +202,7 @@ Continuaron caminando.
 
 —¿De verdad?
 
-—Más de una vez. Hemos decomisado muchas en estos muelles. Verá, una nave puede volverse obsoleta y ser reemplazada por una más moderna. Pero, aún así, de alguna manera, entre batallas y reparaciones, sigue manteniendo segura a la tripulación. Muchas leyendas de la tierra idolatran a la madre tierra como si fuera una persona real. En el espacio esa dependencia es más personal, un grupo más reducido de personas una extensión más acotada. Y montón de paneles de acero que con heridas de muerte sigue manteniendo viva a su tripulación.
+—Más de una vez. Hemos decomisado muchas en estos muelles. Verá, una nave puede volverse obsoleta y ser reemplazada por una más moderna. Pero, aún así, de alguna manera, entre batallas y reparaciones, sigue manteniendo segura a la tripulación. Muchas leyendas idolatran a la madre tierra como si fuera una persona real. En el espacio esa dependencia es más personal, un grupo más reducido de personas en una extensión más acotada. Y montón de paneles de acero que con heridas de muerte sigue manteniendo viva a su tripulación.
 
 —Nunca tuve una comisión de tanto tiempo como para desarrollar ese nivel de apego.
 
@@ -252,9 +252,9 @@ Cho asintió. Ya conocía las especificaciones.
 
 Varela sonrió con evidente satisfacción profesional.
 
-—Ahora obtenemos la eficiencia de nueve, con seis.
+—Ahora obtenemos la eficiencia de nueve, solamente con seis.
 
-La cámara de kenogravedad se encontraba en el mismo centro de la nave, activa desde el mismo instante en que fue instalada. Oculta tras sucesivas capas de vacío, donde cada cámara se internaba dentro dentro de otra mientras se vestía con paredes que presentaban salientes, cavidades y pliegues geométricos, laberintos imposibles, diseñados para disipar reflexiones, resonancias y cualquier modo vibracional, hasta extinguir el más leve rastro de energía residual.
+La cámara de kenogravedad se encontraba en el mismo centro de la nave, activa desde el mismo instante en que fue instalada. Oculta tras sucesivas capas de vacío, donde cada cámara se internaba dentro dentro de otra mientras se vestía con paredes que presentaban salientes, cavidades y pliegues geométricos. Laberintos imposibles, diseñados para disipar reflexiones, resonancias y cualquier modo vibracional, hasta extinguir el más leve rastro de energía residual.
 
 En el centro exacto de aquella arquitectura de silencio flotaba el núcleo. Suspendido inmóvil por campos de contención, un cristal oscuro de supercondensado en el vacío más absoluto. Los navegantes tenían un viejo chiste al respecto. Decían que los dos lugares más fríos del universo eran el corazón de una ex y el núcleo de kenogravedad. Nadie sabía donde estaba la primera, pero todos sabían dónde se encontraba el segundo.
 
@@ -272,29 +272,29 @@ Varela se paró nervioso frente al capitán. Cho lo notó.
 
 —Voy a mi camarote.
 
-—En la misión Señor.
+—En la misión, señor.
 
 —¿Es una petición formal para formar parte de la tripulación? Debo preguntar su motivación. —Ahora sí que tenía sentido el ensayado discurso de la nave y la tripulación.
 
-—He dirigido mantenimiento y actualizaciones desde hace mucho tiempo. He desarrollado cierto apego por la Alejandro. Y esta que quizás sea su misión...
+—He dirigido mantenimiento y actualizaciones desde hace mucho tiempo. He atendido esta nave en muchas ocasiones. Reconozco que he desarrollado cierto apego por la Alejandro. Y esta que quizás sea su misión...
 
 —¿Final? cuidado Varela, soy el oficial al mando y quien debe aprobar su transferencia.
 
-—Su misión más extraordinaria, Señor.
+—Su misión más extraordinaria, señor.
 
 —Sí, tal vez lo sea.
 
-—No creo que me necesiten, Señor. Hicimos un buen trabajo preparándola. Quizás sea mejor olvidarlo.
+—No creo que me necesiten, señor. Hicimos un buen trabajo preparándola. Quizás sea mejor olvidarlo.
 
 —Espero que no, pero si requiero mantenimiento prefiero contar con usted. Todavía no dispongo de un jefe de ingenieros.
 
-—Jefe de ingenieros. Sí Señor, gracias Señor.
+—Jefe de ingenieros. Sí señor, gracias señor.
 
-—Bien, Jefe Varela, la primera orden deje de decirme Señor y diríjase a mí como Capitán.
+—Bien, Jefe Varela, la primera orden deje de decirme señor y diríjase a mí como capitán.
 
-—Si, Capitán.
+—Si, capitán.
 
-Varela dirige al Capitan hasta una pequeña consola empotrada en el mamparo. No parecía importante. Precisamente ésa era la idea. Las ceremonias solemnes servían para impresionar visitantes. Las naves preferían las cosas prácticas. Varela apoyó la mano sobre el lector biométrico. Una luz azul recorrió la superficie.
+Varela dirige al capitán hasta una pequeña consola empotrada en el mamparo. No parecía importante. Precisamente ésa era la idea. Las ceremonias solemnes servían para impresionar visitantes. Las naves preferían las cosas prácticas. Varela apoyó la mano sobre el lector biométrico. Una luz azul recorrió la superficie.
 
 —Especialista Varela autorizado.
 
@@ -318,23 +318,23 @@ El especialista activó el terminal.
 
 —Computadora de mando, iniciar transferencia de autoridad.
 
-—Transferencia de mando solicitada. —La respuesta llegó de inmediato.
+*—Transferencia de mando solicitada.* —La respuesta llegó de inmediato.
 
-—Identifique comandante entrante.
+*»Identifique comandante entrante.*
 
 —Capitán Cho.
 
-—Identidad confirmada. —La computadora permaneció en silencio durante un segundo.
+*»Identidad confirmada.* —La computadora permaneció en silencio durante un segundo.
 
-—Verificando autorización autorización. —Pausa.
+*—Verificando autorización autorización.* —Pausa.
 
-—Autorización validada.
+*»Autorización validada.*
 
 La consola cambió de color de azul a blanco.
 
-—Responsable actual de la nave: Especialista Varela.
+*—Responsable actual de la nave: Especialista Varela.*
 
-—Confirmar transferencia.
+*»Confirmar transferencia.*
 
 Cho quiso notar en Varela una nostálgica vacilación. No mucho, pero le agradaba ese gesto. Treinta años viendo aquella nave entrar y salir de puerto. Miles de personas embarcando. Miles de personas regresando. La Alejandro nunca había sido suya. Pero durante mucho tiempo había sentido algo parecido. Finalmente asintió.
 
@@ -342,11 +342,11 @@ Cho quiso notar en Varela una nostálgica vacilación. No mucho, pero le agradab
 
 —*Transferencia aceptada.*
 
-*—Responsabilidad operativa transferida.*
+*»Responsabilidad operativa transferida.*
 
-*—Códigos de mando transferidos.*
+*»Códigos de mando transferidos.*
 
-*—Autoridad final de la nave asignada al capitán Cho.*
+*»Autoridad final de la nave asignada al capitán Cho.*
 
 —Bienvenido a bordo, capitán. La nave es suya.
 
@@ -450,11 +450,11 @@ El oficial de operaciones revisó su consola.
 
 —Todos los departamentos listos.
 
-—Tripulación embarcada.
+»Tripulación embarcada.
 
-—Reactores nominales.
+»Reactores nominales.
 
-—Sin incidencias.
+»Sin incidencias.
 
 Cho asintió.
 
@@ -480,7 +480,7 @@ Los indicadores cambiaron de color. Uno a uno.
 
 —Constrictores liberados.
 
-—Soltando amarras secundarias.
+»Soltando amarras secundarias.
 
 Otro instante. Otra serie de luces verdes.
 
@@ -510,17 +510,17 @@ Durante unos segundos la enorme masa de la Alejandro pareció permanecer inmóvi
 
 —Dos horas veinte minutos, Señor. ¿Puedo preguntar a donde nos dirigimos?
 
-—A la estación Novogord
+—A la estación Novogord.
 
-—Preferiría alejarme un poco más de este sistema, Señor. La estación Novogord orbita una estrella enana, y me sentiría más seguro con un mayor gradiente gravitacional. Lograremos un salto más suave.
+—Preferiría alejarme un poco más de este sistema, señor. La estación Novogord orbita una estrella enana, y me sentiría más seguro con un mayor gradiente gravitacional. Lograremos un salto más suave.
 
 —¿Cuánto más?
 
-—Quizás, unas cuatro horas, Señor. —Cho se sintió complacido con la respuesta del navegante.
+—Quizás, unas cuatro horas, señor. —Cho se sintió complacido con la respuesta del navegante.
 
 —Oficial, reúna a todos en la sala de situación en diez minutos.
 
-—Si, Señor.
+—Si, señor.
 
 ---
 
@@ -568,7 +568,7 @@ Cho amplió el mapa.
 
 El navegante asintió.
 
-—Eso, y porque los narimi no dejan pasar a casi nadie.
+—Eso, y porque los narimis no dejan pasar a casi nadie.
 
 —Eso también. —Cho señaló la frontera.
 
@@ -684,7 +684,7 @@ Cho observó el esquema técnico que acababa de aparecer sobre la mesa.
 
 —Entonces sabemos cómo funcionan.
 
-—Sabemos cómo deberían funcionar —corrigió la doctora— y ahí está el problema.
+—Sabemos cómo deberían funcionar, —corrigió la doctora— y ahí está el problema.
 
 Señaló el mapa de la Confluencia suspendido sobre la mesa.
 
@@ -702,7 +702,7 @@ Varela apoyó ambas manos sobre la mesa.
 
 —Entonces, estamos de acuerdo.
 
-—Pero, pretendo que entiendan el riesgo. Esos campos son una tecnología en adopción, hace pocos año eran solamente teoría.
+—Pero, pretendo que entiendan el riesgo. Esos campos son una tecnología en adopción, hace pocos años eran solamente teoría.
 
 —Con el debido respeto, doctora, si esperamos a comprender completamente una tecnología antes de usarla, todavía estaríamos viajando en cohetes químicos.
 
@@ -786,7 +786,7 @@ Varela señaló al navegante con la taza.
 
 —Una de ellas incluía una carrera de vehículos de servicio.
 
-—La gravedad era baja.
+—Fue en baja gravedad.
 
 —Precisamente ése era el problema.
 
@@ -802,13 +802,13 @@ Patel observó alternativamente a ambos.
 
 Se acerca un hombre adulto, con aire nativo americano con un café en su bandeja. Patel lo observa y se queda un par de segundos petrificada.
 
-—Por supuesto, ¿es usted?
+—Por supuesto, ¿es usted...?
 
 —Depende de si debo una revisión bibliográfica. Pero normalmente suelo ser yo.
 
 —¿Dr. Takoda Sinclair?
 
-El hombre asintió. Maarten levantó la vista.
+El hombre asintió. Maarten, el navegante, levantó la vista.
 
 —¿Lo conoce?
 
@@ -888,7 +888,7 @@ Takoda Sinclair observó durante unos segundos la representación de la Confluen
 
 El silencio regresó durante unos segundos. Fue Patel quien volvió a romperlo.
 
-—Van der Meer.
+—Maarten Van der Meer.
 
 —¿Sí?
 
@@ -1002,7 +1002,7 @@ Cho soltó una breve carcajada.
 
 —Entonces sigan.
 
-Cho observó a los tres. La doctora nueva. El ingeniero recién reclutado. El navegante silencioso. Gente competente. Gente que podría haber elegido destinos más seguros.
+Cho observó a los cuatro. La doctora nueva. El ingeniero recién reclutado. El navegante silencioso. El eminente xenobiólogo. Gente competente. Gente que podría haber elegido destinos más seguros.
 
 —¿Y usted? —preguntó finalmente Patel.
 
@@ -1022,7 +1022,7 @@ Nadie respondió. No porque estuvieran en desacuerdo. Sino porque aquella respue
 
 ---
 
-Un sonido agudo interrumpió a los tripulantes. No es una alarma de gravedad, pero sí algo a lo que prestar atención. Varela dejó la taza sobre la mesa antes incluso de leer el mensaje.
+Un sonido agudo interrumpió a los tripulantes. No es una alarma de importancia, pero sí algo a lo que prestar atención. Varela dejó la taza sobre la mesa antes incluso de leer el mensaje.
 
 —¿Qué ocurre? —preguntó Patel.
 
@@ -1064,15 +1064,13 @@ El navegante soltó una pequeña risa.
 
 —¿Entonces?
 
-—Porque ahora tengo que averiguar quién fue el genio que decidió que una compuerta exterior era una recomendación y no una orden.
+—Porque ahora tengo que averiguar quién fue el genio que decidió que asegurar una compuerta exterior era una recomendación y no una orden.
 
 Cho ocultó una sonrisa.
 
 —¿Puede esperar?
 
-—Sí.
-
-—¿Quiere que espere?
+—Sí. ¿Quiere que espere?
 
 —No. Mejor vaya.
 
@@ -1104,13 +1102,13 @@ Cuando llegaron al puente, Varela ya había regresado. Había resuelto el incide
 
 —Coordenadas alcanzadas, capitán —respondió Maarten.
 
-—Gradiente gravitacional nominal.
+»Gradiente gravitacional nominal.
 
-—Destino confirmado.
+»Destino confirmado.
 
-—Correlación cuántica preparada.
+»Correlación cuántica preparada.
 
-—Todos los sistemas listos para tránsito.
+»Todos los sistemas listos para tránsito.
 
 —Proceda —asintió Cho.
 
@@ -1122,37 +1120,37 @@ En algún lugar cerca de Novogord esperaba una partícula. Aquí, otra. Separada
 
 —Correlación estable.
 
-—Destino enlazado.
+»Destino enlazado.
 
-—Iniciando crecimiento.
+»Iniciando crecimiento.
 
-Nada ocurrió en el puente. Porque el trabajo real sucedía en una región del espacio que acababa de replegarse sobre sí misma. Desde la perspectiva de los observadores, y en las pantallas de la Alejandro, parecía existir en dos ubicaciones diferentes: una cerca de Novogord y otra en el corazón de la nave. Pero aquella distinción era una ficción útil para la mente humana. Para el puente no existían origen y destino. No existían dos extremos. Existía una única estructura manifestándose simultáneamente en ambos. Ningún observador externo habría podido determinar dónde había aparecido primero. El fenómeno no poseía un «aquí» ni un «allí», poseía únicamente un «ahora».
+Nada ocurrió en el puente. Porque el trabajo real sucedía en una región del espacio que acababa de replegarse sobre sí misma. Desde la perspectiva de los observadores, y en las pantallas de la Alejandro, parecía existir en dos ubicaciones diferentes: una cerca de Novogord y otra en el corazón de la nave. Pero aquella distinción era una ficción útil para la mente humana. Para el puente de salto no existían origen y destino. No existían dos extremos. Existía una única estructura manifestándose simultáneamente en ambos. Ningún observador externo habría podido determinar dónde había aparecido primero. El fenómeno no poseía un «aquí» ni un «allí», poseía únicamente un «ahora».
 
 La misma burbuja infinitesimal acababa de emerger alrededor de las coordenadas de partida, en el núcleo de kenogravedad, y de llegada en Novogord. Más pequeña que un átomo.
 
 —Burbuja remota confirmada.
 
-—Destino estable.
+»Destino estable.
 
-—Gradiente gravitacional apropiado.
+»Gradiente gravitacional apropiado.
 
-—Tensiones nominales.
+»Tensiones nominales.
 
-—El núcleo responde correctamente.
+»El núcleo responde correctamente.
 
-—Expansión en curso.
+»Expansión en curso.
 
-—Expansión sincronizada.
+»Expansión sincronizada.
 
 La esfera comenzó a crecer lentamente y acelerando. La rojiza membrana atravesó mamparos, cubiertas, equipos, personas a gran velocidad. Como si nada material pudiera impedirle el paso. Tenues vibraciones subsónicas recorrieron los pasillos de la nave como si con un suave espasmo la nave se acomodara a su nuevo universo. Patel cerró los ojos durante el instante que la membrana atravesó su cuerpo.
 
 Por otro lado Takoda observaba en silencio. Toda su vida había estudiado la expansión de la vida fuera de la Tierra. Había dedicado décadas a catalogar ecosistemas de mundos que jamás había visitado. Había dirigido expediciones robotizadas a sistemas cuyo cielo nunca había contemplado con sus propios ojos. Y, sin embargo, hasta aquel momento seguía viviendo en el mismo sistema donde había nacido la humanidad. Sintió la membrana atravesar su cuerpo. No fue agradable, pero tampoco desagradable. Simplemente resultó imposible confundirlo con ninguna otra sensación.
 
-La esfera continuó creciendo. Atravesó cubiertas, mamparos, equipos, personas, hasta envolver completamente la nave. Takoda se descubrió sonriendo, no pudo evitarlo. Por primera vez en cuarenta y siete años, el universo conocido terminaba allí.
+La esfera continuó creciendo. Atravesó cubiertas, mamparos, equipos, personas, hasta envolver completamente la nave. Takoda se descubrió sonriendo, no pudo evitarlo. Por primera vez en cuarenta y siete años, el universo conocido terminaba allí, en esa burbuja.
 
-Al otro lado no esperaba una teoría, ni simulaciones, ni reportes. Lo esperaban las estrellas. La estrellas de verdad
+Al otro lado no esperaba una teoría, ni simulaciones, ni reportes. Lo esperaban las estrellas. La estrellas de verdad.
 
-—Sigo odiando esta parte.
+—Sigo odiando esta parte —comento la doctora Patel.
 
 —¿Náuseas? —preguntó Cho.
 
@@ -1168,7 +1166,7 @@ La esfera siguió creciendo. Cubierta tras cubierta, compartimento tras comparti
 
 —Sincronización completa.
 
-—Puente estable.
+»Puente estable.
 
 Durante unos segundos no ocurrió nada. La nave permaneció inmóvil. Las estrellas tampoco parecían haberse movido. Maarten observó sus lecturas.
 
@@ -1198,9 +1196,9 @@ Patel exhaló despacio, todavía con el pulso acelerado. A pesar del vértigo, s
 
 —Tránsito completado.
 
-—Desfase temporal insignificante, relojes internos corregidos.
+»Desfase temporal insignificante, relojes internos corregidos.
 
-—Astrometría estelar confirma posición.
+»Astrometría estelar confirma posición.
 
 Maarten revisó las últimas lecturas. Después asintió.
 
@@ -1270,16 +1268,22 @@ En las pantallas apareció una pequeña enana rojiza. Modesta. Poco impresionant
 
 Maarten amplió un esquema orbital.
 
-—Una estrella masiva te permite construir mejores soluciones de tránsito, para ir.  
-»Pero también te obliga a recorrer grandes distancias para escapar de su pozo gravitatorio.  
+—Una estrella masiva te permite construir mejores soluciones de tránsito, para ir.
+
+»Pero también te obliga a recorrer grandes distancias para escapar de su pozo gravitatorio.
+
 »Una enana es mucho más indulgente.
 
 Varela asintió inmediatamente.
 
-—Menor consumo.  
-»Menor tiempo de aproximación.  
-»Menor tiempo de salida.  
-»Más tráfico.  
+—Menor consumo.
+
+»Menor tiempo de aproximación.
+
+»Menor tiempo de salida.
+
+»Más tráfico.
+
 »Quizás las naves deban alejarse más de sus estrellas en su punto de origen. Pero una vez aquí, el tránsito es rápido. Y más rápido y seguro para salir. —concluyó Maarten
 
 —Exactamente.
