@@ -5,7 +5,7 @@
 
 ### El Camino sin Retorno
 
-La Amundsen permanecía unida al transporte mediante las amarras mecánicas. Ambas naves habían alcanzado la posición prevista y los últimos cálculos de navegación estaban completos. A su alrededor, la membrana negra del puente temporal terminaba de expandirse, aislándolas del resto del universo.
+La *Amundsen* permanecía unida al transporte mediante las amarras mecánicas. Ambas naves habían alcanzado la posición prevista y los últimos cálculos de navegación estaban completos. A su alrededor, la membrana negra del puente temporal terminaba de expandirse, aislándolas del resto del universo.
 
 En el puente, Selkar supervisaba los indicadores de estabilidad mientras los ingenieros comprobaban por última vez los sistemas de propulsión.
 
@@ -17,7 +17,7 @@ Rheakar observó los indicadores.
 
 »Enciendan propulsores.
 
-Los propulsores comenzaron a trabajar. Las amarras se tensaron y la Amundsen inició lentamente su recorrido, arrastrando el transporte hacia el destino.
+Los propulsores comenzaron a trabajar. Las amarras se tensaron y la *Amundsen* inició lentamente su recorrido, arrastrando el transporte hacia el destino.
 
 —Empuje nominal. Integridad estable.
 
@@ -35,7 +35,7 @@ Rheakar asintió.
 
 Rheakar activó el canal con el transporte.
 
-—Transporte, aquí Amundsen. ¿Cómo están?
+—Transporte, aquí *Amundsen*. ¿Cómo están?
 
 —Bien, capitán. Los pasajeros están tranquilos, aunque debo admitir que estamos algo nerviosos. Nunca habíamos atravesado un puente de estos. Es como atravesar un túnel sin luz y ninguna referencia.
 
@@ -149,7 +149,7 @@ Rheakar observó la representación de ambas naves.
 
 Seguían unidas.
 
-El transporte continuaba detrás de la Amundsen, sujeto por las amarras mecánicas.
+El transporte continuaba detrás de la *Amundsen*, sujeto por las amarras mecánicas.
 
 —¿Podemos recuperar el empuje?
 
@@ -173,7 +173,7 @@ Rheakar lo observó.
 
 —Explíquese.
 
-—Sin la masa adicional, la Amundsen recuperaría capacidad de aceleración. Reduciríamos el consumo y podríamos completar el tránsito antes de que la integridad alcance valores críticos.
+—Sin la masa adicional, la *Amundsen* recuperaría capacidad de aceleración. Reduciríamos el consumo y podríamos completar el tránsito antes de que la integridad alcance valores críticos.
 
 —¿Y el transporte?
 
@@ -239,7 +239,7 @@ Rheakar lo observó.
 
 Un ingeniero examinó los parámetros.
 
-—Los propulsores no soportarán ese régimen. Ya se encuentran al límite. Me gustaría que la Formosa realice las simulaciones.
+—Los propulsores no soportarán ese régimen. Ya se encuentran al límite. Me gustaría que la *Formosa* realice las simulaciones.
 
 —Lo sé. Pero estamos por nuestra cuenta.
 
@@ -263,7 +263,7 @@ Rheakar asintió.
 
 Los propulsores se apagaron. La aceleración desapareció.
 
-—¿Amundsen? ¿Siguen ahí que sucede?
+—¿*Amundsen*? ¿Siguen ahí que sucede?
 
 —Estamos realizando maniobras para estabilizar el puente.
 
@@ -311,7 +311,7 @@ Un nuevo pulso recorrió los sistemas. Los indicadores de temperatura se elevaro
 
 —Redistribuyan el empuje.
 
-Los ingenieros modificaron la secuencia, repartiendo la carga entre los propulsores restantes. La Amundsen continuó avanzando, aunque cada impulso exigía más a los sistemas que todavía respondían.
+Los ingenieros modificaron la secuencia, repartiendo la carga entre los propulsores restantes. La *Amundsen* continuó avanzando, aunque cada impulso exigía más a los sistemas que todavía respondían.
 
 —El puente se recupera adecuadamente entre pulsos.
 
@@ -375,7 +375,7 @@ Los indicadores de maniobra comenzaron a encenderse.
 
 —Incorpórenlo a la secuencia —ordenó Selkar.
 
-La Amundsen continuó avanzando.
+La *Amundsen* continuó avanzando.
 
 ---
 
@@ -433,7 +433,7 @@ Las amarras continuaban unidas.
 
 —Ejecute.
 
-La Amundsen entregó todo el empuje que le quedaba.
+La *Amundsen* entregó todo el empuje que le quedaba.
 
 Las alarmas se multiplicaron.
 
@@ -461,7 +461,7 @@ Las pantallas parpadearon.
 
 —¡Selkar!
 
-La navegante no respondió. La membrana comenzó a desvanecerse. Después desapareció. Los instrumentos se apagaron. Y la Amundsen quedó en silencio.
+La navegante no respondió. La membrana comenzó a desvanecerse. Después desapareció. Los instrumentos se apagaron. Y la *Amundsen* quedó en silencio.
 
 ---
 
@@ -521,7 +521,7 @@ Rheakar soltó lentamente el aire.
 
 Poco después, los sistemas auxiliares comenzaron a responder. La iluminación de emergencia recuperó intensidad y algunas consolas volvieron a encenderse.
 
-—Transporte, aquí Amundsen. ¿Siguen con nosotros?
+—Transporte, aquí *Amundsen*. ¿Siguen con nosotros?
 
 —Sí, capitán. Estamos afuera.
 
@@ -543,7 +543,7 @@ Rheakar volvió la cabeza.
 
 —¿Qué ha dicho?
 
-—¡La flota, capitán! ¡La Alejandro y las demás!
+—¡La flota, capitán! ¡La *Alejandro* y las demás!
 
 Selkar abandonó su consola y se acercó al ventanal.
 
@@ -565,9 +565,9 @@ Había dado todas las órdenes que podía dar. Ahora solamente quedaba esperar a
 
 —Bienvenidos al espacio normal. Con su permiso, vamos a remolcarlos hasta nuestros puertos.
 
-La comunicación llegó acompañada de una imagen de la flota. Desde las ventanas del transporte, los peregrinos comenzaron a distinguir las naves que se aproximaban. Primero reconocieron a la Amundsen, todavía unida a ellos mediante las amarras mecánicas. Después aparecieron las otras corbetas y las dos fragatas.
+La comunicación llegó acompañada de una imagen de la flota. Desde las ventanas del transporte, los peregrinos comenzaron a distinguir las naves que se aproximaban. Primero reconocieron a la *Amundsen*, todavía unida a ellos mediante las amarras mecánicas. Después aparecieron las otras corbetas y las dos fragatas.
 
-Y finalmente, la Alejandro.
+Y finalmente, la *Alejandro*.
 
 Al principio algunos creyeron que se trataba de una estación espacial. Su silueta ocupaba una extensión considerable del campo visual y, a medida que se acercaban, comenzaron a distinguir estructuras que no esperaban encontrar en una nave: grandes hangares, plataformas de servicio, compuertas de dimensiones extraordinarias y numerosas luces distribuidas a lo largo del casco.
 
@@ -581,7 +581,7 @@ Uno de los peregrinos se acercó al ventanal.
 
 El capitán del transporte observó la imagen que acababa de aparecer en su consola. Reconoció la insignia de la Alianza Sagitario y la identificación del crucero.
 
-—Es la Alejandro.
+—Es la *Alejandro*.
 
 —¿La que nos habló cuando estábamos atrapados?
 
@@ -589,17 +589,17 @@ El capitán del transporte observó la imagen que acababa de aparecer en su cons
 
 Durante unos instantes nadie dijo nada.
 
-Habían pasado días contemplando la Amundsen desde sus ventanas. Les había parecido una nave formidable, mucho mayor que su viejo transporte. Ahora, al verla avanzar junto al crucero, comprendieron que apenas habían conocido una pequeña parte de aquella expedición.
+Habían pasado días contemplando la *Amundsen* desde sus ventanas. Les había parecido una nave formidable, mucho mayor que su viejo transporte. Ahora, al verla avanzar junto al crucero, comprendieron que apenas habían conocido una pequeña parte de aquella expedición.
 
-Las compuertas de uno de los hangares de la Alejandro comenzaron a abrirse.
+Las compuertas de uno de los hangares de la *Alejandro* comenzaron a abrirse.
 
-Un enjambre de remolcadores salió al espacio y se dirigió hacia las dos naves. Algunos se aproximaron al transporte mientras otros ocuparon posiciones alrededor de la Amundsen. Los equipos comprobaron los puntos de anclaje y, una vez aseguradas ambas embarcaciones, liberaron las amarras que las habían mantenido unidas durante el rescate.
+Un enjambre de remolcadores salió al espacio y se dirigió hacia las dos naves. Algunos se aproximaron al transporte mientras otros ocuparon posiciones alrededor de la *Amundsen*. Los equipos comprobaron los puntos de anclaje y, una vez aseguradas ambas embarcaciones, liberaron las amarras que las habían mantenido unidas durante el rescate.
 
-Por primera vez desde que se habían unido en el confinamiento, la Amundsen y el transporte dejaron de depender una de la otra.
+Por primera vez desde que se habían unido en el confinamiento, la *Amundsen* y el transporte dejaron de depender una de la otra.
 
 Los remolcadores comenzaron a guiarlas hacia el crucero.
 
-Desde las ventanas, los peregrinos observaron cómo la Alejandro crecía lentamente ante ellos. Las luces de sus hangares se hicieron más definidas. Pequeños vehículos de servicio circulaban alrededor de las compuertas y varias embarcaciones aguardaban su turno para ingresar.
+Desde las ventanas, los peregrinos observaron cómo la *Alejandro* crecía lentamente ante ellos. Las luces de sus hangares se hicieron más definidas. Pequeños vehículos de servicio circulaban alrededor de las compuertas y varias embarcaciones aguardaban su turno para ingresar.
 
 Uno de los viajeros contempló el movimiento durante unos segundos.
 
@@ -617,11 +617,11 @@ Y aquel puerto viajaba entre las estrellas.
 
 ---
 
-Los remolcadores condujeron ambas naves hacia hangares contiguos de la Alejandro. El transporte avanzaba lentamente hacia una abertura que parecía demasiado grande incluso para una nave de su tamaño.
+Los remolcadores condujeron ambas naves hacia hangares contiguos de la *Alejandro*. El transporte avanzaba lentamente hacia una abertura que parecía demasiado grande incluso para una nave de su tamaño.
 
 Desde el puente, su capitán observaba las maniobras con una mezcla de curiosidad y desconcierto.
 
-—Alejandro, aquí transporte. ¿A qué puerto debemos acoplarnos?
+—*Alejandro*, aquí transporte. ¿A qué puerto debemos acoplarnos?
 
 —No será necesario acoplarse. Vamos a recibirlos en uno de nuestros hangares interiores.
 
@@ -643,13 +643,13 @@ La nave cruzó lentamente el umbral del hangar. A ambos lados aparecieron plataf
 
 El transporte descendió suavemente hasta quedar inmovilizado sobre una plataforma de atraque.
 
-—Transporte, posición asegurada. Procederemos al cierre de las compuertas y la presurización del hangar. Bienvenidos a bordo de la Alejandro.
+—Transporte, posición asegurada. Procederemos al cierre de las compuertas y la presurización del hangar. Bienvenidos a bordo de la *Alejandro*.
 
 ---
 
 ### Las Cicatrices de la Victoria
 
-En el hangar contiguo, la Amundsen presentaba un aspecto muy diferente.
+En el hangar contiguo, la *Amundsen* presentaba un aspecto muy diferente.
 
 Los remolcadores la habían conducido hasta una plataforma de mantenimiento, donde permanecía completamente apagada. No había luces de navegación ni actividad visible en sus sistemas exteriores.
 
@@ -681,7 +681,7 @@ Cho estrechó su mano.
 
 El hombre asintió.
 
-—¿Y la Amundsen?
+—¿Y la *Amundsen*?
 
 Cho miró hacia las compuertas que comunicaban con el sector contiguo.
 
@@ -703,7 +703,7 @@ Cho lo observó unos segundos.
 
 Cuando terminó la recepción, Cho se dirigió al hangar contiguo acompañado por Malan y Varela.
 
-Las compuertas exteriores ya estaban cerradas y los indicadores de presión se aproximaban a los valores normales. Detrás de los ventanales de observación, la Amundsen descansaba sobre su plataforma.
+Las compuertas exteriores ya estaban cerradas y los indicadores de presión se aproximaban a los valores normales. Detrás de los ventanales de observación, la *Amundsen* descansaba sobre su plataforma.
 
 Varela se detuvo al verla.
 
@@ -725,7 +725,7 @@ Las señales de seguridad cambiaron de color.
 
 Las puertas interiores se abrieron y los primeros equipos de mantenimiento avanzaron hacia la corbeta. Otros comenzaron a preparar las conexiones de energía externa.
 
-Poco después se abrió una de las compuertas de la Amundsen.
+Poco después se abrió una de las compuertas de la *Amundsen*.
 
 Rheakar apareció acompañado por Selkar y varios oficiales narimi y sagitarianos.
 
@@ -733,13 +733,13 @@ Los primeros aplausos llegaron desde los equipos de mantenimiento que aguardaban
 
 En pocos segundos, el hangar entero estaba aplaudiendo.
 
-Técnicos, ingenieros, oficiales y personal de servicio interrumpieron sus tareas para recibirlos. Algunos levantaban los brazos. Otros golpeaban las palmas con entusiasmo. Los vítores resonaban entre las enormes estructuras del hangar, mezclándose con los silbidos y las voces de quienes habían seguido el rescate desde la Alejandro.
+Técnicos, ingenieros, oficiales y personal de servicio interrumpieron sus tareas para recibirlos. Algunos levantaban los brazos. Otros golpeaban las palmas con entusiasmo. Los vítores resonaban entre las enormes estructuras del hangar, mezclándose con los silbidos y las voces de quienes habían seguido el rescate desde la *Alejandro*.
 
-Los tripulantes de la Amundsen comenzaron a descender por la pasarela. Algunos sonrieron al encontrarse con aquella recepción. Otros parecían demasiado agotados para reaccionar inmediatamente. Habían pasado quince minutos luchando por mantener abierto un puente que amenazaba con colapsar, perdiendo propulsores y sacrificando sistemas hasta dejar su nave completamente inutilizada.
+Los tripulantes de la *Amundsen* comenzaron a descender por la pasarela. Algunos sonrieron al encontrarse con aquella recepción. Otros parecían demasiado agotados para reaccionar inmediatamente. Habían pasado quince minutos luchando por mantener abierto un puente que amenazaba con colapsar, perdiendo propulsores y sacrificando sistemas hasta dejar su nave completamente inutilizada.
 
 Y habían regresado. Con el transporte. Y con sus ochenta y cinco ocupantes.
 
-Rheakar se detuvo un instante al pie de la pasarela. Observó a los hombres y mujeres que los recibían. Después volvió la vista hacia la Amundsen, inmóvil sobre la plataforma, con sus flancos ennegrecidos y los propulsores destruidos.
+Rheakar se detuvo un instante al pie de la pasarela. Observó a los hombres y mujeres que los recibían. Después volvió la vista hacia la *Amundsen*, inmóvil sobre la plataforma, con sus flancos ennegrecidos y los propulsores destruidos.
 
 Selkar permaneció a su lado. Durante unos segundos ninguno habló. Los aplausos continuaban.
 
@@ -765,7 +765,7 @@ Después le extendió la mano. Rheakar correspondió al saludo, pero antes de qu
 
 El maestre tardó un instante en reaccionar. Finalmente, devolvió el abrazo. La ovación cobró fuerza y se prolongó durante un largo rato.
 
-Rheakar volvió la vista hacia la Amundsen.
+Rheakar volvió la vista hacia la *Amundsen*.
 
 —Me temo que exigimos a sus sistemas más de lo que podían soportar
 
@@ -775,7 +775,7 @@ Cho volvió a observar el casco ennegrecido.
 
 Rheakar no respondió inmediatamente.
 
-—La Amundsen es una gran nave, nos trajo a todos a casa. Pero ha pagado un precio considerable.
+—La *Amundsen* es una gran nave, nos trajo a todos a casa. Pero ha pagado un precio considerable.
 
 —Las naves pueden repararse, Rheakar.
 
@@ -791,7 +791,7 @@ El ingeniero contempló la corbeta.
 
 —Sí, capitán. Permítanos energizar la nave y comenzar los diagnósticos.
 
-Varela se dirigió hacia los equipos de mantenimiento, que ya comenzaban a trabajar alrededor de la Amundsen.
+Varela se dirigió hacia los equipos de mantenimiento, que ya comenzaban a trabajar alrededor de la *Amundsen*.
 
 Cho volvió su atención hacia Rheakar.
 
@@ -799,7 +799,7 @@ Cho volvió su atención hacia Rheakar.
 
 ---
 
-Helena había permanecido cerca de la pasarela, observando el reencuentro entre Cho y Rheakar. Cuando la ovación comenzó a disminuir, distinguió a Selkar entre los oficiales que descendían de la Amundsen.
+Helena había permanecido cerca de la pasarela, observando el reencuentro entre Cho y Rheakar. Cuando la ovación comenzó a disminuir, distinguió a Selkar entre los oficiales que descendían de la *Amundsen*.
 
 Se acercó sin esperar a que la navegante terminara de saludar a sus compañeros.
 
@@ -837,7 +837,7 @@ Helena abrió la boca para responder. Después la cerró.
 
 —¡Cinco minutos interminables!
 
-Por primera vez desde que había descendido de la Amundsen, Selkar dejó escapar una pequeña sonrisa.
+Por primera vez desde que había descendido de la *Amundsen*, Selkar dejó escapar una pequeña sonrisa.
 
 —Lo siento, doctora.
 
@@ -859,7 +859,7 @@ No intervino.
 
 Helena seguía hablando con Selkar, que por primera vez parecía haber olvidado durante unos instantes las formalidades de su cargo.
 
-Rahal volvió la vista hacia la Amundsen.
+Rahal volvió la vista hacia la *Amundsen*.
 
 La corbeta estaba destrozada.
 
@@ -896,7 +896,7 @@ Cho guardó silencio.
 
 —Le confié el mando operativo durante una misión de rescate. La autoridad sobre la nave y su tripulación continuó siendo mía y de su capitán.
 
-Rahal volvió a contemplar la Amundsen en su pantalla.
+Rahal volvió a contemplar la *Amundsen* en su pantalla.
 
 —Una nave que ahora necesitará reparaciones considerables.
 
@@ -954,7 +954,7 @@ Rahal sostuvo su mirada.
 
 Cho tardó unos segundos en responder.
 
-—Almirante, no arriesgué la Amundsen porque creyera que sus tripulantes eran prescindibles. La arriesgué porque ellos comprendían los riesgos y decidieron asumirlos para salvar a otras personas.
+—Almirante, no arriesgué la *Amundsen* porque creyera que sus tripulantes eran prescindibles. La arriesgué porque ellos comprendían los riesgos y decidieron asumirlos para salvar a otras personas.
 
 —La responsabilidad de esa decisión sigue siendo suya.
 
@@ -982,7 +982,7 @@ El silencio se prolongó.
 
 —Pero si alguna vez encuentro ese límite —continuó Cho—, espero reconocerlo antes de cruzarlo.
 
-La almirante volvió la vista hacia la Amundsen.
+La almirante volvió la vista hacia la *Amundsen*.
 
 —Eso espero yo también, capitán.
 
@@ -1010,7 +1010,7 @@ Cho esbozó una leve sonrisa.
 
 ### Los Caminos de la Fe
 
-Los peregrinos habían sido trasladados a una de las salas de recepción de la Alejandro. El lugar era considerablemente más amplio que cualquier estancia de su transporte. Algunos permanecían sentados, descansando después del reconocimiento médico. Otros conversaban en pequeños grupos mientras el personal de servicio distribuía bebidas y alimentos.
+Los peregrinos habían sido trasladados a una de las salas de recepción de la *Alejandro*. El lugar era considerablemente más amplio que cualquier estancia de su transporte. Algunos permanecían sentados, descansando después del reconocimiento médico. Otros conversaban en pequeños grupos mientras el personal de servicio distribuía bebidas y alimentos.
 
 Por costumbre, prestaron poca atención a la membrana amarilla que recorrió la nave. La flota había reanudado su marcha y se encontraba ahora a un salto del Faro.
 
@@ -1146,7 +1146,7 @@ La conversación continuó durante algunos minutos. Rahal formuló preguntas sob
 
 Finalmente, la almirante dio por concluido el encuentro.
 
-—La Alejandro les proporcionará alojamiento y asistencia durante el trayecto. Su nave estará lista al llegar al Faro.
+—La *Alejandro* les proporcionará alojamiento y asistencia durante el trayecto. Su nave estará lista al llegar al Faro.
 
 —Le estamos muy agradecidos, almirante.
 
@@ -1308,7 +1308,7 @@ Helena permaneció en silencio.
 
 —¿Y cómo justifica ese riesgo ante ellas?
 
-Rheakar contempló la Amundsen.
+Rheakar contempló la *Amundsen*.
 
 —No estoy seguro de poder hacerlo.
 

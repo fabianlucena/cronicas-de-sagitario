@@ -16,19 +16,19 @@ Author: Fabian Lucena
 
 > A quien pueda escucharnos, requerimos ayuda inmediata.
 >
-> Ésta es la fragata diplomática Santa Sofía.
+> Ésta es la fragata diplomática *Santa Sofía*.
 >
 > Estamos bajo ataque.
 >
-> La fragata narimi Ojos de Ohmán ha sufrido daños catastróficos.
+> La fragata narimi *Ojos de Ohmán* ha sufrido daños catastróficos.
 >
 > Repetimos:
 >
-> Ojos de Ohmán ha caído.
+> *Ojos de Ohmán* ha caído.
 >
 > Logramos rescatar al embajador narimi Virgilio Aresh y a varios sobrevivientes.
 >
-> Las corbetas Lanza de Ithar y Brazo de Shar cubren nuestra retirada.
+> Las corbetas *Lanza de Ithar* y *Brazo de Shar* cubren nuestra retirada.
 >
 > Hemos perdido contacto con ellas.
 >
@@ -92,7 +92,7 @@ Era una grabación de voz. El Almirante observó al capitán Cho como inspeccion
 
 —¿Qué nave me otorgarán?
 
-—La Alejandro. Su cuerpo de mando ha pasado al nuevo crucero Mont Blanc.
+—La *Alejandro*. Su cuerpo de mando ha pasado al nuevo crucero Mont Blanc.
 
 —¿Campos de amortiguación?, es una tecnología compleja.
 
@@ -104,7 +104,7 @@ Era una grabación de voz. El Almirante observó al capitán Cho como inspeccion
 
 La lanzadera abandonó la ruta de aproximación principal y comenzó a describir una curva suave alrededor de la estación orbital. Cho observó en silencio, dirigió su rostro directo hacia la ventana y al estar seguro que nadie lo veía dibujo una sonrisa, un anhelo que ni siquiera él sabía que tenía. La estación ocupa buena parte del campo visual. Muelles de carga, anillos habitacionales, plataformas de mantenimiento y cientos de puntos luminosos moviéndose entre remolcadores, transportes y naves de servicio. Una verdadera ciudad espacial.
 
-Y allí, suspendida junto a uno de los brazos exteriores, estaba la nave. La Alejandro. Cho la conocía por los informes. También por su reputación. Había participado en operaciones de frontera, campañas de escolta y misiones de exploración durante décadas. Una de las más famosas de la flota, pocos oficiales discutían su prestigio.
+Y allí, suspendida junto a uno de los brazos exteriores, estaba la nave. La *Alejandro*. Cho la conocía por los informes. También por su reputación. Había participado en operaciones de frontera, campañas de escolta y misiones de exploración durante décadas. Una de las más famosas de la flota, pocos oficiales discutían su prestigio.
 
 El casco reflejaba la luz de la estación en superficies impecables. Bajo la insignia del agujero negro supermasivo de la Alianza podían leerse las palabras: *«Hacia un destino fraterno gravitamos en solidaridad.»* Más adelante, pintado cerca de las compuertas principales, otro lema mucho más sencillo identificaba específicamente a la nave *«Nadie queda atrás.»* Cho no pudo evitar una leve sonrisa. Nunca un lema había encajado tan bien con una misión. A simple vista resultaba imposible distinguir las modificaciones recientes. Solamente un observador experto habría notado que varias secciones del blindaje no pertenecían exactamente al mismo lote de fabricación. Se habían reemplazado cubiertas completas tras daños sufridos en pasados combates. Otras secciones habían sido reconstruidas durante las sucesivas modernizaciones. La nave conservaba sus cicatrices. Pero las llevaba con orgullo.
 
@@ -122,7 +122,7 @@ La lanzadera ingresó y se posó en el muelle interior presurizado. Los cierres 
 
 Ambos se estrecharon la mano.
 
-—Bienvenido a la Alejandro.
+—Bienvenido a la *Alejandro*.
 
 Cho observó el corredor. Había personal técnico en plena actividad. Equipos de calibración distribuidos cuidadosamente por los pasillos. Drones de inspección que se movían autónomamente. Pantallas de diagnóstico abiertas. Nada transmitía improvisación. Todo parecía formar parte de una operación cuidadosamente planificada.
 
@@ -208,7 +208,7 @@ Continuaron caminando.
 
 —Nunca tuve una comisión de tanto tiempo como para desarrollar ese nivel de apego.
 
-—No es el tiempo, es la nave. Y en unas pocas semanas lo vera. La Alejandro es ese tipo de nave.
+—No es el tiempo, es la nave. Y en unas pocas semanas lo vera. La *Alejandro* es ese tipo de nave.
 
 —¿Mucha nostalgia al abandonar la nave?
 
@@ -232,13 +232,13 @@ Llegaron ante un ascensor. Las puertas se abrieron. Antes de entrar, el especial
 
 —¿Sí?
 
-—La mayoría de ellos está convencida de que la Alejandro sigue siendo la mejor nave de la flota.
+—La mayoría de ellos está convencida de que la *Alejandro* sigue siendo la mejor nave de la flota.
 
 —¿Y usted?
 
 El especialista tardó apenas un segundo.
 
-—La Alejandro y el Mont Blanc tienen el mismo corazón.
+—La *Alejandro* y el Mont Blanc tienen el mismo corazón.
 
 —¿El mismo motor?
 
@@ -278,7 +278,7 @@ Varela se paró nervioso frente al capitán. Cho lo notó.
 
 —¿Es una petición formal para formar parte de la tripulación? Debo preguntar su motivación. —Ahora sí que tenía sentido el ensayado discurso de la nave y la tripulación.
 
-—He dirigido mantenimiento y actualizaciones desde hace mucho tiempo. He atendido esta nave en muchas ocasiones. Reconozco que he desarrollado cierto apego por la Alejandro. Y esta que quizás sea su misión...
+—He dirigido mantenimiento y actualizaciones desde hace mucho tiempo. He atendido esta nave en muchas ocasiones. Reconozco que he desarrollado cierto apego por la *Alejandro*. Y esta que quizás sea su misión...
 
 —¿Final? cuidado Varela, soy el oficial al mando y quien debe aprobar su transferencia.
 
@@ -310,7 +310,7 @@ Cho observó la consola.
 
 Varela señaló la consola.
 
-—Veamos, la Alejandro todavía cree que es mía.
+—Veamos, la *Alejandro* todavía cree que es mía.
 
 Cho sonrió.
 
@@ -340,7 +340,7 @@ La consola cambió de color de azul a blanco.
 
 *»Confirmar transferencia.*
 
-Cho quiso notar en Varela una nostálgica vacilación. No mucho, pero le agradaba ese gesto. Treinta años viendo aquella nave entrar y salir de puerto. Miles de personas embarcando. Miles de personas regresando. La Alejandro nunca había sido suya. Pero durante mucho tiempo había sentido algo parecido. Finalmente asintió.
+Cho quiso notar en Varela una nostálgica vacilación. No mucho, pero le agradaba ese gesto. Treinta años viendo aquella nave entrar y salir de puerto. Miles de personas embarcando. Miles de personas regresando. La *Alejandro* nunca había sido suya. Pero durante mucho tiempo había sentido algo parecido. Finalmente asintió.
 
 —Confirmo.
 
@@ -376,7 +376,7 @@ Cho tuvo que admitir que era un buen argumento.
 
 ---
 
-Cho se dirigió a sus aposentos. Aposentos no es la palabra precisa. La estancia ocupaba una sección completa junto al sector de mando. Había sido diseñada cuando la Alejandro era una nave insignia y todavía conservaba esa cualidad difícil de describir que distingue a los espacios construidos para ejercer autoridad. No era ostentación. Es Magnanimidad.
+Cho se dirigió a sus aposentos. Aposentos no es la palabra precisa. La estancia ocupaba una sección completa junto al sector de mando. Había sido diseñada cuando la *Alejandro* era una nave insignia y todavía conservaba esa cualidad difícil de describir que distingue a los espacios construidos para ejercer autoridad. No era ostentación. Es Magnanimidad.
 
 El techo es más alto que en el resto de la nave. La ventana ocupa un amplio segmento del mamparo exterior. La mesa de trabajo permite desplegar mapas estelares de tamaño estratégico. Los muebles son funcionalmente sencillos, nada ostentoso pero tampoco minimalista. Todo construido para perdurar décadas. Cho dejó la chaqueta reglamentaria en el perchero situado junto a la entrada.
 
@@ -402,7 +402,7 @@ La respuesta llegó tan rápido que parecía preparada.
 
 —¿Ahora mismo?
 
-—La Alejandro está lista desde ayer.
+—La *Alejandro* está lista desde ayer.
 
 Cho sonrió.
 
@@ -510,7 +510,7 @@ El navegante observó el brillante disco de la estrella local visible en los sen
 
 —Motores de maniobra.
 
-Durante unos segundos la enorme masa de la Alejandro pareció permanecer inmóvil. Después comenzó a desplazarse. Lenta. Majestuosa. Como si la nave también estuviera despertando, algunos aseguran que oyeron un suspiro de la nave. Y por primera vez bajo el mando de Cho, la Alejandro abandonó el abrigo de la estación y volvió a las estrellas. Alejándose del Sol, buscando un punto óptimo para realizar el primer salto.
+Durante unos segundos la enorme masa de la *Alejandro* pareció permanecer inmóvil. Después comenzó a desplazarse. Lenta. Majestuosa. Como si la nave también estuviera despertando, algunos aseguran que oyeron un suspiro de la nave. Y por primera vez bajo el mando de Cho, la *Alejandro* abandonó el abrigo de la estación y volvió a las estrellas. Alejándose del Sol, buscando un punto óptimo para realizar el primer salto.
 
 —¿Cuánto hasta el punto de salto, navegante?— Cho sabía la respuesta, pero juzgó oportuno evaluar la tripulación de cabina.
 
@@ -628,7 +628,7 @@ Varela levantó la vista.
 
 Cho observó la grabación de la transmisión de auxilio proyectada sobre la mesa.
 
-—Si la Santa Sofía tenía razón... —señaló la frase:
+—Si la *Santa Sofía* tenía razón... —señaló la frase:
 
 > Han desplegado una red de campos de amortiguación.
 
@@ -1044,7 +1044,7 @@ El jefe de ingenieros ya había activado su terminal.
 
 —Parece que sí.
 
-Nadie sonrió. La Alejandro era una ciudad. Una fuga de atmósfera nunca era algo que ignorar. Varela recorrió los datos con la vista. Frunció el ceño. Luego volvió a fruncirlo. Finalmente resopló.
+Nadie sonrió. La *Alejandro* era una ciudad. Una fuga de atmósfera nunca era algo que ignorar. Varela recorrió los datos con la vista. Frunció el ceño. Luego volvió a fruncirlo. Finalmente resopló.
 
 —Increíble.
 
@@ -1104,7 +1104,7 @@ Guardó el terminal. Cho dejó la taza sobre la mesa.
 
 ---
 
-Cuando llegaron al puente, Varela ya había regresado. Había resuelto el incidente de presión y ahora observaba una cascada de diagnósticos procedentes de todos los sistemas, el nuevo generador campo amortiguador y del núcleo de kenogravedad. Aquél era el primer tránsito operacional de la Alejandro tras la actualización. No pensaba perderse ni una lectura.
+Cuando llegaron al puente, Varela ya había regresado. Había resuelto el incidente de presión y ahora observaba una cascada de diagnósticos procedentes de todos los sistemas, el nuevo generador campo amortiguador y del núcleo de kenogravedad. Aquél era el primer tránsito operacional de la *Alejandro* tras la actualización. No pensaba perderse ni una lectura.
 
 —Informe.
 
@@ -1132,7 +1132,7 @@ En algún lugar cerca de Novogord esperaba una partícula. Aquí, otra. Separada
 
 »Iniciando crecimiento.
 
-Nada ocurrió en el puente. Porque el trabajo real sucedía en una región del espacio que acababa de replegarse sobre sí misma. Desde la perspectiva de los observadores, y en las pantallas de la Alejandro, parecía existir en dos ubicaciones diferentes: una cerca de Novogord y otra en el corazón de la nave. Pero aquella distinción era una ficción útil para la mente humana. Para el puente de salto no existían origen y destino. No existían dos extremos. Existía una única estructura manifestándose simultáneamente en ambos. Ningún observador externo habría podido determinar dónde había aparecido primero. El fenómeno no poseía un «aquí» ni un «allí», poseía únicamente un «ahora».
+Nada ocurrió en el puente. Porque el trabajo real sucedía en una región del espacio que acababa de replegarse sobre sí misma. Desde la perspectiva de los observadores, y en las pantallas de la *Alejandro*, parecía existir en dos ubicaciones diferentes: una cerca de Novogord y otra en el corazón de la nave. Pero aquella distinción era una ficción útil para la mente humana. Para el puente de salto no existían origen y destino. No existían dos extremos. Existía una única estructura manifestándose simultáneamente en ambos. Ningún observador externo habría podido determinar dónde había aparecido primero. El fenómeno no poseía un «aquí» ni un «allí», poseía únicamente un «ahora».
 
 La misma burbuja infinitesimal acababa de emerger alrededor de las coordenadas de partida, en el núcleo de kenogravedad, y de llegada en Novogord. Más pequeña que un átomo.
 
@@ -1170,7 +1170,7 @@ Al otro lado no esperaba una teoría, ni simulaciones, ni reportes. Lo esperaban
 
 Takoda aún no salía de su asombro. En distintos lugares de la nave algunas personas tragaron saliva. Otras sintieron un breve vértigo. Un puñado experimentó una ligera desorientación. Nada peligroso. Pero suficiente para recordarles que la física local acababa de dejar de comportarse como debía.
 
-La esfera siguió creciendo. Cubierta tras cubierta, compartimento tras compartimento. Hasta envolver completamente la Alejandro.
+La esfera siguió creciendo. Cubierta tras cubierta, compartimento tras compartimento. Hasta envolver completamente la *Alejandro*.
 
 —Sincronización completa.
 
@@ -1194,7 +1194,7 @@ En circunstancias normales el impulsor de kenogravedad protegía la nave de las 
 
 Y entonces el vacío los empujó. No hubo sacudidas ni ruido; solo la certeza repentina de que el exterior empezaba a desmoronarse.
 
-Sobre la membrana que envolvía la Alejandro, las estrellas familiares perdieron sus bordes. Se ablandaron como cera al calor, estirándose en trazos lechosos que se desvanecían sobre la película elástica de la pompa. Casi al mismo tiempo, desde el fondo de esa bruma, un resplandor denso y carmesí comenzó a barrer la esfera exterior. Era el tinte inconfundible de la enana roja de Novogord. La luz distante empapó la burbuja, tiñendo el puente de sombras rojas y danzantes.
+Sobre la membrana que envolvía la *Alejandro*, las estrellas familiares perdieron sus bordes. Se ablandaron como cera al calor, estirándose en trazos lechosos que se desvanecían sobre la película elástica de la pompa. Casi al mismo tiempo, desde el fondo de esa bruma, un resplandor denso y carmesí comenzó a barrer la esfera exterior. Era el tinte inconfundible de la enana roja de Novogord. La luz distante empapó la burbuja, tiñendo el puente de sombras rojas y danzantes.
 
 Llegó entonces el tramo ciego. Por unos segundos interminables, afuera no quedó ningún universo reconocible: solo una sopa de luces difusas y manchas sin forma donde la vista resbalaba sin hallar un solo punto al que anclarse. La nave entera parecía flotar en un limbo brillante pero opaco, sin arriba ni abajo. Patel tragó saliva, combatiendo esa náusea sutil y un instinto primitivo que advertía que algo no marchaba bien. Takoda sintió una punzada inesperada de aprensión. Había pasado la vida estudiando el universo. Durante aquellos segundos era incapaz de reconocer una sola cosa en él. Nadie en el puente habló; la tensión de estar a ciegas en la nada espesó el silencio.
 
@@ -1386,7 +1386,7 @@ Las risas apenas comenzaban cuando apareció una nueva alerta.
 
 —Contacto próximo.
 
-La pantalla mostró varios pequeños transpondedores aproximándose a la Alejandro. A Takoda le sorprendieron los ecos.
+La pantalla mostró varios pequeños transpondedores aproximándose a la *Alejandro*. A Takoda le sorprendieron los ecos.
 
 —¿Comerciantes?
 
@@ -1426,15 +1426,15 @@ Takoda comenzó a reír.
 
 Entonces aparecieron cinco nuevas señales, militares. Perfectamente identificadas. Y aproximándose mucho más rápido que los drones comerciales.
 
-—Fragata Madagascar transmitiendo saludo oficial.
+—Fragata *Madagascar* transmitiendo saludo oficial.
 
 La voz llenó el puente.
 
-—Crucero Alejandro, bienvenidos a Novogord. Es un placer verlos en nuestras rutas.
+—Crucero *Alejandro*, bienvenidos a Novogord. Es un placer verlos en nuestras rutas.
 
 Cho sonrió.
 
-—Gracias, Madagascar.
+—Gracias, *Madagascar*.
 
 —Nos alegra ver que todavía consiguen mantener a Varela alejado de los reactores.
 
@@ -1444,21 +1444,21 @@ Cho miró al jefe de ingenieros.
 
 —Demasiada gente me conoce.
 
-—Fragata Formosa solicita enlace.
+—Fragata *Formosa* solicita enlace.
 
 Una segunda voz apareció.
 
-—Capitán Cho. Formosa a su servicio. La escolta asignada está en camino hacia su posición.
+—Capitán Cho. *Formosa* a su servicio. La escolta asignada está en camino hacia su posición.
 
-—Recibido, Formosa.
+—Recibido, *Formosa*.
 
 Las pantallas tácticas mostraron cómo las dos fragatas comenzaban a separarse. Una hacia babor. Otra hacia estribor. Y entonces aparecieron las corbetas.
 
-—Corbeta Amundsen, a su servicio.
+—Corbeta *Amundsen*, a su servicio.
 
-—Corbeta Shackleton, a su servicio.
+—Corbeta *Shackleton*, a su servicio.
 
-—Corbeta Magallanes, a su servicio.
+—Corbeta *Magallanes*, a su servicio.
 
 Las tres avanzaban por delante de las fragatas. Patel observó la maniobra.
 
@@ -1466,7 +1466,7 @@ Las tres avanzaban por delante de las fragatas. Patel observó la maniobra.
 
 —Corbetas —respondió Maarten.
 
-Como si aquello lo explicara todo. Los pequeños drones comerciales parecieron comprenderlo también. La Amundsen atravesó el centro de la formación. La Shackleton pasó por debajo. La Magallanes por encima. Sin violencia. Sin advertencias. Simplemente ocupando el espacio. Los drones comenzaron a dispersarse inmediatamente.
+Como si aquello lo explicara todo. Los pequeños drones comerciales parecieron comprenderlo también. La *Amundsen* * atravesó el centro de la formación. La *Shackleton* pasó por debajo. La *Magallanes* por encima. Sin violencia. Sin advertencias. Simplemente ocupando el espacio. Los drones comenzaron a dispersarse inmediatamente.
 
 —¿Acaban de espantar a los comerciantes?
 
@@ -1480,9 +1480,9 @@ Como si aquello lo explicara todo. Los pequeños drones comerciales parecieron c
 
 —Forma parte de la tradición.
 
-Un último dron, con su holograma rotatorio, intentó mantener posición junto a la Alejandro. La Magallanes modificó ligeramente el rumbo. Sólo unos grados. El dron reconsideró inmediatamente todas las decisiones que lo habían llevado hasta allí. Y desapareció en dirección contraria.
+Un último dron, con su holograma rotatorio, intentó mantener posición junto a la *Alejandro*. La *Magallanes* modificó ligeramente el rumbo. Sólo unos grados. El dron reconsideró inmediatamente todas las decisiones que lo habían llevado hasta allí. Y desapareció en dirección contraria.
 
-Ahora sí. Las dos fragatas ocuparon los flancos. Las tres corbetas avanzaron por delante. La Alejandro quedó en el centro. El puente recuperó el silencio. Pero ya no era el mismo silencio. La expedición había dejado de ser una orden. Había dejado de ser una lista de nombres. Por primera vez parecía una flota de expedición. Y hacia el frente, creciendo lentamente contra la luz rojiza de la enana, aguardaba Novogord.
+Ahora sí. Las dos fragatas ocuparon los flancos. Las tres corbetas avanzaron por delante. La *Alejandro* quedó en el centro. El puente recuperó el silencio. Pero ya no era el mismo silencio. La expedición había dejado de ser una orden. Había dejado de ser una lista de nombres. Por primera vez parecía una flota de expedición. Y hacia el frente, creciendo lentamente contra la luz rojiza de la enana, aguardaba Novogord.
 
 —Capitán.
 
@@ -1566,7 +1566,7 @@ Cho observó unos segundos la estación que crecía ante ellos.
 
 ---
 
-La Alejandro avanzó entre la Madagascar y la Formosa. Las tres corbetas abrían camino. Detrás de ellas brillaban los muelles, los anillos comerciales y las luces de Novogord. Por primera vez parecía una verdadera expedición.
+La *Alejandro* avanzó entre la *Madagascar* y la *Formosa*. Las tres corbetas abrían camino. Detrás de ellas brillaban los muelles, los anillos comerciales y las luces de Novogord. Por primera vez parecía una verdadera expedición.
 
 Y mientras la expedición iniciaba la aproximación final, Cho no pudo evitar recordar las últimas palabras que había escuchado sobre la Confluencia. *«Empieza a preguntarte por los que no regresaron.»* La estación crecía delante de ellos. Y la puerta hacia la Confluencia estaba cada vez más cerca.
 
@@ -1578,17 +1578,17 @@ La aproximación final duró apenas unos minutos. Conforme se acercaban, Novogor
 
 »Corredor despejado.
 
-La Alejandro comenzó las últimas maniobras. La Madagascar y la Formosa mantuvieron posición hasta el último momento. Las corbetas se adelantaron.
+La *Alejandro* comenzó las últimas maniobras. La *Madagascar* y la *Formosa* mantuvieron posición hasta el último momento. Las corbetas se adelantaron.
 
 —La escolta desembarca primero —informó operaciones.
 
-Cho asintió. Era lo habitual. Novogord es un nodo cosmopolita que recibe demasiados visitante para confiar unicamente en buenas intenciones. La Amundsen atracó primero. Después la Shackleton. Finalmente la Magallanes. Las dotaciones de seguridad descendieron hacia el muelle asignado. Cuando terminaron de desplegarse dieron luz verde.
+Cho asintió. Era lo habitual. Novogord es un nodo cosmopolita que recibe demasiados visitante para confiar unicamente en buenas intenciones. La *Amundsen* atracó primero. Después la *Shackleton*. Finalmente la *Magallanes*. Las dotaciones de seguridad descendieron hacia el muelle asignado. Cuando terminaron de desplegarse dieron luz verde.
 
 —Corredor seguro.
 
 »Ya pueden desembarcar.
 
-Los anclajes magnéticos de la Alejandro se cerraron con una vibración apenas perceptible. Instantes después, las mangas presurizadas comenzaron a extenderse desde la estación. Un danza lenta, precisa, automática. Los enormes cilindros articulados avanzaron hasta contactar con el casco del crucero. Los indicadores cambiaron de rojo a verde.
+Los anclajes magnéticos de la *Alejandro* se cerraron con una vibración apenas perceptible. Instantes después, las mangas presurizadas comenzaron a extenderse desde la estación. Un danza lenta, precisa, automática. Los enormes cilindros articulados avanzaron hasta contactar con el casco del crucero. Los indicadores cambiaron de rojo a verde.
 
 —Presión igualada.
 
@@ -2358,7 +2358,7 @@ Cho soltó una pequeña risa.
 
 —Escuché que te dieron una nave importante.
 
-—La Alejandro.
+—La *Alejandro*.
 
 —A él le habría encantado.
 
@@ -2366,7 +2366,7 @@ Cho soltó una pequeña risa.
 
 —Conozco gente que todavía presume haber servido en ella treinta años después.
 
-—Sí, eso parece la Alejandro.
+—Sí, eso parece la *Alejandro*.
 
 Cho sonrió.
 
@@ -3227,7 +3227,7 @@ Ya fuera del salón el capitán abrió su comunicador:
 
 ### El Peso de las Estrellas
 
-La sala de situación de la Alejandro estaba en silencio. Un silencio incómodo. Un silencio que no mejoraba al observar a los presentes. Varela tenía el pómulo amoratado. Takoda lucía un corte poco elegante sobre una ceja. Maarten parecía perfectamente normal. Aquello resultaba irritante. Kovak tenía el uniforme rasgado en una manga. Malan exhibía un hematoma creciente en la mandíbula. Nadie parecía especialmente orgulloso de sí mismo.
+La sala de situación de la *Alejandro* estaba en silencio. Un silencio incómodo. Un silencio que no mejoraba al observar a los presentes. Varela tenía el pómulo amoratado. Takoda lucía un corte poco elegante sobre una ceja. Maarten parecía perfectamente normal. Aquello resultaba irritante. Kovak tenía el uniforme rasgado en una manga. Malan exhibía un hematoma creciente en la mandíbula. Nadie parecía especialmente orgulloso de sí mismo.
 
 La puerta se abrió. Jun Cho entró en la sala. Observó el grupo. Después volvió a observarlo.
 
@@ -3427,7 +3427,7 @@ La comitiva volvió a su nave.
 
 ### Hacia Otros Cielos
 
-El puente de la Alejandro recuperaba lentamente su ritmo habitual.
+El puente de la *Alejandro* recuperaba lentamente su ritmo habitual.
 
 —Situación.
 
@@ -3471,7 +3471,7 @@ La orden recorrió el puente. Fuera de la nave, el muelle comenzó a alejarse le
 
 Por la ventana frontal del puente todos pudieron ver una agrupación de luces cerca de los muelles. Varias corbetas policiales de la Alianza rodeaban al carguero de transporte con el logotipo de cabeza de pez. Cho observó la imagen, junto con Varela, Maarten y Takoda. Nadie dijo nada. Nadie parecía dispuesto a formular preguntas cuya respuesta temía.
 
-Veinticinco minutos después la Alejandro continuaba alejándose de Novogord. Desde hacía rato que no se veían los muelles. A través del ventanal las balizas de advertencia aparecían en todas direcciones. Miles de pequeños emisores flotando en el vacío con hologramas que mostraban el mensaje, «ZONA DE EXCLUSIÓN DE SALTO» Algunas estaban separadas por apenas unos miles de kilómetros. Otras formaban corredores completos que señalaban los límites de la zona segura.
+Veinticinco minutos después la *Alejandro* continuaba alejándose de Novogord. Desde hacía rato que no se veían los muelles. A través del ventanal las balizas de advertencia aparecían en todas direcciones. Miles de pequeños emisores flotando en el vacío con hologramas que mostraban el mensaje, «ZONA DE EXCLUSIÓN DE SALTO» Algunas estaban separadas por apenas unos miles de kilómetros. Otras formaban corredores completos que señalaban los límites de la zona segura.
 
 —Nunca había visto tantas —admitió Helena.
 
@@ -3675,7 +3675,7 @@ Señaló la formación.
 
 Cho volvió a mirar la pantalla táctica. Cuatro fragatas de guerra casi del tamaño de un crucero sagitariano. Ocho corbetas pesadas. Perfectamente distribuidas. Perfectamente ordenadas. Como centinelas. Un instante después llegó la transmisión. No apareció ninguna imagen. Únicamente una señal de audio, clara, impecable. Controlada.
 
-—Crucero Alejandro. Habla la patrulla fronteriza de los Herederos de Ohmán.
+—Crucero *Alejandro*. Habla la patrulla fronteriza de los Herederos de Ohmán.
 
 La voz poseía un acento extraño, preciso hasta el exceso.
 
@@ -3689,7 +3689,7 @@ La comunicación terminó. Nada más. Sin saludo, ni protocolo, ninguna bienveni
 
 —Bueno... al menos nos están esperando.
 
-Algunas miradas recorrieron el puente. Cho no apartó la vista de la pantalla. Las naves narimis comenzaron a maniobrar. Todas al mismo tiempo. Como si constituyeran partes de un único organismo. La formación giró lentamente y tomó rumbo hacia el interior del sistema. La Alejandro y sus escoltas comenzaron a seguirlas. Durante varios minutos nadie volvió a hablar. Fue entonces cuando apareció el mundo.
+Algunas miradas recorrieron el puente. Cho no apartó la vista de la pantalla. Las naves narimis comenzaron a maniobrar. Todas al mismo tiempo. Como si constituyeran partes de un único organismo. La formación giró lentamente y tomó rumbo hacia el interior del sistema. La *Alejandro* y sus escoltas comenzaron a seguirlas. Durante varios minutos nadie volvió a hablar. Fue entonces cuando apareció el mundo.
 
 El mundo no era un planeta, técnicamente, era un satélite orbitando un gigante gaseoso. Y suspendidas sobre él, visibles incluso a distancia astronómica, enormes estructuras brillaban bajo la luz de la estrella local. Torres orbitales. Anillos. Plataformas. Construcciones tan grandes que podían distinguirse a simple vista en las ampliaciones de los sensores. La primera visión real de Narimis. Antigua. Poderosa. Segura de sí misma.
 
@@ -3733,7 +3733,7 @@ Parecía antiguo. Las instalaciones orbitales no transmitían agresividad. Tampo
 
 Una nueva transmisión llegó desde la nave insignia narimi. Esta vez apareció una imagen. La figura que ocupó la pantalla era alta incluso sentada. Piel azulada. Rostro suave. Cabello oscuro recogido detrás del cráneo. Sin cejas. Ojos claros e inmóviles. El oficial narimi observó la cámara varios segundos antes de hablar.
 
-—Crucero Alejandro.
+—Crucero *Alejandro*.
 
 Su voz poseía una extraña musicalidad.
 
@@ -3795,7 +3795,7 @@ Cho volvió la vista hacia el mundo. Eso encajaba perfectamente con todo lo que 
 
 ---
 
-La pantalla táctica mostró cómo la Alejandro iniciaba la aproximación final. Delante de ellos, la escolta narimi seguía guiándolos. Detrás quedaba el territorio de la Alianza. Por primera vez desde el inicio de la misión, Cho tuvo la sensación de haber abandonado realmente el espacio conocido. Y no porque las estrellas fueran distintas. Si no porque todo allí parecía regirse por una lógica diferente. Una lógica antigua. Y profundamente desconfiada de los extraños.
+La pantalla táctica mostró cómo la *Alejandro* iniciaba la aproximación final. Delante de ellos, la escolta narimi seguía guiándolos. Detrás quedaba el territorio de la Alianza. Por primera vez desde el inicio de la misión, Cho tuvo la sensación de haber abandonado realmente el espacio conocido. Y no porque las estrellas fueran distintas. Si no porque todo allí parecía regirse por una lógica diferente. Una lógica antigua. Y profundamente desconfiada de los extraños.
 
 La superficie del planeta ocupaba ya buena parte de la pantalla principal cuando el oficial de navegación anunció:
 
@@ -3991,7 +3991,7 @@ Sus ojos se fijaron en Cho.
 
 —¿Por qué están aquí?
 
-—Buscamos a los embajadores Virgilio Aresh, Adrien Moreau y a los supervivientes de la Santa Sofía.
+—Buscamos a los embajadores Virgilio Aresh, Adrien Moreau y a los supervivientes de la *Santa Sofía*.
 
 —No.
 
@@ -4317,11 +4317,11 @@ Hizo un gesto hacia uno de los oficiales presentes.
 
 —Muéstreles lo que encontramos.
 
-La imagen de la Santa Sofía apareció suspendida sobre la mesa. El casco giró lentamente mientras diversos sectores se iluminaban en distintos colores. Marcas de impacto. Fragmentos recuperados. Secciones destruidas. Trayectorias. Un oficial narimi tomó la palabra.
+La imagen de la *Santa Sofía* apareció suspendida sobre la mesa. El casco giró lentamente mientras diversos sectores se iluminaban en distintos colores. Marcas de impacto. Fragmentos recuperados. Secciones destruidas. Trayectorias. Un oficial narimi tomó la palabra.
 
 —Esta es la reconstrucción más precisa que hemos obtenido.
 
-La imagen cambió. Ahora mostraba el sistema completo. La Ojos de Ohmán, las escoltas, la Santa Sofía. Y, por supuesto, los contactos hostiles.
+La imagen cambió. Ahora mostraba el sistema completo. La *Ojos de Ohmán*, las escoltas, la *Santa Sofía*. Y, por supuesto, los contactos hostiles.
 
 —¿Cuánto tiempo llevan investigando el incidente? —preguntó la almirante.
 
@@ -4331,15 +4331,15 @@ La imagen cambió. Ahora mostraba el sistema completo. La Ojos de Ohmán, las es
 
 El oficial realizó un gesto. La reconstrucción comenzó a moverse.
 
-—La Ojos de Ohmán y la Santa Sofía comenzaron a alejarse mutuamente hacia sus respectivos puntos de salto cuando los asalta convoy hostil. El ataque inicial se concentró hacia la Ojos de Ohmán.
+—La *Ojos de Ohmán* y la *Santa Sofía* comenzaron a alejarse mutuamente hacia sus respectivos puntos de salto cuando los asalta convoy hostil. El ataque inicial se concentró hacia la *Ojos de Ohmán*.
 
 La imagen amplió la fragata narimi.
 
-—La Santa Sofía alteró inmediatamente su rumbo y acudió en su ayuda.
+—La *Santa Sofía* alteró inmediatamente su rumbo y acudió en su ayuda.
 
 Nuevas trayectorias aparecieron sobre la mesa.
 
-—Los agresores ejecutaron un plan de batalla, sospechosamente disciplinado. Concentraron la mayor parte de su potencia de fuego en la Ojos de Ohmán.
+—Los agresores ejecutaron un plan de batalla, sospechosamente disciplinado. Concentraron la mayor parte de su potencia de fuego en la *Ojos de Ohmán*.
 
 Cho frunció el ceño.
 
@@ -4349,7 +4349,7 @@ Cho frunció el ceño.
 
 La simulación avanzó. Varias de las señales hostiles desaparecieron.
 
-—La defensa conjunta destruyó cuatro naves hostiles. Una de ellas ejecutó una maniobra de sacrificio e inutilizó la cámara de la Ojos de Ohmán.
+—La defensa conjunta destruyó cuatro naves hostiles. Una de ellas ejecutó una maniobra de sacrificio e inutilizó la cámara de la *Ojos de Ohmán*.
 
 La fragata narimi cambió de color.
 
@@ -4357,15 +4357,15 @@ La fragata narimi cambió de color.
 
 El oficial señaló la nueva disposición de las fuerzas.
 
-—La prioridad pasó a ser la evacuación. La defensa conjunta permaneció en línea de combate mientras la Santa Sofía se puso en posición para recibir las cápsulas de escape y los transportes de evacuación. La tripulación de la Ojos de Ohmán fue evacuada sin bajas significativas, según los registros disponibles.
+—La prioridad pasó a ser la evacuación. La defensa conjunta permaneció en línea de combate mientras la *Santa Sofía* se puso en posición para recibir las cápsulas de escape y los transportes de evacuación. La tripulación de la *Ojos de Ohmán* fue evacuada sin bajas significativas, según los registros disponibles.
 
 El oficial permaneció unos segundos en silencio.
 
-—Debemos reconocer que de haber continuado hacia su punto de salto, la Santa Sofía probablemente habría escapado.
+—Debemos reconocer que de haber continuado hacia su punto de salto, la *Santa Sofía* probablemente habría escapado.
 
 Aquella frase pareció incomodar a varios presentes. La imagen mostró la trayectoria original de la fragata sagitariana.
 
-—Pero en vez de hacerlo y en una decisión tácticamente imprudente, acudió en ayuda de la Ojos de Ohmán.
+—Pero en vez de hacerlo y en una decisión tácticamente imprudente, acudió en ayuda de la *Ojos de Ohmán*.
 
 Hizo una pausa.
 
@@ -4377,15 +4377,15 @@ La sala permaneció en silencio. El oficial recorrió lentamente la mesa con la 
 
 Ahora nadie parecía dispuesto a interrumpirlo.
 
-—Los hombres y mujeres de la Santa Sofía eligieron salvar a los nuestros cuando podrían haberse salvado a sí mismos.
+—Los hombres y mujeres de la *Santa Sofía* eligieron salvar a los nuestros cuando podrían haberse salvado a sí mismos.
 
 Su voz se endureció apenas.
 
-—Narimis tiene una deuda con los muertos de la Santa Sofía. Y una responsabilidad con sus desaparecidos.
+—Narimis tiene una deuda con los muertos de la *Santa Sofía*. Y una responsabilidad con sus desaparecidos.
 
 Después la reconstrucción volvió a ponerse en movimiento.
 
-—La Santa Sofía comprendió que ya no podía ganar la batalla. Su nueva misión consistía en poner a salvo a ambos embajadores.
+—La *Santa Sofía* comprendió que ya no podía ganar la batalla. Su nueva misión consistía en poner a salvo a ambos embajadores.
 
 La reconstrucción avanzó varios segundos más.
 
@@ -4403,7 +4403,7 @@ La imagen volvió a detenerse.
 
 —Las rutas de escape convencionales quedaron bloqueadas.
 
-—Y la Santa Sofía se encontró sin una salida segura.
+—Y la *Santa Sofía* se encontró sin una salida segura.
 
 —Entonces eligieron la Confluencia.
 
@@ -4411,7 +4411,7 @@ La imagen volvió a detenerse.
 
 —Perdón, debo preguntar. ¿Por qué no enviaron naves de guerra para repeler el ataque? —Helena quería confirmar una sospecha.
 
-—Como les dije, el ataque fue sospechosamente coordinado, las naves hostiles estaban ocultas y las emboscaron en un momento preciso. Diecisiete minutos duró la batalla, dos minutos más y el apoyo llegó, ya no había nada. Los hostiles se habían retirado. Solamente rescatamos a la Ojos de Ohmán a la deriva.
+—Como les dije, el ataque fue sospechosamente coordinado, las naves hostiles estaban ocultas y las emboscaron en un momento preciso. Diecisiete minutos duró la batalla, dos minutos más y el apoyo llegó, ya no había nada. Los hostiles se habían retirado. Solamente rescatamos a la *Ojos de Ohmán* a la deriva.
 
 —¿Tenían información de inteligencia?
 
@@ -4433,7 +4433,7 @@ Cho observó la reconstrucción.
 
 —Nosotros opinamos lo mismo.
 
-—¿Averiguaron algo de la memoria de la Ojos de Ohmán?
+—¿Averiguaron algo de la memoria de la *Ojos de Ohmán*?
 
 —Transpondedores apagados, firmas de energía bucaneras.
 
@@ -4517,7 +4517,7 @@ Aquella respuesta provocó nuevas miradas.
 
 —Creemos que cometieron un error —continuó—. Pero siguen siendo personas.
 
-»Y los tripulantes de la Santa Sofía siguen siendo responsabilidad de la Alianza.
+»Y los tripulantes de la *Santa Sofía* siguen siendo responsabilidad de la Alianza.
 
 —¿Y el embajador Virgilio?
 
@@ -4908,7 +4908,7 @@ Y nadie en la sala estuvo completamente seguro de que estuviera equivocada
 
 ### Las Estrellas Danzantes
 
-La membrana del puente desapareció con la lentitud habitual. A través de los ventanales del puente principal de la Alejandro apareció un sistema estelar que no figuraría jamás en ningún folleto turístico. Una estrella enana marrón, oscura, pequeña. Más una brasa rojiza perdida en la negrura que un auténtico sol. No había planetas habitables, no se detectaban comunicaciones no estaciones. No se notaba tránsito de ningún tipo. Solamente polvo, rocas y sombras.
+La membrana del puente desapareció con la lentitud habitual. A través de los ventanales del puente principal de la *Alejandro* apareció un sistema estelar que no figuraría jamás en ningún folleto turístico. Una estrella enana marrón, oscura, pequeña. Más una brasa rojiza perdida en la negrura que un auténtico sol. No había planetas habitables, no se detectaban comunicaciones no estaciones. No se notaba tránsito de ningún tipo. Solamente polvo, rocas y sombras.
 
 En apariencia.
 
@@ -4960,7 +4960,7 @@ Silencio. Luego Cho tomó su decisión.
 
 Maarten estudió los datos durante unos segundos. Finalmente asintió.
 
-La escolta confirmó la maniobra. Todo parecía bajo control. Y precisamente por eso nadie vio venir la marea. Pasó la primera ola de gravedad, luego una segunda, la tercera fue algo inverosímil de simular. Empujó a la Shackleton directamente hacia la Alejandro.
+La escolta confirmó la maniobra. Todo parecía bajo control. Y precisamente por eso nadie vio venir la marea. Pasó la primera ola de gravedad, luego una segunda, la tercera fue algo inverosímil de simular. Empujó a la *Shackleton* directamente hacia la *Alejandro*.
 
 La sacudida fue fuerte, quizás por el golpe, quizás por la ola de gravedad que la había precedido. Helena sintió que el suelo desaparecía bajo sus pies durante una fracción de segundo. Las alarmas llenaron el puente. Durante un instante nadie supo qué había ocurrido. Las pantallas parpadearon. Varias estaciones perdieron alimentación. Alguien cayó contra una consola. El jefe de seguridad Kovak terminó en el suelo junto a una barandilla.
 
@@ -4972,7 +4972,7 @@ La sacudida fue fuerte, quizás por el golpe, quizás por la ola de gravedad que
 
 —Recuperando telemetría.
 
-»Perdemos enlace con la Shackleton.
+»Perdemos enlace con la *Shackleton*.
 
 »Recuperado.
 
@@ -4996,7 +4996,7 @@ Las palabras llegaron fragmentadas. Demasiadas personas hablando a la vez. Demas
 
 »Sin daños operacionales.
 
-»La Shackleton sigue maniobrando.
+»La *Shackleton* sigue maniobrando.
 
 »No responde a...
 
@@ -5100,7 +5100,7 @@ La conversación murió tan rápido como había comenzado. Helena no le prestó 
 
 ### Caprichos de la Realidad
 
-Al día siguiente Helena sostenía una taza de café demasiado caliente entre las manos mientras observaba el lento trasiego del comedor principal. La Alejandro parecía haber absorbido razonablemente bien la colisión. Los daños estaban contenidos, los heridos se recuperaban y la actividad habitual comenzaba poco a poco a imponerse sobre el caos del día anterior.
+Al día siguiente Helena sostenía una taza de café demasiado caliente entre las manos mientras observaba el lento trasiego del comedor principal. La *Alejandro* parecía haber absorbido razonablemente bien la colisión. Los daños estaban contenidos, los heridos se recuperaban y la actividad habitual comenzaba poco a poco a imponerse sobre el caos del día anterior.
 
 —Buenos días.
 
@@ -5128,7 +5128,7 @@ Yulia se dejó caer en la silla.
 
 La médica bebió un sorbo de café.
 
-—La entrada en la Confluencia ya era bastante estresante. Y el incidente con la Shackleton no fue de mucha ayuda
+—La entrada en la Confluencia ya era bastante estresante. Y el incidente con la *Shackleton* no fue de mucha ayuda
 
 Helena asintió.
 
@@ -5174,7 +5174,7 @@ Yulia frunció ligeramente el ceño.
 
 —Claro que la conoces.
 
-Helena abrió la boca para responder y volvió a cerrarla. Había algo extraño en aquella afirmación. No porque fuese imposible. La Alejandro transportaba miles de personas. Era perfectamente normal olvidar nombres. Pero Yulia no parecía estar hablando de una desconocida. Al contrario. Parecía hablar de alguien cercano.
+Helena abrió la boca para responder y volvió a cerrarla. Había algo extraño en aquella afirmación. No porque fuese imposible. La *Alejandro* transportaba miles de personas. Era perfectamente normal olvidar nombres. Pero Yulia no parecía estar hablando de una desconocida. Al contrario. Parecía hablar de alguien cercano.
 
 —Ayer mismo almorzamos las tres antes del salto.
 
@@ -5306,7 +5306,7 @@ Pero aquello ya no se parecía al despiste de la alférez. Aquello parecía otra
 
 ---
 
-Helena encontró a Cho en el centro de mando táctico. Las pantallas mostraban una maraña de trayectorias, correcciones de rumbo y predicciones gravitatorias. La colisión de la Shackleton había terminado hacía casi un día, pero la flota seguía reorganizándose alrededor de sus consecuencias.
+Helena encontró a Cho en el centro de mando táctico. Las pantallas mostraban una maraña de trayectorias, correcciones de rumbo y predicciones gravitatorias. La colisión de la *Shackleton* había terminado hacía casi un día, pero la flota seguía reorganizándose alrededor de sus consecuencias.
 
 El capitán no levantó la vista cuando ella entró.
 
@@ -5740,7 +5740,7 @@ Helena permaneció unos segundos observándolo. Él ya había vuelto a la pantal
 
 ---
 
-Aquella tarde terminó sentándose sola en una mesa del comedor. No era algo extraordinario. Había hecho lo mismo varias veces desde que se había incorporado a la expedición. La Alejandro era grande para que nadie prestara atención a quién compartía mesa con quién. Estaba terminando una taza de café cuando escuchó su nombre.
+Aquella tarde terminó sentándose sola en una mesa del comedor. No era algo extraordinario. Había hecho lo mismo varias veces desde que se había incorporado a la expedición. La *Alejandro* era grande para que nadie prestara atención a quién compartía mesa con quién. Estaba terminando una taza de café cuando escuchó su nombre.
 
 —Helena.
 
@@ -5952,7 +5952,7 @@ La sangre abandonó lentamente su rostro.
 
 —¿Qué observación?
 
-—Que la moral de la tripulación se recupera aún después del incidente Shackleton.
+—Que la moral de la tripulación se recupera aún después del incidente *Shackleton*.
 
 —¿Qué reunión?
 
@@ -5990,11 +5990,11 @@ No una simple oración, ni una declaración filosófica. Una verificación, una 
 
 ### Recuerdos Prestados
 
-Helena permaneció varios minutos contemplando la pantalla. No había ninguna Nadia. Ni en el manifiesto de la Alejandro. Ni en los registros de personal. Ni en los historiales médicos, ni de mantenimiento. Nada. Ni una sola referencia anterior al accidente de la Shackleton. Sin embargo, toda la nave parecía conocerla. Respiró hondo.
+Helena permaneció varios minutos contemplando la pantalla. No había ninguna Nadia. Ni en el manifiesto de la *Alejandro*. Ni en los registros de personal. Ni en los historiales médicos, ni de mantenimiento. Nada. Ni una sola referencia anterior al accidente de la *Shackleton*. Sin embargo, toda la nave parecía conocerla. Respiró hondo.
 
-Necesitaba una segunda opinión. Activó un canal directo con la enfermería de la Magallanes.
+Necesitaba una segunda opinión. Activó un canal directo con la enfermería de la *Magallanes*.
 
-—Enfermería de la Magallanes.
+—Enfermería de la *Magallanes*.
 
 —Soy Helena Arce. Estoy intentando localizar a Nadia.
 
@@ -6012,7 +6012,7 @@ Helena sintió que el estómago se le hundía.
 
 Permaneció inmóvil unos segundos. Luego abrió un segundo canal.
 
-—Enfermería de la Formosa.
+—Enfermería de la *Formosa*.
 
 Una voz masculina respondió casi de inmediato.
 
@@ -6084,7 +6084,7 @@ Aquello arrancó una sonrisa cansada.
 
 —Me alegra oírlo.
 
-Se sentaron en una sala de reuniones vacía. Durante varios minutos Helena expuso todo: Nadia, Maarten, los recuerdos, la reunión inexistente y la llamada a la Magallanes. El médico escuchó sin interrumpirla. Cuando terminó permaneció unos segundos en silencio.
+Se sentaron en una sala de reuniones vacía. Durante varios minutos Helena expuso todo: Nadia, Maarten, los recuerdos, la reunión inexistente y la llamada a la *Magallanes*. El médico escuchó sin interrumpirla. Cuando terminó permaneció unos segundos en silencio.
 
 —¿Y bien?
 
@@ -6094,7 +6094,7 @@ Helena sintió que la tensión abandonaba parcialmente sus hombros.
 
 —¿Cómo lo sabe?
 
-—Porque en la Formosa ocurre algo parecido desde hace dos días.
+—Porque en la *Formosa* ocurre algo parecido desde hace dos días.
 
 Le explicó que los primeros casos parecían inofensivos. Sueños, insomnio, lagunas de memoria. Nada alarmante. Al principio. Pero algo le había llamado la atención, la velocidad. El fenómeno parecía propagarse demasiado rápido para encajar con cualquier explicación médica convencional. Por precaución había comenzado a medicarse. A sí mismo.
 
@@ -6122,7 +6122,7 @@ El médico abrió el maletín.
 
 ### En el Margen de la Certeza
 
-La reunión se celebró en uno de los pequeños despachos médicos situados junto a enfermería. Yulia entró primero. Después llegó Patel, visiblemente molesta por haber interrumpido una ronda de pacientes. El médico de la Formosa esperó a que la puerta se cerrara antes de tomar asiento.
+La reunión se celebró en uno de los pequeños despachos médicos situados junto a enfermería. Yulia entró primero. Después llegó Patel, visiblemente molesta por haber interrumpido una ronda de pacientes. El médico de la *Formosa* esperó a que la puerta se cerrara antes de tomar asiento.
 
 —Espero que esto sea importante.
 
@@ -6134,7 +6134,7 @@ Patel cruzó los brazos.
 
 El médico abrió su maletín y proyectó varios historiales sobre la mesa.
 
-—En la Formosa hemos observado un conjunto de síntomas cognitivos similares a los que se están registrando aquí.
+—En la *Formosa* hemos observado un conjunto de síntomas cognitivos similares a los que se están registrando aquí.
 
 —¿Insomnio? —preguntó Yulia.
 
@@ -6276,7 +6276,7 @@ Silencio.
 
 —Si no ocurre nada habrán demostrado que estamos equivocados.
 
-El médico de la Formosa acababa de terminar la frase cuando Patel abrió una pantalla sobre la mesa.
+El médico de la *Formosa* acababa de terminar la frase cuando Patel abrió una pantalla sobre la mesa.
 
 —¿Entonces quién es esta?
 
@@ -6386,7 +6386,7 @@ La voz empezó a quebrarse.
 
 Bajó la mirada.
 
-El médico de la Formosa tampoco habló. Aquello siempre había sido imposible de ganar mediante lógica. La lógica ya había perdido.
+El médico de la *Formosa* tampoco habló. Aquello siempre había sido imposible de ganar mediante lógica. La lógica ya había perdido.
 
 Yulia observó el inyector durante varios segundos. Luego suspiró.
 
@@ -6426,7 +6426,7 @@ La psicóloga se levantó inmediatamente.
 
 —Dentro de unas horas podré decirte «te lo dije». Hasta entonces tengo pacientes.
 
-Abandonó la sala sin volver la vista atrás. Patel la siguió poco después. El médico de la Formosa observó la puerta cerrarse.
+Abandonó la sala sin volver la vista atrás. Patel la siguió poco después. El médico de la *Formosa* observó la puerta cerrarse.
 
 —Si funciona, lo sabrá antes que nadie.
 
@@ -6500,7 +6500,7 @@ Nadie discutió. La autoridad de Cho no necesitaba explicaciones.
 
 —Muchos menos que no tomarla —respondió Yulia.
 
-Aquello fue suficiente. Durante los días siguientes la Alejandro y su escolta volvieron lentamente a la normalidad. Los pasillos recuperaron movimiento. Los laboratorios recuperaron actividad. Los oficiales volvieron a discutir por asuntos reales. Patel volvió a quejarse de los ingenieros. Yulia volvió a dormir. Incluso Varela empezó a abandonar ingeniería durante algunas horas. Por primera vez desde la entrada en la Confluencia, la nave parecía haberse recuperado.
+Aquello fue suficiente. Durante los días siguientes la *Alejandro* y su escolta volvieron lentamente a la normalidad. Los pasillos recuperaron movimiento. Los laboratorios recuperaron actividad. Los oficiales volvieron a discutir por asuntos reales. Patel volvió a quejarse de los ingenieros. Yulia volvió a dormir. Incluso Varela empezó a abandonar ingeniería durante algunas horas. Por primera vez desde la entrada en la Confluencia, la nave parecía haberse recuperado.
 
 ---
 
@@ -6528,9 +6528,9 @@ El silencio duró apenas un segundo.
 
 —Maarten, Señor. Dijo que cualquiera opción era igual de improbable.
 
-—Sí, el sueño. Mantenga rumbo alejándonos del pozo gravitacional y póngame en contacto con la Formosa.
+—Sí, el sueño. Mantenga rumbo alejándonos del pozo gravitacional y póngame en contacto con la *Formosa*.
 
-—Aquí Formosa capitán.
+—Aquí *Formosa* capitán.
 
 —Necesito una solución de salto para alejarme de aquí y mi navegante no está disponible.
 
@@ -6554,7 +6554,7 @@ La sala de conferencias estaba demasiado llena para una reunión rutinaria. Hele
 Y en el extremo de la mesa, el capitán Cho observando una pared de gráficos con la misma expresión que utilizaba durante las tormentas gravitatorias: inmóvil, atento y visiblemente irritado por el hecho de que el universo insistiera en complicarle la vida.
 
 Las luces permanecían atenuadas para facilitar la visualización de las proyecciones. Decenas de curvas flotaban sobre la mesa. Gráficos con columnas, porcentajes y caprichosas distribuciones estadísticas.
-Nada parecía especialmente alarmante. De hecho, las primeras placas resultaban casi tranquilizadoras. El médico de la Formosa, a través del enlace que comunicaba todas las naves, acababa de terminar un resumen de los últimos datos.
+Nada parecía especialmente alarmante. De hecho, las primeras placas resultaban casi tranquilizadoras. El médico de la *Formosa*, a través del enlace que comunicaba todas las naves, acababa de terminar un resumen de los últimos datos.
 
 —Incidentes Nadia reducidos un setenta y dos por ciento.
 
@@ -6640,7 +6640,7 @@ Helena sintió un escalofrío. Quizá porque aquella frase se parecía demasiado
 
 —Entonces Nadia sigue ahí —murmuró alguien.
 
-Nadie tenía una respuesta. El médico de la Formosa volvió a la pantalla. Otra curva apareció suspendida sobre la mesa.
+Nadie tenía una respuesta. El médico de la *Formosa* volvió a la pantalla. Otra curva apareció suspendida sobre la mesa.
 
 —Hay algo más.
 
@@ -6882,7 +6882,7 @@ Y aquello, comprendió Helena, era exactamente el problema. Porque una enfermeda
 
 ### Suplicando Tiempo al Tiempo
 
-La segunda reunión del día era mucho más pequeña, y mucho más importante. Helena reconoció a casi todos los presentes: el capitán Cho, el primer Oficial Pieter Malan, el jefe de seguridad David Kovak. Las doctoras Patel y Yulia, y el jefe de ingenieros Varela. Faltaba Maarten. El médico de la Formosa, a través del enlace, algunos especialistas médicos más. Nadie había llevado café. Aquello decía bastante sobre el estado de ánimo general. Una pantalla mostraba varias simulaciones operativas suspendidas sobre la mesa. Helena apenas las entendía. Pero los resultados parecían bastante claros. Ninguna de ellas era buena.
+La segunda reunión del día era mucho más pequeña, y mucho más importante. Helena reconoció a casi todos los presentes: el capitán Cho, el primer Oficial Pieter Malan, el jefe de seguridad David Kovak. Las doctoras Patel y Yulia, y el jefe de ingenieros Varela. Faltaba Maarten. El médico de la *Formosa*, a través del enlace, algunos especialistas médicos más. Nadie había llevado café. Aquello decía bastante sobre el estado de ánimo general. Una pantalla mostraba varias simulaciones operativas suspendidas sobre la mesa. Helena apenas las entendía. Pero los resultados parecían bastante claros. Ninguna de ellas era buena.
 
 —Reduciendo actividad científica no conseguimos nada significativo —explicó Varela.
 
@@ -7042,7 +7042,7 @@ Nadie respondió.
 
 ---
 
-Después se volvió hacia el médico de la Formosa.
+Después se volvió hacia el médico de la *Formosa*.
 
 —¿Ya está el censo de resistentes?
 
@@ -7066,7 +7066,7 @@ Nadie dijo nada. Helena sintió que algo frío se acomodaba en su estómago. Por
 
 La respuesta llegó de inmediato. Como si llevaran horas preparándola.
 
-—Proponemos acondicionar la Magallanes.
+—Proponemos acondicionar la *Magallanes*.
 
 Helena cerró los ojos durante un instante. No. No aquello. No todavía.
 
@@ -7142,7 +7142,7 @@ Luego miró a Helena.
 
 ### La Nave Fantasma
 
-La Alejandro nunca había sido una nave silenciosa. Incluso de noche existían voces, gente caminando, conversaciones. Miles de personas generaban una clase particular de ruido de fondo que terminaba volviéndose invisible. La vigila nocturna no cancelaba la actividad solamente la atenuaba.
+La *Alejandro* nunca había sido una nave silenciosa. Incluso de noche existían voces, gente caminando, conversaciones. Miles de personas generaban una clase particular de ruido de fondo que terminaba volviéndose invisible. La vigila nocturna no cancelaba la actividad solamente la atenuaba.
 
 Pero ahora no. Helena avanzaba sola por la cubierta siete. El corredor estaba iluminado al mínimo permitido por normativa. A ambos lados las compuertas permanecían cerradas. Detrás de muchas de ellas había personas durmiendo. Miles. La idea seguía resultándole extraña.
 
@@ -7762,7 +7762,7 @@ Miró el identificador del comunicador. El nombre seguía apareciendo. La señal
 
 —Sí.
 
-Aquí estoy. Y continuó hablando con él varios minutos más. Llegó hasta el puente y se sentó junto a él hasta que terminó su turno. No porque tuviera nada importante que preguntar. Si no, porque ya no estaba preparada para caminar sola por la Alejandro.
+Aquí estoy. Y continuó hablando con él varios minutos más. Llegó hasta el puente y se sentó junto a él hasta que terminó su turno. No porque tuviera nada importante que preguntar. Si no, porque ya no estaba preparada para caminar sola por la *Alejandro*.
 
 ---
 
@@ -7771,7 +7771,7 @@ Aquí estoy. Y continuó hablando con él varios minutos más. Llegó hasta el p
 La alarma de navegación sonó cuando Helena estaba a punto de entrar en su camarote. Se quedó inmóvil. Durante unos segundos contempló la puerta cerrada. Luego la alarma volvió a sonar. No era médica, ni tampoco una alerta Nadia. No tenía nada que ver con sedaciones, cuarentenas o pacientes.
 Era navegación. Prioridad máxima. Por primera vez en muchos días sintió algo distinto al miedo. Esperanza, duró muy poco. Se transformó en curiosidad.
 
-La actividad regresó a la Alejandro casi de inmediato. No a toda la nave. Sí a los pocos que permanecían despiertos. Se rompió temporalmente la rotación de la Alerta Nadia para convocar un comité de contingencia. El capitán Cho, el jefe e ingeniería Varela, las doctoras Patel y Yulia junto a algunos oficiales de navegación.
+La actividad regresó a la *Alejandro* casi de inmediato. No a toda la nave. Sí a los pocos que permanecían despiertos. Se rompió temporalmente la rotación de la Alerta Nadia para convocar un comité de contingencia. El capitán Cho, el jefe e ingeniería Varela, las doctoras Patel y Yulia junto a algunos oficiales de navegación.
 
 Helena no fue convocada. Aquello la irritó profundamente. Más de una vez estuvo a punto de llamar al capitán. Pero no lo hizo, esperó. La reunión duró más de una hora. Finalmente, recibió una citación directa.
 
@@ -7825,15 +7825,15 @@ Silencio.
 
 —¿Y entonces, podemos atravesarlo?
 
-—La Alejandro no, las fragatas tampoco.
+—La *Alejandro* no, las fragatas tampoco.
 
 »Pero, una corbeta, sí puede.
 
 Helena cerró los ojos. La respuesta era evidente.
 
-—¿La Magallanes?
+—¿La *Magallanes*?
 
-—La Magallanes.
+—La *Magallanes*.
 
 —¿Y las otras?
 
@@ -7887,7 +7887,7 @@ El capitán la observó.
 
 Cho suspiró. Como si ya hubiera tenido aquella conversación varias veces.
 
-—Si la Magallanes encontró una oportunidad, la expedición también puede encontrar una.
+—Si la *Magallanes* encontró una oportunidad, la expedición también puede encontrar una.
 
 —Hoy no la tiene y el reloj corre.
 
@@ -7961,7 +7961,7 @@ La voz de Cho se suavizó.
 
 —Nadie quiere serlo.
 
-Cho desvió la mirada hacia la insignia de la Alejandro en el uniforme de Helena.
+Cho desvió la mirada hacia la insignia de la *Alejandro* en el uniforme de Helena.
 
 —¿Qué ocurre?
 
@@ -7983,7 +7983,7 @@ Señaló el lema grabado bajo el emblema. Permaneció observándolo unos segundo
 
 ### Los Nombres que las Estrellas Recuerdan
 
-El puerto de acoplamiento estaba sorprendentemente concurrido. La pequeña corbeta Magallanes esperaba con las compuertas abiertas. Equipos de carga entraban y salían constantemente. Repuestos. Suministros. Equipos médicos. Sistemas criogénicos. Todo se cargaba a un ritmo frenético.
+El puerto de acoplamiento estaba sorprendentemente concurrido. La pequeña corbeta *Magallanes* esperaba con las compuertas abiertas. Equipos de carga entraban y salían constantemente. Repuestos. Suministros. Equipos médicos. Sistemas criogénicos. Todo se cargaba a un ritmo frenético.
 
 Varela fue el primero en recibirlos. Parecía más cansado que de costumbre. Y también más vivo. A veces ambas cosas ocurrían juntas.
 
@@ -8005,7 +8005,7 @@ Apareció una línea azul atravesando un auténtico infierno gravitacional. El c
 
 Varias miradas se cruzaron.
 
-—Estrecho de Magallanes.
+—Estrecho de *Magallanes*.
 
 Varela sonrió por primera vez en días.
 
@@ -8079,7 +8079,7 @@ La vos de Helena se cortó ya no podía seguir hablando. Entonces Varela carrasp
 
 Silencio.
 
-—He cargado algunos kilos de pescado en la Magallanes.
+—He cargado algunos kilos de pescado en la *Magallanes*.
 
 Helena lo observó unos segundos.
 
@@ -8197,13 +8197,13 @@ Cho tardó apenas un instante en responder.
 
 Rheakar observó a su alrededor. La tripulación organizaba el rescate con precisión de relojería. A través de los ventanales podía verse la eficiencia con la que los remolcadores aproximaban las cápsulas a las esclusas y la destreza con la que los montacargas retiraban las ya vacías hacia las zonas de almacenamiento.
 
-Cada vez que una esclusa se abría el personal de asistencia sanitaria acudía con prisa para atender los rescatados. Tras ellos, el personal de servicio, con agua, bocados dulces y salados, toallas y depósitos de residuos. La Alejandro y su tripulación había sido preparada para una misión de búsqueda y rescate. Y por primera vez desde el inicio de la expedición, la nave estaba haciendo exactamente aquello para lo que había sido enviada.
+Cada vez que una esclusa se abría el personal de asistencia sanitaria acudía con prisa para atender los rescatados. Tras ellos, el personal de servicio, con agua, bocados dulces y salados, toallas y depósitos de residuos. La *Alejandro* y su tripulación había sido preparada para una misión de búsqueda y rescate. Y por primera vez desde el inicio de la expedición, la nave estaba haciendo exactamente aquello para lo que había sido enviada.
 
 —Hace tiempo que no veía una nave capaz de inspirar confianza al cruzar una compuerta.
 
 Cho esbozó una leve sonrisa.
 
-—La Alejandro fue especialmente acondicionada para esta misión.
+—La *Alejandro* fue especialmente acondicionada para esta misión.
 
 —Permítame presentarles al Delegado Tharek Vhal.
 
@@ -8285,7 +8285,7 @@ Helena no pudo evitar notar como algunos acariciaban sus frentes o sus sienes.
 
 Rheakar dio un paso al frente.
 
-—Estamos aquí porque la Alejandro acudió en nuestra ayuda.
+—Estamos aquí porque la *Alejandro* acudió en nuestra ayuda.
 
 —Agradecemos su hospitalidad, capitán Cho.
 
@@ -8327,7 +8327,7 @@ Esta vez el silencio fue distinto. No era el silencio de la incertidumbre. Era e
 
 Cho esperó unos segundos.
 
-—Bienvenidos a bordo de la Alejandro.
+—Bienvenidos a bordo de la *Alejandro*.
 
 Cho retrocedió.
 
@@ -8973,7 +8973,7 @@ Helena esperó.
 
 —¿Nosotros?
 
-—La misión diplomática. La Santa Sofía. El embajador. Todos.
+—La misión diplomática. La *Santa Sofía*. El embajador. Todos.
 
 La respuesta llegó sin odio. Sin rabia. Sin desprecio. Precisamente por eso resultó inquietante.
 
@@ -10060,9 +10060,9 @@ Era exactamente el tipo de pensamiento que habría esperado provocar. Aun así, 
 
 La tensión en el puente se rompió con el sonido de una notificación. Varela agradeció la interrupción más de lo que estaba dispuesto a admitir. La oficial de operaciones leyó la notificación en voz alta:
 
-—Fragata Formosa. Enlace prioritario.
+—Fragata *Formosa*. Enlace prioritario.
 
-Cho aceptó la comunicación. La imagen del comandante de la Formosa apareció unos segundos después. Parecía cansado. Pero también excitado.
+Cho aceptó la comunicación. La imagen del comandante de la *Formosa* apareció unos segundos después. Parecía cansado. Pero también excitado.
 
 —Capitán, creo que deberían ver esto.
 
@@ -10082,7 +10082,7 @@ Varela se incorporó en su asiento.
 
 —¿Confirmación?
 
-El oficial de la Formosa asintió.
+El oficial de la *Formosa* asintió.
 
 —Es una biósfera activa.
 
@@ -10126,7 +10126,7 @@ Takoda observó la pantalla. Por un instante olvidó responder.
 
 Cho volvió su atención a la comunicación.
 
-—Formosa, reúnanse con Takoda en el planeta.
+—*Formosa*, reúnanse con Takoda en el planeta.
 
 El comandante de la fragata asintió inmediatamente.
 
@@ -10174,7 +10174,7 @@ Todos sonrieron. Patel volvió a su comida.
 
 Takoda recorría el planeta recogiendo muestras.
 
-A pocos metros de distancia, varios especialistas de la Formosa desplegaban sensores atmosféricos y biológicos. La actividad era frenética. Todo el mundo quería ser el primero en comprender aquel imposible.
+A pocos metros de distancia, varios especialistas de la *Formosa* desplegaban sensores atmosféricos y biológicos. La actividad era frenética. Todo el mundo quería ser el primero en comprender aquel imposible.
 
 Helena observaba el trabajo. Disfrutaba del viento moviendo la hierba. Del crujido suave de las ramas. De la luz cálida de aquella estrella amarilla. Durante unos minutos consiguió olvidar dónde estaba.
 
@@ -10194,7 +10194,7 @@ La antropóloga tardó unos segundos en responder.
 
 —Nada.
 
-Pero no era nada. Algo llevaba varios minutos intentando llamar su atención. Algo importante. Observó nuevamente a los miembros de la expedición repartidos por la llanura. Los científicos de la Formosa. Los especialistas de la Alejandro. Takoda.
+Pero no era nada. Algo llevaba varios minutos intentando llamar su atención. Algo importante. Observó nuevamente a los miembros de la expedición repartidos por la llanura. Los científicos de la *Formosa*. Los especialistas de la *Alejandro*. Takoda.
 
 Todos parecían absorber el descubrimiento con una mezcla de alivio y entusiasmo. Y ella también.
 
@@ -10208,13 +10208,13 @@ Durante toda la reunión había observado las reacciones de los demás con ciert
 
 ### Las Huellas de lo Invisible
 
-La alarma llegó desde la corbeta Amundsen cuando el equipo de exploración llevaba más de medio día en la superficie.
+La alarma llegó desde la corbeta *Amundsen* cuando el equipo de exploración llevaba más de medio día en la superficie.
 
 > Personal encontrado fallecido.
 > Esclusa de mantenimiento secundaria.
 > Cubierta ocho.
 
-Kovak llegó en un transporte desde la Alejandro. La esclusa ya había sido aislada. Dos agentes de seguridad custodiaban la entrada. El cadáver seguía donde había sido encontrado. Alférez Liam Foster. Veintisiete años. Especialista en comunicaciones.
+Kovak llegó en un transporte desde la *Alejandro*. La esclusa ya había sido aislada. Dos agentes de seguridad custodiaban la entrada. El cadáver seguía donde había sido encontrado. Alférez Liam Foster. Veintisiete años. Especialista en comunicaciones.
 
 Kovak observó el cuerpo durante unos segundos. La causa inmediata de la muerte parecía evidente. Descompresión. La puerta exterior había sido abierta mientras el alférez permanecía dentro del compartimento. La muerte debió ser casi instantánea.
 
@@ -10510,7 +10510,7 @@ La reunión de situación del día siguiente comenzó con una atmósfera complet
 
 Cho observó la mesa.
 
-—Informe de la Amundsen.
+—Informe de la *Amundsen*.
 
 Kovak activó una imagen de la esclusa.
 
@@ -10546,7 +10546,7 @@ Kovak amplió la imagen de la esclusa.
 
 Hizo una pausa.
 
-—Supongo que hay testigos, pero todos en la Amundsen dicen no saber nada.
+—Supongo que hay testigos, pero todos en la *Amundsen* dicen no saber nada.
 
 —Entonces tenemos testigos.
 
@@ -10794,7 +10794,7 @@ La reunión terminó oficialmente unos minutos después. Cho pidió a Malan y Ko
 
 Cho observó la pantalla apagada.
 
-—Encontramos un planeta imposible. Tenemos un muerto. Y seguimos sin saber dónde está la Santa Sofía.
+—Encontramos un planeta imposible. Tenemos un muerto. Y seguimos sin saber dónde está la *Santa Sofía*.
 
 Malan no respondió. Cho apoyó los antebrazos sobre la mesa.
 
@@ -10810,7 +10810,7 @@ Cho negó con la cabeza.
 
 »No sabemos qué está pasando. Ni quién mató a Foster.
 
-»Y no sabemos dónde está la nave que vinimos a buscar. ¿Los rescatamos o prolongamos su agonía? ¿Sabrán lo de los campos amortiguadores? Probablemente, tienen casi toda la tripulación de la Ojos de Ohmán.
+»Y no sabemos dónde está la nave que vinimos a buscar. ¿Los rescatamos o prolongamos su agonía? ¿Sabrán lo de los campos amortiguadores? Probablemente, tienen casi toda la tripulación de la *Ojos de Ohmán*.
 
 Cho hizo una pausa.
 
@@ -11096,7 +11096,7 @@ Y, por primera vez desde que había entrado, Helena dejó de observar aquella re
 
 La mañana encontró a la flota preparándose para partir. La estrella amarilla seguía ocupando una pequeña parte de la pantalla principal. Durante la noche la flota se había alejado lo suficiente, para alcanzar la zona segura de salto.
 
-En el puente reinaba una tranquilidad extraña. No era optimismo. Era alivio. Foster estaba muerto. El Murmullo continuaba. La Santa Sofía seguía desaparecida. Pero al menos volvían a moverse.
+En el puente reinaba una tranquilidad extraña. No era optimismo. Era alivio. Foster estaba muerto. El Murmullo continuaba. La *Santa Sofía* seguía desaparecida. Pero al menos volvían a moverse.
 
 Cho ocupó su asiento.
 
@@ -11168,7 +11168,7 @@ Una membrana del mismo tono de amarillo creció desde el centro de la formación
 
 El capitán esperaba el mensaje de confirmación de la llegada a destino, en cambio:
 
-—Capitán, disturbios en la Magallanes.
+—Capitán, disturbios en la *Magallanes*.
 
 —¿Qué clase de disturbios?
 
@@ -11188,7 +11188,7 @@ Todos entendieron la gravedad de aquellas palabras. Cho ya estaba de pie.
 
 —En pantalla.
 
-La proyección táctica sustituyó al mapa de navegación. La silueta de la Magallanes apareció sobre la mesa. Varios sectores parpadeaban en rojo.
+La proyección táctica sustituyó al mapa de navegación. La silueta de la *Magallanes* apareció sobre la mesa. Varios sectores parpadeaban en rojo.
 
 —¿Qué está pasando exactamente?
 
@@ -11282,7 +11282,7 @@ Aquello tampoco sorprendió a David Kovak. Permanecía inmóvil. Como si hubiera
 
 ### Los Demonios que Nos Habitan
 
-El capitán observó la pantalla táctica. Después la Magallanes. Los sectores en rojo. Finalmente volvió a mirar al jefe de seguridad.
+El capitán observó la pantalla táctica. Después la *Magallanes*. Los sectores en rojo. Finalmente volvió a mirar al jefe de seguridad.
 
 —Entonces demuéstreme que tenía razón.
 
@@ -11308,7 +11308,7 @@ Kovak cerró el canal. Cho lo observó durante un instante. Había aprobación e
 
 Nadie festejó el salto. Porque por primera vez desde que habían entrado en la Confluencia, la amenaza no estaba en la Confluencia. Estaba a bordo.
 
-Todos observaban la pantalla táctica. Los sectores rojos seguían parpadeando sobre la silueta de la Magallanes. Una cubierta. Después otra. Lentamente comenzaron a apagarse. Nadie comentó nada.
+Todos observaban la pantalla táctica. Los sectores rojos seguían parpadeando sobre la silueta de la *Magallanes*. Una cubierta. Después otra. Lentamente comenzaron a apagarse. Nadie comentó nada.
 
 Media hora después el canal volvió a abrirse. Esta vez la imagen era estable. El mayor Parker apareció en pantalla. Tenía el uniforme manchado de sangre. No parecía suya.
 
@@ -11509,7 +11509,7 @@ Y por primera vez desde que lo conocía, Yulia comprendió que el capitán realm
 
 Los dos días siguientes transcurrieron entre detenciones, servicios funerarios y juicios.
 
-La disciplina regresaba lentamente a la Alejandro, pero el descanso no. Cada mañana comenzaba de la misma manera: una inquietud difícil de explicar, una presión persistente detrás de los ojos y pequeños analgésicos que apenas conseguían aliviarla.
+La disciplina regresaba lentamente a la *Alejandro*, pero el descanso no. Cada mañana comenzaba de la misma manera: una inquietud difícil de explicar, una presión persistente detrás de los ojos y pequeños analgésicos que apenas conseguían aliviarla.
 
 Cho había terminado por acostumbrarse.
 
@@ -11743,7 +11743,7 @@ El ingeniero activó una representación de la nave sobre la mesa.
 
 —Sí, pero no la historia completa.
 
-El modelo cambió. Capas concéntricas aparecieron alrededor de la Alejandro.
+El modelo cambió. Capas concéntricas aparecieron alrededor de la *Alejandro*.
 
 —La configuración inicial se diseñó principalmente para protección de las mareas gravitatorias.
 
@@ -11807,7 +11807,7 @@ La sala quedó en silencio.
 
 Varela sonrió.
 
-—Creo que acabamos de convertir la Alejandro en un submarino.
+—Creo que acabamos de convertir la *Alejandro* en un submarino.
 
 Y por primera vez desde que habían entrado en la Confluencia, nadie sintió la necesidad de bromear sobre ello. Porque todos habían notado exactamente lo mismo.
 
@@ -11903,7 +11903,7 @@ Maarten amplió el mapa de la región.
 
 Varias trayectorias aparecieron proyectadas sobre la mesa.
 
-—Todavía no hemos encontrado rastros de la Santa Sofía.
+—Todavía no hemos encontrado rastros de la *Santa Sofía*.
 
 Nadie pareció sorprendido.
 
@@ -11965,9 +11965,9 @@ Señaló el punto brillante donde convergían las rutas.
 
 Cho terminó de comprender.
 
-—Incluyendo la Santa Sofía.
+—Incluyendo la *Santa Sofía*.
 
-—Incluyendo la Santa Sofía.
+—Incluyendo la *Santa Sofía*.
 
 La sala quedó en silencio. Aquel era el primer indicio real que habían encontrado desde que llegaron a la Confluencia.
 
@@ -11993,7 +11993,7 @@ La palabra atravesó el puente como un disparo. Cho levantó la vista.
 
 —Identifique y abran un canal.
 
-Las pantallas tácticas cambiaron inmediatamente. Dos firmas aparecieron delante de la Alejandro.
+Las pantallas tácticas cambiaron inmediatamente. Dos firmas aparecieron delante de la *Alejandro*.
 
 —No corresponden a ninguno de los perfiles que tenemos almacenados en la base de datos.
 
@@ -12023,7 +12023,7 @@ Como si hubiera estado esperando la pregunta, uno de los contactos modificó lig
 
 »Se acercan con trayectoria de intercepción.
 
-—Informen a la Madagascar.
+—Informen a la *Madagascar*.
 
 »Condición amarilla.
 
@@ -12041,9 +12041,9 @@ Como si hubiera estado esperando la pregunta, uno de los contactos modificó lig
 
 —Escudos a máxima potencia.
 
-—Nos disparan. La Madagascar coordina el contraataque con las corvetas.
+—Nos disparan. La *Madagascar* coordina el contraataque con las corvetas.
 
-Las naves hostiles pasaron cerca de la Alejandro dieron una vuelta y volvieron a disparar.
+Las naves hostiles pasaron cerca de la *Alejandro* dieron una vuelta y volvieron a disparar.
 
 —¿Daños?
 
@@ -12101,9 +12101,9 @@ Cho frunció el ceño.
 
 —Cúbranse donde puedan.
 
-Las naves hostiles hicieron una nueva vuelta por el flanco de la Alejandro, pero ahora dos Corbetas las estaban esperando y respondieron fuego.
+Las naves hostiles hicieron una nueva vuelta por el flanco de la *Alejandro*, pero ahora dos Corbetas las estaban esperando y respondieron fuego.
 
-Esta vez los atacantes no volvieron y se alejaron con máxima aceleración. La Madagascar, con la Amundsen, partieron tras ellos. Los hostiles abrieron sendos puentes y escaparon.
+Esta vez los atacantes no volvieron y se alejaron con máxima aceleración. La *Madagascar*, con la *Amundsen*, partieron tras ellos. Los hostiles abrieron sendos puentes y escaparon.
 
 —Los contactos desconocidos abandonan la zona.
 
@@ -12159,7 +12159,7 @@ El kallamita sonrió.
 
 —¿Aquí?
 
-—La Alejandro fue diseñada para pasar años lejos de cualquier puerto, como una nave autosuficiente.
+—La *Alejandro* fue diseñada para pasar años lejos de cualquier puerto, como una nave autosuficiente.
 
 »Cultivamos buena parte de nuestros alimentos. Y criamos el resto.
 
@@ -12187,7 +12187,7 @@ Algunas risas recorrieron la mesa.
 
 Helena observó la escena en silencio. Algo le llamó la atención. Recordaba perfectamente a los kallamitas de Novogord. Parecían disfrutar provocando a los sagitarianos. Discutían por deporte. Regateaban por diversión. Y rara vez dejaban pasar una oportunidad de incomodar a alguien. Sin embargo, el viajante estaba siendo sorprendentemente cordial. Casi amistoso.
 
-Pero no era eso lo que más la inquietaba. Parecía completamente indiferente a la presencia de la Alejandro. Como si recibir disparos en mitad de la Confluencia fuera algo perfectamente normal. Como si una nave de exploración sagitariana apareciendo en una ruta desconocida no tuviera nada de extraordinario. Helena empezó a preguntarse si realmente estaba viendo a un kallamita distinto. O si simplemente estaba viendo a un kallamita en su propio territorio.
+Pero no era eso lo que más la inquietaba. Parecía completamente indiferente a la presencia de la *Alejandro*. Como si recibir disparos en mitad de la Confluencia fuera algo perfectamente normal. Como si una nave de exploración sagitariana apareciendo en una ruta desconocida no tuviera nada de extraordinario. Helena empezó a preguntarse si realmente estaba viendo a un kallamita distinto. O si simplemente estaba viendo a un kallamita en su propio territorio.
 
 El viajante terminó su plato y solicitó otro con una seña al mozo antes de continuar.
 
@@ -13270,7 +13270,7 @@ La representación cambió y apareció el corredor de tránsito. Cho sonrió ape
 
 La membrana del puente comenzó a perder su coloración. Las estrellas aparecieron lentamente, primero como manchas difusas, después como puntos definidos sobre la oscuridad.
 
-La Alejandro emergió del tránsito acompañada por sus cinco naves de escolta.
+La *Alejandro* emergió del tránsito acompañada por sus cinco naves de escolta.
 
 —Tránsito completado —informó Maarten—. Desfase temporal nominal. Formación completa.
 
@@ -13302,13 +13302,13 @@ Maarten sonrió.
 
 Una comunicación apareció en la consola de operaciones.
 
-—Fragata Formosa ha iniciado el reconocimiento gravitacional.
+—Fragata *Formosa* ha iniciado el reconocimiento gravitacional.
 
 —Mantengan la formación.
 
-La Formosa estaba especialmente equipada para operaciones científicas. Sus instrumentos podían realizar observaciones mucho más detalladas que los sistemas ordinarios de navegación. Comenzó a desplegar sus sensores.
+La *Formosa* estaba especialmente equipada para operaciones científicas. Sus instrumentos podían realizar observaciones mucho más detalladas que los sistemas ordinarios de navegación. Comenzó a desplegar sus sensores.
 
-Sobre la mesa de navegación de la Alejandro apareció una representación tridimensional de la región.
+Sobre la mesa de navegación de la *Alejandro* apareció una representación tridimensional de la región.
 
 Varias estrellas enanas ocupaban posiciones alejadas entre sí. Entre ellas, una distribución irregular de planetas gigantes y otros cuerpos masivos formaba una estructura aproximadamente elíptica, casi circular.
 
@@ -13322,17 +13322,17 @@ Cho examinó la proyección.
 
 —No veo motivos para pensar lo contrario.
 
-La Formosa comenzó a transmitir los primeros resultados. Las masas conocidas aparecieron sobre el mapa. Después, sus campos gravitacionales calculados. Finalmente, las mediciones reales.
+La *Formosa* comenzó a transmitir los primeros resultados. Las masas conocidas aparecieron sobre el mapa. Después, sus campos gravitacionales calculados. Finalmente, las mediciones reales.
 
 Las dos representaciones no coincidían.
 
-—Alejandro, aquí Formosa. Tenemos una discrepancia en los gradientes. Repitiendo las mediciones.
+—*Alejandro*, aquí *Formosa*. Tenemos una discrepancia en los gradientes. Repitiendo las mediciones.
 
-Cho observó cómo desaparecía la primera representación. La Formosa inició una segunda serie de mediciones, utilizando diferentes referencias y reconstruyendo el campo desde varios puntos de observación. El resultado fue prácticamente idéntico.
+Cho observó cómo desaparecía la primera representación. La *Formosa* inició una segunda serie de mediciones, utilizando diferentes referencias y reconstruyendo el campo desde varios puntos de observación. El resultado fue prácticamente idéntico.
 
-—Alejandro, confirmamos la anomalía.
+—*Alejandro*, confirmamos la anomalía.
 
-—Adelante, Formosa.
+—Adelante, *Formosa*.
 
 —La distribución de masas no explica los gradientes observados. Esta anomalía es particularmente inusual. Todos esos cuerpos comparten prácticamente la misma órbita, pero sus posiciones no corresponden a ningún punto de equilibrio. Una formación así no debería ser estable. Y, aunque lo fuera, la gravedad en el centro de masa debería anularse prácticamente por completo. Aquí parece haber un máximo. Creo que ni Lagrange sabría qué hacer con esto.
 
@@ -13356,7 +13356,7 @@ Cho observó las líneas.
 
 —¿Qué estoy viendo?
 
-—Todavía no estamos seguros, capitán —respondió la Formosa—. Pero hay algo interesante.
+—Todavía no estamos seguros, capitán —respondió la *Formosa*—. Pero hay algo interesante.
 
 Una trayectoria apareció destacada. Después otra. Y otra. Todas terminaban regresando hacia el interior.
 
@@ -13382,7 +13382,7 @@ La imagen se transformó en un volumen tridimensional. Las líneas continuaban d
 
 Cho observó nuevamente el espacio exterior. No había nada que indicara la existencia de aquella estructura. Ninguna barrera. Ninguna singularidad. Ningún objeto que pareciera especialmente peligroso. Solamente estrellas lejanas y una región aparentemente vacía.
 
-—Formosa, ¿qué ocurriría si una nave entrara ahí?
+—*Formosa*, ¿qué ocurriría si una nave entrara ahí?
 
 —Podría permanecer en el interior.
 
@@ -13402,7 +13402,7 @@ Antes de que pudiera responder, la oficial de comunicaciones levantó la vista.
 
 —Capitán, recibimos una transmisión.
 
-—¿De la Formosa?
+—¿De la *Formosa*?
 
 —Negativo.
 
@@ -13422,11 +13422,11 @@ Una señal débil llenó el puente. Era una transmisión de auxilio. La señal l
 
 Cho hizo una señal a comunicaciones.
 
-—Identifíquense. Aquí el crucero Alejandro, de la Alianza Sagitario. Recibimos su transmisión.
+—Identifíquense. Aquí el crucero *Alejandro*, de la Alianza Sagitario. Recibimos su transmisión.
 
 Hubo una pausa.
 
-—¿Alejandro? ¿Han dicho crucero?
+—¿*Alejandro*? ¿Han dicho crucero?
 
 —Afirmativo. Estamos acompañados por cinco naves de escolta. ¿Cuál es su situación?
 
@@ -13448,7 +13448,7 @@ Cho intercambió una mirada con Maarten.
 
 —Entonces comprenderán que no deben intentar alcanzarnos.
 
-Cho observó la representación tridimensional que continuaba recibiendo datos de la Formosa.
+Cho observó la representación tridimensional que continuaba recibiendo datos de la *Formosa*.
 
 —¿Cuántas personas llevan a bordo?
 
@@ -13480,9 +13480,9 @@ El navegante examinó los gradientes.
 
 —Háganlo.
 
-—Capitán —intervino la Formosa—, recomendamos extremar las precauciones. La región presenta un confinamiento tridimensional. Una apertura convencional podría generar una transferencia gravitacional considerable.
+—Capitán —intervino la *Formosa*—, recomendamos extremar las precauciones. La región presenta un confinamiento tridimensional. Una apertura convencional podría generar una transferencia gravitacional considerable.
 
-—Recibido, Formosa. Necesito una solución para enviar suministros, no para trasladar una fragata.
+—Recibido, *Formosa*. Necesito una solución para enviar suministros, no para trasladar una fragata.
 
 —Estamos trabajando en ello.
 
@@ -13600,9 +13600,9 @@ Varela examinó los informes.
 
 Cho volvió su atención a la representación de la anomalía.
 
-La Formosa había completado nuevas mediciones. La región de confinamiento aparecía ahora delimitada por una superficie irregular, aproximadamente elíptica casi esférica.
+La *Formosa* había completado nuevas mediciones. La región de confinamiento aparecía ahora delimitada por una superficie irregular, aproximadamente elíptica casi esférica.
 
-—Formosa, informe.
+—*Formosa*, informe.
 
 —Hemos confirmado un volumen de confinamiento de aproximadamente diecisiete unidades astronómicas de diámetro.
 
@@ -13610,7 +13610,7 @@ Maarten levantó la vista.
 
 —Más allá de la órbita de Júpiter. Casi como la de Saturno.
 
-—Correcto —respondió la Formosa—. El campo presenta un mínimo local hacia uno de los flancos y un importante máximo en la región central. Las trayectorias de salida requieren superar gradientes que exceden las capacidades habituales de propulsión.
+—Correcto —respondió la *Formosa*—. El campo presenta un mínimo local hacia uno de los flancos y un importante máximo en la región central. Las trayectorias de salida requieren superar gradientes que exceden las capacidades habituales de propulsión.
 
 —¿Y los impulsores kenogravitatorios?
 
@@ -13624,7 +13624,7 @@ Cho observó las líneas que convergían sobre la representación.
 
 Una nueva comunicación llegó desde el transporte.
 
-—Alejandro, hemos recibido los suministros. Les estamos muy agradecidos.
+—*Alejandro*, hemos recibido los suministros. Les estamos muy agradecidos.
 
 —¿Cómo están sus pasajeros?
 
@@ -13648,11 +13648,11 @@ Maarten se volvió inmediatamente hacia la representación.
 
 —Transmitan los parámetros orbitales.
 
-Los datos aparecieron sobre la mesa. Maarten los examinó. La Formosa comenzó a procesarlos simultáneamente. Una trayectoria espiral surgió desde la posición del transporte. Describía sucesivas revoluciones alrededor del centro, alejándose lentamente hacia el exterior.
+Los datos aparecieron sobre la mesa. Maarten los examinó. La *Formosa* comenzó a procesarlos simultáneamente. Una trayectoria espiral surgió desde la posición del transporte. Describía sucesivas revoluciones alrededor del centro, alejándose lentamente hacia el exterior.
 
 La simulación continuó extendiéndose. La escala temporal comenzó a aumentar.
 
-—Alejandro, aquí Formosa. Hemos calculado la trayectoria.
+—*Alejandro*, aquí *Formosa*. Hemos calculado la trayectoria.
 
 —Adelante.
 
@@ -13706,7 +13706,7 @@ Cho se volvió hacia sus oficiales.
 
 Cho observó a sus oficiales.
 
-—Quiero que estudien todas las alternativas. Consulten con la Formosa y soliciten los recursos que necesiten.
+—Quiero que estudien todas las alternativas. Consulten con la *Formosa* y soliciten los recursos que necesiten.
 
 Se volvió hacia Varela.
 
@@ -13722,9 +13722,9 @@ Después miró a Maarten.
 
 ---
 
-En la sala de astrometría, la mesa holográfica era considerablemente más grande y estaba rodeada de pantallas que mostraban los datos en tiempo real. La representación tridimensional de la anomalía dominaba el centro de la estancia. Sobre ella se superponían las mediciones de la Formosa y varias trayectorias de escape, todas ellas descartadas.
+En la sala de astrometría, la mesa holográfica era considerablemente más grande y estaba rodeada de pantallas que mostraban los datos en tiempo real. La representación tridimensional de la anomalía dominaba el centro de la estancia. Sobre ella se superponían las mediciones de la *Formosa* y varias trayectorias de escape, todas ellas descartadas.
 
-Cho entró acompañado por Malan. Maarten y Varela aguardaban junto a varios especialistas. Una oficial de la Formosa participaba mediante un enlace holográfico.
+Cho entró acompañado por Malan. Maarten y Varela aguardaban junto a varios especialistas. Una oficial de la *Formosa* participaba mediante un enlace holográfico.
 
 —Bien, señores. ¿Qué tenemos?
 
@@ -13782,7 +13782,7 @@ Malan examinó el esquema.
 
 —Yo diría como una catapulta —respondió Varela.
 
-La oficial de la Formosa intervino.
+La oficial de la *Formosa* intervino.
 
 —El problema es la estabilidad del puente. La atracción gravitacional del confinamiento se propagará hacia el extremo exterior.
 
@@ -13842,7 +13842,7 @@ Abandonó la sala acompañado por Malan. Detrás de ellos, los oficiales regresa
 
 En otro sector de la nave donde los narimi suelen reunirse con frecuencia, Rheakar, Tharek y Selkar se sentaban junto a una mesa holográfica. Rheakar observaba la representación de la anomalía que Selkar había proyectado.
 
-La navegante llevaba algún tiempo estudiando los datos de la Formosa. Había reconstruido los gradientes y calculado una trayectoria que atravesaba el confinamiento hasta alcanzar una posición segura.
+La navegante llevaba algún tiempo estudiando los datos de la *Formosa*. Había reconstruido los gradientes y calculado una trayectoria que atravesaba el confinamiento hasta alcanzar una posición segura.
 
 —¿Es posible? —preguntó Rheakar.
 
@@ -14264,17 +14264,17 @@ Varela, en cambio, continuaba mirando las cinco cápsulas. Habían dedicado hora
 
 ### Más Allá del Futuro
 
-Maarten examinaba los cálculos junto a ella. Varela supervisaba los parámetros de propulsión, mientras los especialistas de la Formosa transmitían nuevas mediciones.
+Maarten examinaba los cálculos junto a ella. Varela supervisaba los parámetros de propulsión, mientras los especialistas de la *Formosa* transmitían nuevas mediciones.
 
 —Necesitamos conocer la distancia hasta el límite del confinamiento —indicó Selkar.
 
-—Depende de la dirección —respondió la Formosa—. La distribución no es uniforme.
+—Depende de la dirección —respondió la *Formosa*—. La distribución no es uniforme.
 
 —Busquen la trayectoria más favorable.
 
 La representación comenzó a girar. Varias líneas aparecieron y desaparecieron mientras los sistemas comparaban los gradientes. Finalmente, una quedó destacada.
 
-—Seis unidades astronómicas hasta el borde —informó la Formosa.
+—Seis unidades astronómicas hasta el borde —informó la *Formosa*.
 
 —¿Podemos acercarnos más al borde?
 
@@ -14288,7 +14288,7 @@ Selkar examinó la trayectoria.
 
 —Lo suficiente para que el extremo de llegada permanezca fuera de las resonancias y asegurar el punto de salida.
 
-—Tres unidades adicionales deberían proporcionar un margen razonable —intervino la Formosa.
+—Tres unidades adicionales deberían proporcionar un margen razonable —intervino la *Formosa*.
 
 Selkar asintió.
 
@@ -14328,7 +14328,7 @@ Cho, que había permanecido escuchando, intervino.
 
 Varela activó una nueva representación.
 
-—Tenemos tres corbetas disponibles. La Amundsen, la Shackleton y la Magallanes.
+—Tenemos tres corbetas disponibles. La *Amundsen*, la *Shackleton* y la *Magallanes*.
 
 Las características de las tres aparecieron sobre la mesa.
 
@@ -14336,9 +14336,9 @@ Las características de las tres aparecieron sobre la mesa.
 
 Varela examinó los datos.
 
-—La Amundsen es la más rápida. Sus propulsores están en mejores condiciones para soportar un régimen de trabajo prolongado.
+—La *Amundsen* es la más rápida. Sus propulsores están en mejores condiciones para soportar un régimen de trabajo prolongado.
 
-—Entonces utilicemos la Amundsen.
+—Entonces utilicemos la *Amundsen*.
 
 Selkar comenzó a introducir los nuevos parámetros.
 
@@ -14352,9 +14352,9 @@ La navegante observó los datos.
 
 Maarten respondió.
 
-—Estamos trabajando con la estimación de la Formosa. Todavía no conocemos su masa exacta.
+—Estamos trabajando con la estimación de la *Formosa*. Todavía no conocemos su masa exacta.
 
-—¿Y si mejor transportamos todos a la Amundsen y dejamos el transporte?
+—¿Y si mejor transportamos todos a la *Amundsen* y dejamos el transporte?
 
 —Podemos hacerlo —respondió Varela—. Pero tendríamos que llevarlos a un lugar seguro antes de continuar la expedición.
 
@@ -14380,7 +14380,7 @@ Varela examinó el conjunto.
 
 —Lo sé —respondió Selkar—. Necesitaremos amarras físicas.
 
-—La Amundsen tendrá que proporcionar todo el empuje.
+—La *Amundsen* tendrá que proporcionar todo el empuje.
 
 —Exactamente.
 
@@ -14394,7 +14394,7 @@ Cho observó la representación.
 
 —¿De tránsito?
 
-—Aproximadamente. Utilizando los propulsores convencionales de la Amundsen y considerando la masa estimada del transporte.
+—Aproximadamente. Utilizando los propulsores convencionales de la *Amundsen* y considerando la masa estimada del transporte.
 
 Rheakar se volvió hacia Selkar.
 
@@ -14432,7 +14432,7 @@ Cho contempló las dos naves suspendidas dentro de la membrana.
 
 —¿Qué necesitan para mejorar esos cálculos?
 
-—La masa real del transporte, sus puntos de anclaje y una evaluación de los propulsores de la Amundsen —respondió Selkar.
+—La masa real del transporte, sus puntos de anclaje y una evaluación de los propulsores de la *Amundsen* —respondió Selkar.
 
 —Varela, encárguese.
 
@@ -14492,7 +14492,7 @@ Cho volvió a mirar a Tharek.
 
 Finalmente, se volvió hacia Rheakar.
 
-—La Amundsen estará a sus órdenes durante el rescate.
+—La *Amundsen* estará a sus órdenes durante el rescate.
 
 Rheakar inclinó ligeramente la cabeza.
 
@@ -14508,7 +14508,7 @@ Cho observó una última vez la representación.
 
 Se volvió hacia Varela.
 
-—Preparen la Amundsen.
+—Preparen la *Amundsen*.
 
 Después miró a Selkar.
 
@@ -14530,11 +14530,11 @@ Cho abandonó la sala. Sobre la mesa permanecieron las dos operaciones. La Catap
 
 Durante las siguientes treinta y seis horas, los equipos de ingeniería y navegación trabajaron conjuntamente para completar los preparativos. Se verificaron los sistemas de propulsión, se ajustaron los parámetros del puente y se realizaron las últimas simulaciones.
 
-Finalmente, la Amundsen estaba lista para ingresar en el confinamiento, con Rheakar al mando operativo y Selkar a cargo de la navegación.
+Finalmente, la *Amundsen* estaba lista para ingresar en el confinamiento, con Rheakar al mando operativo y Selkar a cargo de la navegación.
 
-En el puente de la Alejandro, Cho observaba la representación de ambas naves.
+En el puente de la *Alejandro*, Cho observaba la representación de ambas naves.
 
-—Amundsen, aquí Alejandro. ¿Situación?
+—*Amundsen*, aquí *Alejandro*. ¿Situación?
 
 —Tripulación completa, capitán —respondió Rheakar—. Sistemas operativos. Estamos preparados.
 
@@ -14548,13 +14548,13 @@ Selkar revisó las coordenadas por última vez.
 
 —Inicien el salto.
 
-La membrana comenzó a expandirse alrededor de la Amundsen. Durante unos instantes adquirió la coloración característica del interior del confinamiento.
+La membrana comenzó a expandirse alrededor de la *Amundsen*. Durante unos instantes adquirió la coloración característica del interior del confinamiento.
 
 Después desapareció.
 
-En la Alejandro, la representación de la corbeta se extinguió y reapareció casi inmediatamente junto al transporte. Se sintió la atracción de la trampa a través del puente.
+En la *Alejandro*, la representación de la corbeta se extinguió y reapareció casi inmediatamente junto al transporte. Se sintió la atracción de la trampa a través del puente.
 
-—Alejandro, aquí Amundsen. Tránsito completado. Posición confirmada.
+—*Alejandro*, aquí *Amundsen*. Tránsito completado. Posición confirmada.
 
 Cho asintió.
 
@@ -14564,7 +14564,7 @@ Cho asintió.
 
 ---
 
-Desde el puente de la Amundsen, el transporte parecía todavía más pequeño que en las imágenes de la Formosa.
+Desde el puente de la *Amundsen*, el transporte parecía todavía más pequeño que en las imágenes de la *Formosa*.
 
 Su casco alargado mostraba modificaciones realizadas durante años de servicio. Conductos exteriores, módulos y estructuras añadidas rompían la simetría original de la nave.
 
@@ -14578,13 +14578,13 @@ Selkar examinó las lecturas.
 
 —Proceda.
 
-La Amundsen comenzó a acercarse lentamente.
+La *Amundsen* comenzó a acercarse lentamente.
 
-—Transporte civil, aquí corbeta Amundsen. Solicitamos autorización para aproximación y remolque.
+—Transporte civil, aquí corbeta *Amundsen*. Solicitamos autorización para aproximación y remolque.
 
 La respuesta llegó casi inmediatamente.
 
-—¿Amundsen?, les advertimos que no ingresaran.
+—¿*Amundsen*?, les advertimos que no ingresaran.
 
 —Recibimos su advertencia.
 
@@ -14612,11 +14612,11 @@ El capitán del transporte tardó unos segundos en responder.
 
 ---
 
-Los equipos de la Amundsen inspeccionaron los puntos de anclaje del transporte. Algunos necesitaron refuerzos. La vieja nave había sido construida para soportar años de servicio y reparaciones, pero no para una maniobra semejante.
+Los equipos de la *Amundsen* inspeccionaron los puntos de anclaje del transporte. Algunos necesitaron refuerzos. La vieja nave había sido construida para soportar años de servicio y reparaciones, pero no para una maniobra semejante.
 
-Varela supervisaba los trabajos desde la Alejandro.
+Varela supervisaba los trabajos desde la *Alejandro*.
 
-—Amundsen, recomendamos distribuir la carga entre los anclajes principales y secundarios.
+—*Amundsen*, recomendamos distribuir la carga entre los anclajes principales y secundarios.
 
 —Recibido —respondió Rheakar.
 
@@ -14630,7 +14630,7 @@ No era una línea recta. La ruta aprovechaba los gradientes disponibles para des
 
 —Inicien el remolque.
 
-Los impulsores de la Amundsen comenzaron a modificar suavemente la trayectoria de ambas naves. Las amarras conservaron la separación prevista mientras el transporte acompañaba el movimiento.
+Los impulsores de la *Amundsen* comenzaron a modificar suavemente la trayectoria de ambas naves. Las amarras conservaron la separación prevista mientras el transporte acompañaba el movimiento.
 
 Después ambas naves comenzaron a desplazarse juntas.
 
@@ -14644,7 +14644,7 @@ Selkar observó la trayectoria.
 
 ---
 
-La Amundsen mantuvo un impulso moderado, corrigiendo periódicamente su trayectoria conforme cambiaban los gradientes. Desde la Alejandro y la Formosa los especialistas intercambiaban datos con Selkar, ajustando los parámetros del futuro salto.
+La *Amundsen* mantuvo un impulso moderado, corrigiendo periódicamente su trayectoria conforme cambiaban los gradientes. Desde la *Alejandro* y la *Formosa* los especialistas intercambiaban datos con Selkar, ajustando los parámetros del futuro salto.
 
 En el transporte, sus quince tripulantes trabajaban para mantener los sistemas esenciales. Los suministros enviados por la flota habían mejorado las condiciones de habitabilidad, pero el reactor principal aún requería trabajo para ponerlo en línea.
 
@@ -14664,11 +14664,11 @@ Rheakar examinó la trayectoria.
 
 —Cincuenta y seis minutos.
 
-—Informe a la Alejandro.
+—Informe a la *Alejandro*.
 
 La comunicación se estableció inmediatamente.
 
-—Alejandro, aquí Amundsen. Remolque estable. Alcanzaremos la posición de salto dentro de cincuenta y cinco minutos.
+—*Alejandro*, aquí *Amundsen*. Remolque estable. Alcanzaremos la posición de salto dentro de cincuenta y cinco minutos.
 
 —Recibido, Rheakar —respondió Cho—. ¿Estado de ambas naves?
 
@@ -14700,7 +14700,7 @@ Selkar señaló la representación del puente temporal.
 
 —Ninguno que no hayamos previsto.
 
-Rheakar observó la pequeña nave que continuaba unida a la Amundsen.
+Rheakar observó la pequeña nave que continuaba unida a la *Amundsen*.
 
 —Entonces terminemos.
 
@@ -14710,7 +14710,7 @@ Las dos naves continuaron avanzando lentamente hacia la posición de salto.
 
 ---
 
-La Amundsen alcanzó la posición de salto.
+La *Amundsen* alcanzó la posición de salto.
 
 —Posición confirmada —informó Selkar—. Podemos comenzar.
 
@@ -14726,7 +14726,7 @@ Rheakar observó los indicadores.
 
 Rheakar activó las comunicaciones.
 
-—Alejandro, aquí Amundsen. Estamos en posición. Solicitamos autorización para iniciar Montaña Rusa.
+—*Alejandro*, aquí *Amundsen*. Estamos en posición. Solicitamos autorización para iniciar Montaña Rusa.
 
 —Autorizados, Rheakar. Buena suerte.
 
@@ -14736,7 +14736,7 @@ La comunicación terminó. Selkar inició la apertura.
 
 La membrana negra comenzó a expandirse alrededor de ambas naves. A diferencia de los puentes habituales, no adquirió la coloración del destino. Parecía como si un agujero negro estuviera devorando ambas naves hasta que desaparecieron en su interior.
 
-En la Alejandro, la señal de la Amundsen desapareció de los sistemas de comunicación.
+En la *Alejandro*, la señal de la *Amundsen* desapareció de los sistemas de comunicación.
 
 —Aún puedo verla por el telescopio —observó Helena.
 
@@ -14750,9 +14750,9 @@ La espera había comenzado.
 
 ### Solamente Podemos Esperar
 
-Todavía no había noticias de la Amundsen. Helena consultó el cronómetro por tercera vez. Veintisiete minutos. Había intentado concentrarse en los informes médicos del transporte, pero terminaba regresando a la misma pantalla.
+Todavía no había noticias de la *Amundsen*. Helena consultó el cronómetro por tercera vez. Veintisiete minutos. Había intentado concentrarse en los informes médicos del transporte, pero terminaba regresando a la misma pantalla.
 
-Finalmente se levantó. Necesitaba caminar. Abandonó la sala de operaciones y recorrió los pasillos de la Alejandro. A su alrededor, la tripulación continuaba trabajando, aunque las conversaciones parecían haberse reducido al mínimo. Técnicos transportaban equipos, oficiales intercambiaban informes y pequeños vehículos de servicio circulaban entre las cubiertas.
+Finalmente se levantó. Necesitaba caminar. Abandonó la sala de operaciones y recorrió los pasillos de la *Alejandro*. A su alrededor, la tripulación continuaba trabajando, aunque las conversaciones parecían haberse reducido al mínimo. Técnicos transportaban equipos, oficiales intercambiaban informes y pequeños vehículos de servicio circulaban entre las cubiertas.
 
 Ochenta y cinco personas viajaban hacia un futuro que todavía no había llegado. Con ellas iba una tripulación que había decidido arriesgar su propia nave para rescatarlas.
 
@@ -14770,7 +14770,7 @@ Una oficial que observaba desde la entrada la reconoció.
 
 Helena volvió la vista hacia el grupo.
 
-—¿Por la Amundsen?
+—¿Por la *Amundsen*?
 
 —Manifestando su regreso.
 

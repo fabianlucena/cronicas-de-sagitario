@@ -1,28 +1,28 @@
 # Personajes de Por lo que decidas
 
-| Personaje               | Rol                                               | Facción        | Grado                | Tema        |
-| ----------------------- | ------------------------------------------------- | -------------- | -------------------- | ----------- |
-| Helena Arce             | Antropóloga, protagonista                         | Sagitario      |                      | Comprender  |
-| Amina Rahal             | Almirante, diplomática                            | Sagitario      | Almirante            |             |
-| Jun Cho                 | Capitan                                           | Sagitario      | Comodoro             |             |
-| Varela                  | Jefe de Ingenieros                                | Sagitario      | Mayor                |             |
-| Dra. Meera Patel        | Doctora en jefe de la nave                        | Sagitario      | Comandante           |             |
-| Maarten van der Meer    | Navegante                                         | Sagitario      | Capitán de corbeta   |             |
-| Dr. Takoda Sinclair     | Xenobiólogo                                       | Humano         |                      |             |
-| Dra. Yulia Melnyk       | Psicóloga clínica                                 | Humana         |                      |             |
-| Pieter Malan            | Primer oficial                                    | Sagitario      | Comandante           |             |
-| David Kovak             | Jefe de seguridad                                 | Sagitario      | Teniente Comandante. |             |
-| Embajador Adrien Moreau | Embajador sagitariano perdido                     |                |                      |             |
-| Virglio Aresh           | Embajador Narimi                                  | Narimis        |                      | Conciliar   |
-| Custodio                |                                                   | Custodios      |                      | Recordar    |
-| Purificador             |                                                   | Purificadores  |                      | Proteger    |
-| Agente de la Orden      |                                                   | Noveno Verso   |                      | Controlar   |
-| Escucha                 |                                                   | Escuchas       |                      | Escuchar    |
-| Thzari                  | Madre de los Mundos                               | Mundos Gemelos |                      | Sufrimiento |
-| Cofradía de las Raíces  |                                                   |                |                      |             |
-| Rheakar Sol<br>(varón)  | Maestre (Primer oficial)                          | Lanza de Ithar | Maestre              |             |
-| Tharek Vhal<br>(varón)  | Purificador - Orden del noveno verso              | Lanza de Ithar | Delegado             |             |
-| Selkar Nerís<br>(mujer) | Navegante - Centinela (Guardianes del crepúsculo) | Lanza de Ithar | Navegante            |             |
+| Personaje               | Rol                                               | Facción          | Grado                | Tema        |
+| ----------------------- | ------------------------------------------------- | ---------------- | -------------------- | ----------- |
+| Helena Arce             | Antropóloga, protagonista                         | Sagitario        |                      | Comprender  |
+| Amina Rahal             | Almirante, diplomática                            | Sagitario        | Almirante            |             |
+| Jun Cho                 | Capitan                                           | Sagitario        | Comodoro             |             |
+| Varela                  | Jefe de Ingenieros                                | Sagitario        | Mayor                |             |
+| Dra. Meera Patel        | Doctora en jefe de la nave                        | Sagitario        | Comandante           |             |
+| Maarten van der Meer    | Navegante                                         | Sagitario        | Capitán de corbeta   |             |
+| Dr. Takoda Sinclair     | Xenobiólogo                                       | Humano           |                      |             |
+| Dra. Yulia Melnyk       | Psicóloga clínica                                 | Humana           |                      |             |
+| Pieter Malan            | Primer oficial                                    | Sagitario        | Comandante           |             |
+| David Kovak             | Jefe de seguridad                                 | Sagitario        | Teniente Comandante. |             |
+| Embajador Adrien Moreau | Embajador sagitariano perdido                     |                  |                      |             |
+| Virglio Aresh           | Embajador Narimi                                  | Narimis          |                      | Conciliar   |
+| Custodio                |                                                   | Custodios        |                      | Recordar    |
+| Purificador             |                                                   | Purificadores    |                      | Proteger    |
+| Agente de la Orden      |                                                   | Noveno Verso     |                      | Controlar   |
+| Escucha                 |                                                   | Escuchas         |                      | Escuchar    |
+| Thzari                  | Madre de los Mundos                               | Mundos Gemelos   |                      | Sufrimiento |
+| Cofradía de las Raíces  |                                                   |                  |                      |             |
+| Rheakar Sol<br>(varón)  | Maestre (Primer oficial)                          | *Lanza de Ithar* | Maestre              |             |
+| Tharek Vhal<br>(varón)  | Purificador - Orden del noveno verso              | *Lanza de Ithar* | Delegado             |             |
+| Selkar Nerís<br>(mujer) | Navegante - Centinela (Guardianes del crepúsculo) | *Lanza de Ithar* | Navegante            |             |
 
 ## Grados militares
 
@@ -240,7 +240,7 @@ Y que conservar la identidad puede ser más importante que recuperar la cordura 
 
 ### Pieter Malan
 
-**Cargo:** Primer Oficial de la _Alejandro_.
+**Cargo:** Primer Oficial de la *Alejandro*.
 
 **Edad:** 52 años.
 
@@ -255,7 +255,7 @@ Una de las colonias humanas más antiguas fundadas por descendientes de colonos 
 - Sirvió en patrullas de frontera durante más de dos décadas.
 - Participó en operaciones de rescate, escolta y exploración de larga distancia.
 - Ascendió lentamente por méritos, no por influencia.
-- Fue Primer Oficial de tres naves de exploración antes de ser asignado a la _Alejandro_.
+- Fue Primer Oficial de tres naves de exploración antes de ser asignado a la *Alejandro*.
 
 #### Reputación
 
@@ -293,7 +293,7 @@ Su filosofía profesional podría resumirse en:
 
 ### David Kovak
 
-**Cargo:** Jefe de Seguridad de la _Alejandro_
+**Cargo:** Jefe de Seguridad de la *Alejandro*
 
 **Edad:** alrededor de 48-55 años.
 

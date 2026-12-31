@@ -388,7 +388,7 @@ Varela asintió lentamente.
 
 —¿A quién pensaba darle el puesto?
 
-—Al jefe de ingenieros de la Formosa.
+—Al jefe de ingenieros de la *Formosa*.
 
 —Ah.
 
@@ -402,7 +402,7 @@ El ingeniero permaneció unos segundos en silencio.
 
 Cho cerró la pantalla.
 
-—Entré en la Alejandro.
+—Entré en la *Alejandro*.
 
 —Y allí estaba usted.
 
@@ -454,13 +454,13 @@ Varela sonrió.
 
 El silencio se prolongó un instante.
 
-—Entonces, ¿qué ocurrió con el ingeniero de la Formosa?
+—Entonces, ¿qué ocurrió con el ingeniero de la *Formosa*?
 
 —Nada.
 
 —¿Nada?
 
-—Sigue siendo el jefe de ingenieros de la Formosa.
+—Sigue siendo el jefe de ingenieros de la *Formosa*.
 
 —Debe odiarme.
 

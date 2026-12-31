@@ -916,7 +916,7 @@ Nada encaja completamente.
 
 Pero una conclusión emerge:
 
-La Santa Sofía realmente se dirigió hacia la Confluencia.
+La *Santa Sofía* realmente se dirigió hacia la Confluencia.
 
 ---
 
@@ -986,7 +986,7 @@ Interferencias.
 
 Después silencio.
 
-Y la Alejandro desaparece en la Confluencia.
+Y la *Alejandro* desaparece en la Confluencia.
 
 ---
 
@@ -1029,9 +1029,9 @@ Y la Alejandro desaparece en la Confluencia.
 
 ### 2. El incidente de la Shackleton
 
-- Una marea gravitatoria impredecible desplaza a la corbeta Shackleton.
+- Una marea gravitatoria impredecible desplaza a la corbeta *Shackleton*.
 - Maniobra de emergencia.
-- Colisión menor con la Alejandro.
+- Colisión menor con la *Alejandro*.
 - Heridos leves.
 - Daños menores.
 - Confusión en los puentes.
@@ -1209,7 +1209,7 @@ Repasa hechos verificables:
 
 - quién es;
 - de dónde viene;
-- por qué está en la Alejandro;
+- por qué está en la *Alejandro*;
 - quién era el embajador;
 - qué investigaciones realizó.
 
@@ -1225,7 +1225,7 @@ Como una maniobra de supervivencia mental.
 
 ### 11. La Magallanes
 
-Helena llama a la Magallanes.
+Helena llama a la *Magallanes*.
 
 Pregunta simplemente:
 
@@ -1241,7 +1241,7 @@ La conocen.
 
 La recuerdan.
 
-La Magallanes está comprometida también.
+La *Magallanes* está comprometida también.
 
 ---
 
@@ -1265,7 +1265,7 @@ No como una persona que recuerda.
 
 Helena comprende algo crucial:
 
-El médico de la Formosa no está comprometido.
+El médico de la *Formosa* no está comprometido.
 
 ---
 
@@ -1275,7 +1275,7 @@ Conversación privada.
 
 El médico reconoce patrones similares.
 
-Detectó el fenómeno en la Formosa.
+Detectó el fenómeno en la *Formosa*.
 
 Se medicó a sí mismo.
 
@@ -1354,7 +1354,7 @@ Yulia Melnyk acepta medidas extraordinarias:
 - aislamiento de casos graves;
 - supervisión psiquiátrica masiva.
 
-La Alejandro deja de parecer una nave de exploración.
+La *Alejandro* deja de parecer una nave de exploración.
 
 Empieza a parecer un hospital.
 
@@ -1445,7 +1445,7 @@ Y precisamente por eso es aterrador.
 #### Contenido
 
 - Reunión entre médicos.
-- Participan Helena, Yulia, el médico de la Formosa y oficiales principales.
+- Participan Helena, Yulia, el médico de la *Formosa* y oficiales principales.
 - El fenómeno Nadia se ha reducido.
 - Los antipsicóticos funcionan.
 
@@ -1455,7 +1455,7 @@ Pero:
 - la respuesta disminuye;
 - el patrón coincide con casos históricos.
 
-El médico de la Formosa presenta la proyección.
+El médico de la *Formosa* presenta la proyección.
 
 #### Descubrimiento
 
@@ -1588,7 +1588,7 @@ Crear atmósfera.
 
 Montaje.
 
-La Alejandro cambia.
+La *Alejandro* cambia.
 
 - cubiertas cerradas;
 - laboratorios vacíos;
@@ -1888,7 +1888,7 @@ La moral se encuentra deteriorada.
 
 #### Apertura
 
-Helena da el primer paso para abordar la Magallanes. Suena una nueva alarma de navegación. Al principio parece otro incidente menor. Entonces llegan las detecciones.
+Helena da el primer paso para abordar la *Magallanes*. Suena una nueva alarma de navegación. Al principio parece otro incidente menor. Entonces llegan las detecciones.
 
 - una cápsula;
 - siete cápsulas;
@@ -1899,7 +1899,7 @@ Finalmente se informa:
 
 - 186 supervivientes narimi.
 
-Se cancela la salida de la Magallanes, Helena siente alivio, pero teme sentir esperanza. La expedición inicia inmediatamente la operación de rescate. Cho: "Han estado 27 días en cápsulas de evacuación, no los haré esperar un minuto más"
+Se cancela la salida de la *Magallanes*, Helena siente alivio, pero teme sentir esperanza. La expedición inicia inmediatamente la operación de rescate. Cho: "Han estado 27 días en cápsulas de evacuación, no los haré esperar un minuto más"
 
 ---
 
@@ -1921,7 +1921,7 @@ Se encuentran semanas después de la destrucción de una corbeta de escolta pert
 
 A partir de entrevistas fragmentarias se reconstruye una historia incompleta.
 
-La corbeta Lanza de Ithar emerge dañada tras el combate.
+La corbeta *Lanza de Ithar* emerge dañada tras el combate.
 
 Poco después pierde potencia y capacidad de maniobra.
 
@@ -1943,7 +1943,7 @@ No existe prueba definitiva.
 
 Su figura comienza a adquirir dimensiones legendarias.
 
-El primer oficial pregunta que pasó con la Santa Sofía, le comentan que logró escapar y que la están buscando. Los felicitan por su arrojo en batalla y la oportunidad que le dieron de escapar.
+El primer oficial pregunta que pasó con la *Santa Sofía*, le comentan que logró escapar y que la están buscando. Los felicitan por su arrojo en batalla y la oportunidad que le dieron de escapar.
 
 ---
 
@@ -2086,7 +2086,7 @@ Esta revelación prepara directamente el conflicto técnico y filosófico del ca
 
 #### Escena 1. Otra alarma más
 
-- Helena regresa a la Magallanes.
+- Helena regresa a la *Magallanes*.
 - Suena una alarma de navegación.
 - Irritación y cansancio acumulado.
 
@@ -2098,7 +2098,7 @@ Esta revelación prepara directamente el conflicto técnico y filosófico del ca
 
 #### Escena 3. Carrera de rescate
 
-- La Magallanes maniobra para interceptar.
+- La *Magallanes* maniobra para interceptar.
 - Cho prioriza el rescate.
 - Comienza la recuperación de cápsulas.
 
@@ -2782,7 +2782,7 @@ Sino para preservar la estabilidad cognitiva.
 
 #### El estrecho de Magallanes
 
-La expedición bautizó anteriormente un corredor gravitatorio con el nombre de Estrecho de Magallanes.
+La expedición bautizó anteriormente un corredor gravitatorio con el nombre de Estrecho de *Magallanes*.
 
 Ahora la comparación adquiere un significado distinto.
 
@@ -2930,11 +2930,11 @@ Es una crisis social.
 
 Tras un nuevo salto, San Antonio decide actuar.
 
-Un grupo organizado intenta tomar el puente de la Magallanes.
+Un grupo organizado intenta tomar el puente de la *Magallanes*.
 
 Solo entonces se comprende el significado de su nombre.
 
-Como la nave San Antonio de la expedición histórica de Magallanes, desean abandonar el viaje.
+Como la nave San Antonio de la expedición histórica de *Magallanes*, desean abandonar el viaje.
 
 Renunciar a la travesía.
 
@@ -3023,9 +3023,9 @@ Está formado principalmente por:
 - Selkar;
 - algunos custodios;
 - varios navegantes;
-- unos pocos supervivientes de la Lanza de Ithar.
+- unos pocos supervivientes de la *Lanza de Ithar*.
 
-Están confinados en la Alejandro.
+Están confinados en la *Alejandro*.
 
 No poseen armas.
 
@@ -3216,7 +3216,7 @@ Han pasado tres días desde el motín.
 Ya se realizó el servicio por:
 
 - Liam Foster;
-- los muertos de la Magallanes.
+- los muertos de la *Magallanes*.
 
 No se describe.
 
@@ -3375,7 +3375,7 @@ No completamente.
 
 Pero lo suficiente.
 
-La Formosa comienza a generar mapas.
+La *Formosa* comienza a generar mapas.
 
 Por primera vez existe:
 

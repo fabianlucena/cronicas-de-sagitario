@@ -250,7 +250,7 @@ La guerra terminó porque uno de los bandos dejó de existir.
 
 ### Capítulo VI - Los supervivientes
 
-La Santa Sofía rescata refugiados.
+La *Santa Sofía* rescata refugiados.
 
 Miles sobreviven.
 

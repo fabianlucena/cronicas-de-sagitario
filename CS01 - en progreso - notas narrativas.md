@@ -95,12 +95,12 @@ El objetivo sigue siendo avanzar hacia la Encrucijada y alcanzar el Faro.
 
 La expedición está compuesta por:
 
-* Crucero Alejandro.
-* Fragata Madagascar.
-* Fragata Formosa.
-* Corbeta Amundsen.
-* Corbeta Shackleton.
-* Corbeta Magallanes.
+* Crucero *Alejandro*.
+* Fragata *Madagascar*.
+* Fragata *Formosa*.
+* Corbeta *Amundsen*.
+* Corbeta *Shackleton*.
+* Corbeta *Magallanes*.
 
 Las naves realizan el salto previsto.
 
@@ -112,7 +112,7 @@ Al emerger descubren una anomalía gravitacional extraordinaria.
 
 Permanece fuera de la región de confinamiento durante toda la operación de rescate.
 
-Únicamente la Amundsen ingresará voluntariamente en ella.
+Únicamente la *Amundsen* ingresará voluntariamente en ella.
 
 Esta distinción debe mantenerse absolutamente clara durante la narración.
 
@@ -510,7 +510,7 @@ Esta es una regla tecnológica ya establecida desde el capítulo 1.
 
 Durante el ataque contra las fragatas diplomáticas, los agresores desplegaron una red de campos amortiguadores que impidió estabilizar las soluciones de tránsito.
 
-La Santa Sofía terminó saltando hacia la Confluencia por la única ruta disponible.
+La *Santa Sofía* terminó saltando hacia la Confluencia por la única ruta disponible.
 
 No debe introducirse una excepción basada en la intensidad del campo.
 
@@ -616,7 +616,7 @@ El desenlace de su enfermedad corresponde a capítulos posteriores.
 
 ### 9.1. Situación
 
-Mientras la flota suministra recursos a la Peregrina, los oficiales de la Alejandro intentan desarrollar una operación de rescate.
+Mientras la flota suministra recursos a la Peregrina, los oficiales de la *Alejandro* intentan desarrollar una operación de rescate.
 
 Participan principalmente:
 
@@ -814,7 +814,7 @@ La discusión es moral.
 
 #### Rheakar Sol
 
-Maestre de la Lanza de Ithar.
+Maestre de la *Lanza de Ithar*.
 
 Representa la responsabilidad del mando y el deber.
 
@@ -1064,7 +1064,7 @@ Los narimi reconocen una situación para la que conocen una maniobra excepcional
 * Rheakar Sol.
 * Selkar Nerís.
 
-**Nave elegida:** Amundsen.
+**Nave elegida:** *Amundsen*.
 
 ### 13.2. Objetivo
 
@@ -1072,7 +1072,7 @@ Ingresar en la trampa, alcanzar la Peregrina y remolcarla completa mediante un p
 
 No se evacuará individualmente a los pasajeros.
 
-La Amundsen transportará la nave completa.
+La *Amundsen* transportará la nave completa.
 
 ### 13.3. Principio general
 
@@ -1180,7 +1180,7 @@ En la operación Montaña Rusa:
 
 * La separación espacial entre extremos es de aproximadamente 9 UA.
 * La distancia efectiva dentro del puente es considerablemente menor.
-* La Amundsen debe recorrer esa distancia utilizando propulsión convencional.
+* La *Amundsen* debe recorrer esa distancia utilizando propulsión convencional.
 * La masa adicional de la Peregrina aumenta las exigencias de empuje.
 
 **La dificultad no consiste en recorrer físicamente las 9 UA, sino en mantener el puente estable durante el tiempo necesario para atravesarlo.**
@@ -1284,7 +1284,7 @@ El desplazamiento temporal y la duración del tránsito son magnitudes diferente
 En Montaña Rusa:
 
 * El destino se encuentra 80 minutos en el futuro.
-* La Amundsen necesita aproximadamente 15 minutos para atravesar físicamente el puente.
+* La *Amundsen* necesita aproximadamente 15 minutos para atravesar físicamente el puente.
 
 Durante esos quince minutos, la nave debe mantener su propulsión convencional.
 
@@ -1356,7 +1356,7 @@ Esta corrección es definitiva.
 
 **Aproximadamente 15 minutos.**
 
-La duración depende de las condiciones gravitacionales y de la capacidad de propulsión de la Amundsen remolcando a la Peregrina.
+La duración depende de las condiciones gravitacionales y de la capacidad de propulsión de la *Amundsen* remolcando a la Peregrina.
 
 Es un tránsito extraordinariamente largo.
 
@@ -1398,19 +1398,19 @@ No deben presentarse como mediciones matemáticamente exactas sin revisar la equ
 
 ### 16.1. Nave seleccionada
 
-La nave será la corbeta Amundsen.
+La nave será la corbeta *Amundsen*.
 
 ### 16.2. Razones narrativas
 
-* La Magallanes ya posee una función simbólica importante.
-* La Shackleton ha participado en incidentes anteriores.
-* La Amundsen recibe protagonismo propio.
+* La *Magallanes* ya posee una función simbólica importante.
+* La *Shackleton* ha participado en incidentes anteriores.
+* La *Amundsen* recibe protagonismo propio.
 * Su nombre mantiene la tradición de grandes exploradores.
 * La operación conecta con la historia de la exploración terrestre.
 
 ### 16.3. Mando
 
-Cho concede temporalmente a Rheakar Sol el mando operativo de la Amundsen para ejecutar el rescate.
+Cho concede temporalmente a Rheakar Sol el mando operativo de la *Amundsen* para ejecutar el rescate.
 
 La corbeta continúa perteneciendo a la Armada Sagitariana.
 
@@ -1456,7 +1456,7 @@ No añadir una explicación extensa inmediatamente después.
 
 ### 17.1. Primer salto
 
-La Amundsen realiza un salto hasta las proximidades de la Peregrina.
+La *Amundsen* realiza un salto hasta las proximidades de la Peregrina.
 
 Es la única nave de rescate que ingresa voluntariamente en la trampa.
 
@@ -1466,7 +1466,7 @@ La flota permanece fuera.
 
 Los náufragos habían advertido expresamente que nadie debía aproximarse.
 
-Al descubrir la llegada de la Amundsen, reaccionan con inquietud.
+Al descubrir la llegada de la *Amundsen*, reaccionan con inquietud.
 
 No desean que sus rescatadores queden atrapados.
 
@@ -1506,7 +1506,7 @@ Existe una diferencia en aquello que cada uno considera su responsabilidad.
 
 ### 18.1. Objetivo
 
-La Amundsen debe transportar a la Peregrina completa.
+La *Amundsen* debe transportar a la Peregrina completa.
 
 No se ejecutará una evacuación individual.
 
@@ -1536,7 +1536,7 @@ También introduce tensiones mecánicas.
 
 ### 18.4. Propulsión
 
-La Amundsen recurrirá a sus propulsores convencionales.
+La *Amundsen* recurrirá a sus propulsores convencionales.
 
 Estos proporcionan empuje mediante expulsión de masa.
 
@@ -1558,7 +1558,7 @@ Los peregrinos se preparan para permanecer a bordo durante el tránsito.
 
 ### 18.6. Comunicaciones
 
-Durante la aproximación y los preparativos, las comunicaciones con la Alejandro permanecen activas.
+Durante la aproximación y los preparativos, las comunicaciones con la *Alejandro* permanecen activas.
 
 Cho puede comunicarse con Rheakar.
 
@@ -1576,7 +1576,7 @@ La operación se desarrolla en tiempo real.
 
 ### 19.1. Apertura del puente
 
-La Amundsen prepara un puente temporal unidireccional.
+La *Amundsen* prepara un puente temporal unidireccional.
 
 La membrana del origen aparece negra.
 
@@ -1584,7 +1584,7 @@ La tripulación no puede observar el destino.
 
 ### 19.2. Inicio del movimiento
 
-La Amundsen comienza a utilizar sus propulsores convencionales.
+La *Amundsen* comienza a utilizar sus propulsores convencionales.
 
 Las amarras transmiten el esfuerzo a la Peregrina.
 
@@ -1604,7 +1604,7 @@ La causalidad impide ingresar desde ese extremo.
 
 ### 19.4. Pérdida de comunicación
 
-Cuando comienza el tránsito temporal, desaparece la comunicación operativa entre la Amundsen y la Alejandro.
+Cuando comienza el tránsito temporal, desaparece la comunicación operativa entre la *Amundsen* y la *Alejandro*.
 
 La nave se dirige hacia un instante futuro.
 
@@ -1620,7 +1620,7 @@ No pueden modificar la maniobra.
 
 No pueden asistir a Rheakar y Selkar durante el tránsito.
 
-La tripulación de la Amundsen queda completamente sola.
+La tripulación de la *Amundsen* queda completamente sola.
 
 ---
 
@@ -1630,18 +1630,18 @@ La tripulación de la Amundsen queda completamente sola.
 
 La narración puede alternar entre:
 
-* La Alejandro.
+* La *Alejandro*.
 * La Peregrina mediante comunicaciones.
 * La discusión privada de los narimi.
-* Los preparativos de la Amundsen.
+* Los preparativos de la *Amundsen*.
 
 El objetivo es construir progresivamente el problema.
 
 ### 20.2. Separación narrativa
 
-Cuando comienza el salto temporal, el relato permanece en la Alejandro.
+Cuando comienza el salto temporal, el relato permanece en la *Alejandro*.
 
-**No mostrar todavía lo que ocurre dentro de la Amundsen.**
+**No mostrar todavía lo que ocurre dentro de la *Amundsen*.**
 
 El lector debe experimentar la espera junto a la flota.
 
@@ -1653,19 +1653,19 @@ A los 75 minutos Helena pregunta:
 
 Corte inmediato.
 
-La narración vuelve al inicio del tránsito de la Amundsen.
+La narración vuelve al inicio del tránsito de la *Amundsen*.
 
 ### 20.4. Segunda parte del capítulo
 
-A partir del corte, la narración permanece dentro de la Amundsen.
+A partir del corte, la narración permanece dentro de la *Amundsen*.
 
-No alternar constantemente con la Alejandro.
+No alternar constantemente con la *Alejandro*.
 
 Hay que acompañar a Rheakar, Selkar y la tripulación durante toda la crisis.
 
 ### 20.5. Resolución
 
-La Amundsen emerge.
+La *Amundsen* emerge.
 
 La tripulación confirma visualmente que ha escapado.
 
@@ -1691,7 +1691,7 @@ No saben si las amarras resisten.
 
 No saben si la Peregrina continúa unida.
 
-No saben si la Amundsen ha sobrevivido.
+No saben si la *Amundsen* ha sobrevivido.
 
 ### 21.2. Actividad operativa
 
@@ -1701,7 +1701,7 @@ La expedición prepara:
 * Personal médico.
 * Remolcadores y sistemas de asistencia.
 * Instalaciones para los peregrinos.
-* Recursos para reparar la Amundsen.
+* Recursos para reparar la *Amundsen*.
 * Sistemas de observación del extremo de llegada.
 
 La actividad debe transmitir profesionalidad.
@@ -1846,7 +1846,7 @@ El cronómetro alcanza los 75 minutos.
 
 Helena recuerda ese valor como la referencia causal del salto.
 
-Sin embargo, la Amundsen todavía no aparece.
+Sin embargo, la *Amundsen* todavía no aparece.
 
 No conoce suficientemente los detalles de la configuración.
 
@@ -1890,13 +1890,13 @@ Pero siempre terminaba mirando el mismo punto.
 
 Inmediatamente después de esa pregunta:
 
-**Cambiar a la Amundsen, al inicio de su tránsito.**
+**Cambiar a la *Amundsen*, al inicio de su tránsito.**
 
 No responder a Helena.
 
 No explicar los ochenta minutos.
 
-No mostrar una nueva cuenta atrás desde la Alejandro.
+No mostrar una nueva cuenta atrás desde la *Alejandro*.
 
 No anticipar lo sucedido.
 
@@ -1960,7 +1960,7 @@ Las fluctuaciones aumentan.
 
 La integridad se deteriora más rápidamente.
 
-La Amundsen continúa avanzando, pero no puede mantener indefinidamente las condiciones iniciales.
+La *Amundsen* continúa avanzando, pero no puede mantener indefinidamente las condiciones iniciales.
 
 La Peregrina añade masa y tensión al conjunto.
 
@@ -1968,7 +1968,7 @@ No existe una solución sencilla.
 
 ### 24.5. Combustible crítico
 
-La Amundsen ha consumido más de la mitad del combustible.
+La *Amundsen* ha consumido más de la mitad del combustible.
 
 Todavía no ha completado el tránsito.
 
@@ -1996,13 +1996,13 @@ Dejaría a las naves sin una salida viable. Y muy probablemente dentro del confi
 
 #### Dejar la nave peregrina
 
-Liberar las amarras y abandonar la Peregrina reduciría considerablemente la masa que debe impulsar la Amundsen.
+Liberar las amarras y abandonar la Peregrina reduciría considerablemente la masa que debe impulsar la *Amundsen*.
 
 Esto disminuiría las exigencias sobre los propulsores y podría permitir completar el tránsito antes de que el puente colapse.
 
 Sin embargo, la Peregrina quedaría abandonada dentro del puente, sin propulsión suficiente para completar el recorrido y sin posibilidades de regresar por sus propios medios.
 
-La alternativa aumentaría las probabilidades de supervivencia de la Amundsen, pero condenaría a los peregrinos.
+La alternativa aumentaría las probabilidades de supervivencia de la *Amundsen*, pero condenaría a los peregrinos.
 
 Rheakar debe considerar esta posibilidad como comandante, aunque finalmente la descarte.
 
@@ -2022,7 +2022,7 @@ El puente ya está configurado.
 
 ### 25.1. Ubicación definitiva
 
-**Esta escena ocurre cuando la Amundsen ya está dentro del puente temporal.**
+**Esta escena ocurre cuando la *Amundsen* ya está dentro del puente temporal.**
 
 No durante la discusión privada de los narimi.
 
@@ -2034,7 +2034,7 @@ No antes de comenzar Montaña Rusa.
 
 Los oficiales comprenden que continuar puede destruir los propulsores.
 
-Existe el riesgo de perder la Amundsen.
+Existe el riesgo de perder la *Amundsen*.
 
 Pero interrumpir el empuje significaría quedar atrapados sin una posibilidad real de completar el rescate.
 
@@ -2259,7 +2259,7 @@ La tripulación tampoco.
 
 ### 27.1. Etapa final
 
-La Amundsen continúa avanzando mediante empuje pulsado.
+La *Amundsen* continúa avanzando mediante empuje pulsado.
 
 Los sistemas funcionan cada vez más lejos de sus condiciones nominales.
 
@@ -2366,7 +2366,7 @@ Entonces, desde el otro extremo del puente, llegó un grito.
 
 El último grito debe pronunciarlo un tripulante secundario.
 
-Preferiblemente alguien de la dotación sagitariana habitual de la Amundsen.
+Preferiblemente alguien de la dotación sagitariana habitual de la *Amundsen*.
 
 No Rheakar.
 
@@ -2408,7 +2408,7 @@ La aparición de la flota resuelve definitivamente la tensión.
 
 ### 29.1. Situación
 
-La Amundsen ha escapado.
+La *Amundsen* ha escapado.
 
 Pero está incapacitada para maniobrar.
 
@@ -2466,7 +2466,7 @@ Los narimi han sobrevivido.
 
 Los sagitarianos recuperan a sus compañeros.
 
-La Amundsen necesitará reparaciones importantes.
+La *Amundsen* necesitará reparaciones importantes.
 
 Pero el rescate es una victoria.
 
@@ -2484,7 +2484,7 @@ El capítulo necesita una victoria auténtica.
 
 ### 30.2. Escenas posibles
 
-* Recepción de los tripulantes de la Amundsen.
+* Recepción de los tripulantes de la *Amundsen*.
 * Reencuentro de Rheakar con sus compañeros.
 * Reencuentro de Selkar con los narimi.
 * Felicitaciones de la tripulación sagitariana.
@@ -2493,7 +2493,7 @@ El capítulo necesita una victoria auténtica.
 * Atención médica.
 * Reencuentro con el niño enfermo.
 
->Cho observó a Rheakar y después volvió la mirada hacia la Amundsen.
+>Cho observó a Rheakar y después volvió la mirada hacia la *Amundsen*.
 >
 —Rheakar, ¿qué le hizo a mi nave?
 
@@ -2595,7 +2595,7 @@ El niño debe conservar su importancia narrativa posterior.
 
 La expedición recupera sus actividades.
 
-Se organizan las reparaciones de la Amundsen.
+Se organizan las reparaciones de la *Amundsen*.
 
 Se presta asistencia a la Peregrina.
 
@@ -2660,7 +2660,7 @@ Acepta ayudar.
 
 #### Decisión operativa
 
-Asume el mando de la Amundsen.
+Asume el mando de la *Amundsen*.
 
 #### Decisión durante el tránsito
 
@@ -2800,7 +2800,7 @@ Prepara los recursos técnicos disponibles.
 
 Debe afrontar las consecuencias materiales del rescate.
 
-La Amundsen necesita reparaciones importantes.
+La *Amundsen* necesita reparaciones importantes.
 
 ### 33.7. Helena Arce
 
@@ -2848,7 +2848,7 @@ Aceptan ayuda limitada.
 
 Advierten a la flota que no debe ingresar.
 
-Colaboran cuando la Amundsen decide rescatarlos.
+Colaboran cuando la *Amundsen* decide rescatarlos.
 
 #### Resultado
 

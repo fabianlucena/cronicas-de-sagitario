@@ -28,7 +28,7 @@ A veces se presentan como quienes prometen acabar con el sufrimiento.
 
 *Por lo que elijas serás juzgado.*
 
-El crucero estelar Alejandro parte en búsqueda y rescate del embajador que, en ocasión de un misterioso ataque, huyó hacia la zona más peligrosa de la galaxia. Pronto los tripulantes de la nave averiguarán por qué y deberán enfrentarse a sus propios temores.
+El crucero estelar *Alejandro* parte en búsqueda y rescate del embajador que, en ocasión de un misterioso ataque, huyó hacia la zona más peligrosa de la galaxia. Pronto los tripulantes de la nave averiguarán por qué y deberán enfrentarse a sus propios temores.
 
 Una historia de misterio, aventura, batallas espaciales y dilemas humanos atravesada por conflictos religiosos y filosóficos en el marco de la ciencia ficción dura.
 
