@@ -379,7 +379,7 @@ La Amundsen continuó avanzando.
 
 ---
 
-### El Último Aliento del Moribundo
+### La Agonía de los Valientes
 
 Catorce minutos.
 
@@ -465,7 +465,7 @@ La navegante no respondió. La membrana comenzó a desvanecerse. Después desapa
 
 ---
 
-### La Agonía de los Valientes
+### El Silencio del Último Suspiro
 
 Durante unos segundos nadie habló.
 
@@ -1180,15 +1180,19 @@ Rahal asintió.
 
 ---
 
-En el hangar, la corbeta permanecía inmóvil sobre su plataforma. Los ingenieros trabajaban en tres turnos rotativos, manteniendo la actividad durante las veinticuatro horas.
+### El Deber que Nadie Impuso
+
+En el hangar, la *Amundsen* permanecía inmóvil sobre su plataforma. Los equipos de mantenimiento trabajaban alrededor del casco ennegrecido. Habían retirado varios paneles exteriores y desmontado dos de los propulsores principales. La corbeta parecía más pequeña sin sus sistemas operativos, como si hubiera perdido parte de aquello que la convertía en una nave.
+
+Rheakar observaba los trabajos desde el ventanal.
 
 —Capitán.
 
-Rheakar volvió la cabeza.
+Se volvió.
 
 —Doctora Arce.
 
-Helena se acercó al ventanal.
+Helena se acercó y contempló la corbeta.
 
 —Ha quedado bastante maltrecha.
 
@@ -1196,64 +1200,272 @@ Helena se acercó al ventanal.
 
 —¿Podrán repararla?
 
-—Sí. La botarán al llegar al Faro, pero necesitará de seis días más para dejarla en óptimas condiciones. Debo reconocer que los sagitarianos son muy eficientes.
+—Sí. Al llegar al Faro podrá navegar por sí misma. Pero necesitará de seis días más para dejarla en óptimas condiciones. Debo reconocer que los sagitarianos son muy eficientes.
 
-Durante unos segundos observaron los trabajos.
+Helena observó uno de los propulsores desmontados.
 
-—Estuve pensando en la operación —dijo finalmente Helena.
+—Estuve pensando en la operación.
 
 —¿Algún problema?
 
-—Una duda.
+—Una pregunta.
 
 Rheakar la observó.
 
 —Adelante.
 
-—Podría haberse automatizado la maniobra.
+—¿Por qué fue usted?
 
-—No habría funcionado. Tuvimos problemas durante el tránsito.
+Rheakar volvió la mirada hacia la nave.
 
-—Los ingenieros del transporte podrían haberlos resuelto.
+—Era necesario contar con personal experimentado.
 
-—Quizás.
+—Selkar estaba allí. También Tharek. Había oficiales sagitarianos y especialistas capaces de ejecutar la maniobra.
 
-Rheakar volvió a contemplar la Amundsen.
+—Alguien debía dirigirla.
 
-—Pero no me parecía correcto pedirles que asumieran solos un riesgo que nosotros habíamos decidido correr.
+—No necesariamente usted.
 
-Helena permaneció en silencio unos instantes.
+Rheakar guardó silencio.
 
-—Podría haber programado todas las contingencias. Y habría evitado arriesgar su vida.
+—Podría haber organizado el rescate y permanecido en la *Alejandro* —continuó Helena—. Incluso podría haber automatizado parte de la operación.
 
-—Sí.
+—No habría sido suficiente. Tuvimos problemas durante el tránsito.
 
-—Entonces, ¿por qué fue?
+—Eso lo sabemos ahora. No cuando decidió embarcar.
 
-Rheakar tardó unos segundos en responder.
+Rheakar la observó.
+
+—¿Qué intenta preguntarme, doctora?
+
+—Por qué consideró necesario arriesgar su propia vida.
+
+El maestre contempló la corbeta durante unos instantes.
+
+—Porque no me parecía correcto pedirles que asumieran solos un riesgo que nosotros habíamos decidido correr.
+
+—Pero los peregrinos no estaban bajo su mando.
+
+—No.
+
+—Ni tenía obligación de rescatarlos.
+
+—Tampoco.
+
+—Entonces, ¿por qué?
+
+Rheakar tardó en responder.
 
 —Porque el liderazgo también implica compartir los padecimientos de aquellos por quienes asumimos responsabilidad.
 
-Helena lo observó.
+Helena asintió lentamente.
 
-—Pero los peregrinos no estaban bajo su mando. Ni tenía obligación de rescatarlos.
+—Eso explica por qué fue usted. No explica por qué decidió arriesgar a los demás.
 
-—Es cierto.
+El maestre volvió la cabeza.
 
-Rheakar volvió la vista hacia la Amundsen.
+—No los obligué.
 
-—Como dije alguna vez, se trata de qué clase de personas somos cuando no tenemos la obligación de serlo.
+—Lo sé.
 
-Helena volvió la vista hacia la Amundsen.
+—Todos conocían los riesgos.
 
-—Supongo que ahora tiene una respuesta.
+—También lo sé.
 
-—Tengo una decisión —respondió Rheakar—. No estoy seguro de que sea lo mismo.
+—Y decidieron participar.
 
-Durante unos instantes permanecieron contemplando los trabajos de reparación.
+—Pero fue usted quien propuso la operación.
 
-Finalmente, Helena sonrió.
+Rheakar no respondió.
 
-—Me alegra que haya regresado, capitán.
+Helena observó los equipos que trabajaban sobre el casco.
+
+—La almirante Rahal ha discutido con Cho por esa misma razón. La expedición podría haber perdido una corbeta y a toda su tripulación.
+
+—Lo comprendo.
+
+—¿Y considera que tenía derecho a pedirles que asumieran semejante riesgo?
+
+—Tenían derecho a decidir. Siempre lo tuvieron.
+
+—¿Incluso si esa decisión los conducía a la muerte?
+
+Rheakar la miró.
+
+—Especialmente entonces.
+
+Helena permaneció en silencio.
+
+—No puedo reclamar para mí la libertad de decidir y negársela a quienes me acompañan —continuó Rheakar—. Sería convertir mi compasión en una obligación para los demás.
+
+—Pero sus decisiones también afectan a personas que no participaron en ellas.
+
+—Sí.
+
+—La tripulación de esta nave tiene familias. Compañeros. Personas que habrían sufrido las consecuencias de su muerte.
+
+—Lo sé.
+
+—¿Y cómo justifica ese riesgo ante ellas?
+
+Rheakar contempló la Amundsen.
+
+—No estoy seguro de poder hacerlo.
+
+Helena lo observó con atención.
+
+—Sin embargo, lo hizo.
+
+—Sí.
+
+—Y tuvieron éxito.
+
+—Tuvimos suerte.
+
+—También tuvieron habilidad.
+
+—La habilidad nos permitió intentarlo. La suerte nos permitió regresar.
+
+Helena dejó pasar unos segundos.
+
+—¿Volvería a hacerlo?
+
+Rheakar tardó en responder.
+
+—Con la información que teníamos entonces, probablemente sí.
+
+—¿Y ahora?
+
+—Ahora sé cuánto estuvimos dispuestos a perder.
+
+—¿Es esa su respuesta?
+
+—Es la única respuesta honesta que tengo.
+
+Helena volvió a mirar la corbeta.
+
+—Salvó a ochenta y cinco personas.
+
+—Sí.
+
+—Y todos regresaron.
+
+—Sí.
+
+—Entonces quizá tomó la decisión correcta.
+
+Rheakar negó lentamente con la cabeza.
+
+—El resultado no convierte una decisión en correcta, doctora.
+
+Helena lo miró.
+
+—¿Por qué no?
+
+—Porque entonces tendríamos que considerar equivocada la misma decisión si hubiéramos muerto.
+
+Guardó silencio unos instantes.
+
+—Y no estoy dispuesto a aceptar que la vida de esas personas solamente merecía ser defendida si teníamos la certeza de sobrevivir.
+
+Helena contempló la nave.
+
+—Pero tampoco puede arriesgarlo todo cada vez que encuentre a alguien necesitado.
+
+—No.
+
+—Entonces debe existir un límite.
+
+—Seguramente.
+
+—¿Dónde está?
+
+Rheakar observó los propulsores destruidos.
+
+—No lo sé.
+
+Helena aguardó.
+
+—Y eso me preocupa más que haber estado a punto de morir —añadió.
+
+Durante unos segundos permanecieron en silencio.
+
+—¿Por qué?
+
+—Porque podría volver a encontrarme ante una decisión semejante. Y no sé si sería capaz de reconocer ese límite antes de cruzarlo.
+
+Helena comprendió entonces que Rheakar no estaba defendiendo su actuación.
+
+Estaba examinándola.
+
+—Parece que tiene más preguntas que antes del rescate —observó.
+
+—Muchas más.
+
+—¿Y pocas respuestas?
+
+Rheakar volvió a contemplar la *Amundsen*.
+
+—Tengo una decisión. No estoy seguro de que sea lo mismo.
+
+Helena permaneció junto a él.
+
+Al otro lado del cristal, los ingenieros continuaban trabajando. La corbeta había sobrevivido, pero las consecuencias de aquella elección permanecerían visibles durante mucho tiempo.
+
+—Me alegra que haya regresado, capitán —dijo finalmente.
 
 —A mí también, doctora.
+
+Helena se disponía a marcharse cuando Rheakar volvió a hablar.
+
+—Doctora.
+
+Se detuvo.
+
+—¿Sí?
+
+—Usted me preguntó por qué fui.
+
+—Sí.
+
+—Hay algo que todavía no le he dicho.
+
+Helena aguardó.
+
+—Cuando estábamos atrapados en aquellas cápsulas, no sabíamos si alguien vendría a buscarnos. No teníamos nada que ofrecerles a quienes pudieran encontrarnos. Ni siquiera sabíamos si alguien consideraría que merecíamos ser rescatados.
+
+Helena recordó el encuentro con los supervivientes narimi.
+
+—Pero fueron a buscarlos.
+
+—Sí.
+
+—Porque necesitaban ayuda.
+
+—Exactamente.
+
+Rheakar volvió a mirar la nave.
+
+—Y cuando encontramos a aquellos peregrinos, comprendí que podía pasarme el resto de mi vida explicando por qué sus decisiones eran equivocadas.
+
+Hizo una pausa.
+
+—O podía intentar que siguieran vivos para tomar otras.
+
+Helena no respondió.
+
+—No sé si hice lo correcto —continuó Rheakar—. Tampoco sé si volvería a tener el valor de hacerlo.
+
+El maestre contempló por última vez los daños de la corbeta.
+
+—Pero sé algo, doctora.
+
+—¿Qué cosa?
+
+—**Si alguna vez necesitamos que alguien venga a buscarnos, espero que no nos pregunte primero si merecemos ser salvados.**
+
+Helena permaneció en silencio.
+
+No encontró ninguna objeción.
+
+Y, por primera vez desde que había conocido a Rheakar, tampoco sintió la necesidad de buscarla.

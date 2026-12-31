@@ -11,7 +11,7 @@
 **Día en la Confluencia:** 31
 **Estado:** Estructura narrativa consolidada, preparada para redacción.
 
-***
+---
 
 ## 1. Identidad del capítulo
 
@@ -71,7 +71,7 @@ La experiencia permite ejecutar la maniobra.
 
 La solidaridad determina si finalmente alguien decide hacerlo.
 
-***
+---
 
 ## 2. Situación inicial
 
@@ -120,7 +120,7 @@ La expedición no queda atrapada.
 
 Descubre una nave atrapada e intenta rescatarla.
 
-***
+---
 
 ## 3. La anomalía gravitacional
 
@@ -234,7 +234,7 @@ La amenaza debe resultar principalmente intelectual.
 
 Los oficiales comprenden gradualmente que se encuentran frente a una región de la que no saben cómo salir.
 
-***
+---
 
 ## 4. La nave de los peregrinos
 
@@ -334,7 +334,7 @@ La explicación debe mantenerse breve.
 
 No es necesario desarrollar todos los detalles cuánticos en este momento.
 
-***
+---
 
 ## 5. La muerte fría
 
@@ -387,7 +387,7 @@ Existe un deterioro progresivo.
 
 Cada hora consume una parte de las posibilidades de supervivencia.
 
-***
+---
 
 ## 6. La petición de auxilio
 
@@ -458,7 +458,7 @@ Tampoco como mártires resignados.
 
 Son personas que han tomado decisiones peligrosas y ahora intentan afrontar sus consecuencias.
 
-***
+---
 
 ## 7. El abastecimiento mediante puentes
 
@@ -547,7 +547,7 @@ El abastecimiento produce dos efectos simultáneos:
 
 Esta tensión debe conducir hacia la búsqueda de una solución definitiva.
 
-***
+---
 
 ## 8. El niño enfermo
 
@@ -610,7 +610,7 @@ Lo que consigue el rescate es devolverle la posibilidad de continuar su búsqued
 
 El desenlace de su enfermedad corresponde a capítulos posteriores.
 
-***
+---
 
 ## 9. La respuesta técnica sagitariana
 
@@ -683,7 +683,7 @@ Así nace la propuesta denominada:
 
 **Operación Catapulta.**
 
-***
+---
 
 ## 10. Operación Catapulta
 
@@ -786,7 +786,7 @@ No debe presentarse como una propiedad tecnológica descubierta por primera vez.
 
 El lector atento puede reconocerla.
 
-***
+---
 
 ## 11. La discusión privada de los narimi
 
@@ -959,7 +959,7 @@ La escena no debe borrar sus defectos.
 
 Debe mostrar su complejidad.
 
-***
+---
 
 ## 12. La llegada de los narimi a la Alejandro
 
@@ -1049,7 +1049,7 @@ Los sagitarianos desarrollan una propuesta nueva.
 
 Los narimi reconocen una situación para la que conocen una maniobra excepcional.
 
-***
+---
 
 ## 13. Operación Montaña Rusa
 
@@ -1104,7 +1104,7 @@ No es necesario explicar exhaustivamente el nombre.
 
 Puede funcionar como una denominación operativa conocida por los narimi o como una traducción comprensible para los sagitarianos.
 
-***
+---
 
 ## 14. Física de los puentes temporales
 
@@ -1316,7 +1316,7 @@ La operación es técnicamente posible, pero extraordinariamente peligrosa.
 
 Y la decisión de Rheakar y su tripulación determina si están dispuestos a asumir el riesgo.
 
-***
+---
 
 ## 15. Geometría de Montaña Rusa
 
@@ -1392,7 +1392,7 @@ Los 9 UA y los 75 minutos son valores operativos aproximados.
 
 No deben presentarse como mediciones matemáticamente exactas sin revisar la equivalencia causal.
 
-***
+---
 
 ## 16. Elección de la Amundsen
 
@@ -1450,7 +1450,7 @@ La respuesta debe transmitir experiencia y determinación.
 
 No añadir una explicación extensa inmediatamente después.
 
-***
+---
 
 ## 17. La aproximación a la Peregrina
 
@@ -1500,7 +1500,7 @@ No existe una contradicción entre ambas posturas.
 
 Existe una diferencia en aquello que cada uno considera su responsabilidad.
 
-***
+---
 
 ## 18. Preparación del remolque
 
@@ -1570,7 +1570,7 @@ El lector recibe información desde ambas naves.
 
 La operación se desarrolla en tiempo real.
 
-***
+---
 
 ## 19. Inicio del salto temporal
 
@@ -1622,7 +1622,7 @@ No pueden asistir a Rheakar y Selkar durante el tránsito.
 
 La tripulación de la Amundsen queda completamente sola.
 
-***
+---
 
 ## 20. Estructura de puntos de vista
 
@@ -1675,7 +1675,7 @@ Se produce el grito:
 
 Después puede recuperarse el punto de vista de la flota para el rescate final y el reencuentro.
 
-***
+---
 
 ## 21. La espera en la Alejandro
 
@@ -1748,7 +1748,7 @@ No contempla la operación solamente como un problema técnico.
 
 Para ella, el éxito significa que una familia tendrá la posibilidad de seguir buscando una cura.
 
-***
+---
 
 ## 22. La meditación de manifestación durante la espera
 
@@ -1836,7 +1836,7 @@ La escena ya habrá cumplido su función.
 
 El final debe permanecer dedicado a la victoria del rescate.
 
-***
+---
 
 ## 23. Los setenta y cinco minutos
 
@@ -1910,7 +1910,7 @@ El cambio de punto de vista no constituye un viaje al pasado dentro del universo
 
 Es una decisión de estructura narrativa.
 
-***
+---
 
 ## 24. El tránsito de la Amundsen
 
@@ -2016,7 +2016,7 @@ No constituyen una reserva disponible.
 
 El puente ya está configurado.
 
-***
+---
 
 ## 25. La decisión unánime dentro del puente
 
@@ -2108,7 +2108,7 @@ Comprenden las consecuencias.
 
 Y eligen continuar.
 
-***
+---
 
 ## 26. El empuje pulsado
 
@@ -2253,7 +2253,7 @@ No necesita explicarlas.
 
 La tripulación tampoco.
 
-***
+---
 
 ## 27. La destrucción de los propulsores
 
@@ -2310,7 +2310,7 @@ No presentar una pantalla con la posición exacta.
 
 La resolución debe depender de la observación visual.
 
-***
+---
 
 ## 28. La salida del puente
 
@@ -2402,7 +2402,7 @@ Salir del confinamiento no garantiza automáticamente haber alcanzado el destino
 
 La aparición de la flota resuelve definitivamente la tensión.
 
-***
+---
 
 ## 29. El rescate de los rescatadores
 
@@ -2470,7 +2470,7 @@ La Amundsen necesitará reparaciones importantes.
 
 Pero el rescate es una victoria.
 
-***
+---
 
 ## 30. El reencuentro
 
@@ -2549,7 +2549,7 @@ Gratitud sincera.
 
 El lector debe percibir que la victoria ha sido merecida.
 
-***
+---
 
 ## 31. Helena y el niño después del rescate
 
@@ -2587,7 +2587,7 @@ No adelantar el funcionamiento del Pacto.
 
 El niño debe conservar su importancia narrativa posterior.
 
-***
+---
 
 ## 32. Preparación del siguiente salto
 
@@ -2638,7 +2638,7 @@ No revelar todavía el conflicto ideológico del capítulo 10.
 
 **El capítulo termina con el rescate completado y la expedición preparada para continuar.**
 
-***
+---
 
 ## 33. Arcos de personajes
 
@@ -2856,7 +2856,7 @@ Sobreviven.
 
 Conservan su libertad para decidir qué harán después.
 
-***
+---
 
 ## 34. Simetría temática entre capítulos 9 y 10
 
@@ -2914,7 +2914,7 @@ La victoria del rescate debe ser auténtica.
 
 El conflicto ideológico aparece cuando los personajes comienzan a conversar después del naufragio.
 
-***
+---
 
 ## 35. Conexión con CS03
 
@@ -2972,7 +2972,7 @@ Esta frase funciona como síntesis de continuidad.
 
 No es necesario introducirla como diálogo en el capítulo 9.
 
-***
+---
 
 ## 36. Recursos narrativos fundamentales
 
@@ -3050,7 +3050,7 @@ Los rescatadores regresan.
 
 La expedición continúa.
 
-***
+---
 
 ## 37. Secuencia narrativa completa
 
