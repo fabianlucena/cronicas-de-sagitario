@@ -5080,7 +5080,7 @@ Las órdenes comenzaron a transmitirse. La tensión del puente descendió apenas
 
 —Tiene el mando Comandante, estaré en mi oficina.
 
-—Si señor —respondió Pieter.
+—Si señor —respondió Malan.
 
 —Por cierto —dijo alguien desde comunicaciones—, esa chica Nadia, merece una medalla.
 
@@ -5576,7 +5576,7 @@ Helena obedeció y tomó asiento frente a la mesa. Durante los minutos siguiente
 
 —No tendría sentido pedir otra.
 
-La médica permaneció unos segundos en silencio.
+La doctora permaneció unos segundos en silencio.
 
 —Creo que estás agotada.
 
@@ -6418,7 +6418,7 @@ La inyección fue rápida. Casi trivial. Nadie dijo una palabra. Nadie esperaba 
 
 —No —respondió Helena.
 
-La médica se levantó inmediatamente.
+La psicóloga se levantó inmediatamente.
 
 —Tengo trabajo.
 
@@ -8449,13 +8449,13 @@ Helena vio cómo la tensión abandonaba los rostros de los rescatados. Las manos
 
 —A nosotros no nos duele la cabeza —comentó Helena.
 
-—Distinta fisiología —fisiología respondió Patel.
+—Distinta fisiología —respondió Patel.
 
 Selkar cerró los ojos durante un instante. No parecía satisfecha. Parecía preocupada. Cho fue el primero en hablar.
 
 —¿Quiere explicármelo?
 
-Selkar tardó unos segundos en responder. La navegante observó a Rheakar. Después a los demás supervivientes. Finalmente, a Tharek. Como si estuviera tomando una decisión. Una decisión importante. Tharek lo observaba en silencio. Sin comprender todavía qué estaba ocurriendo.
+Selkar tardó unos segundos en responder. La navegante observó a Rheakar. Después a los demás supervivientes. Finalmente, a Tharek. Como si estuviera tomando una decisión. Una decisión importante. Tharek la observaba en silencio. Sin comprender todavía qué estaba ocurriendo.
 
 —Capitán —dijo finalmente Selkar—. Creo que el problema no es la ausencia de protección.
 
@@ -9706,7 +9706,7 @@ Miró a Maarten.
 > Día 33 de la misión
 > Día 18 en la Confluencia
 
-### La Luz Imposible
+### La Luz del Hogar
 
 La estrella ocupaba media pantalla. Amarilla, familiar, muy parecida a la de tierra. Durante unos segundos nadie habló. Después alguien suspiró.
 
@@ -9758,7 +9758,7 @@ Patel se masajeó el entrecejo. Cho levantó una mano antes de que la discusión
 
 —¿Selkar?
 
-El navegante se tomó algunos segundos para responder.
+La navegante se tomó algunos segundos para responder.
 
 —He observado los mismos síntomas.
 
@@ -9876,7 +9876,7 @@ Por primera vez desde que había empezado la conversación, Tharek pareció sorp
 
 —Nadie nos explicó nada —respondió Cho. —Estaban demasiado ocupados en convencernos que no ingresemos a la Confluencia.
 
-El purificador intercambió una mirada con Selkar. El navegante permaneció en silencio.
+El purificador intercambió una mirada con Selkar. La navegante permaneció en silencio.
 
 —Son cinco.
 
@@ -9978,9 +9978,7 @@ Selkar asiente.
 
 —Incluso generaciones.
 
-Y entonces llegas a la parte importante:
-
-—Depende de la persona.
+»Depende de la persona.
 
 »Hay quienes permanecen toda su vida escuchando la Voz de Vhakar.
 
@@ -10172,6 +10170,8 @@ Todos sonrieron. Patel volvió a su comida.
 
 ---
 
+### El Paraíso de las Sombras
+
 Takoda recorría el planeta recogiendo muestras.
 
 A pocos metros de distancia, varios especialistas de la Formosa desplegaban sensores atmosféricos y biológicos. La actividad era frenética. Todo el mundo quería ser el primero en comprender aquel imposible.
@@ -10205,6 +10205,8 @@ Durante toda la reunión había observado las reacciones de los demás con ciert
 —Mierda.
 
 ---
+
+### Las Huellas de lo Invisible
 
 La alarma llegó desde la corbeta Amundsen cuando el equipo de exploración llevaba más de medio día en la superficie.
 
@@ -10324,9 +10326,11 @@ Kovak tardó varios segundos en responder.
 
 —¿Puede demostrarlo?
 
-—No.
+—Todavía no.
 
 ---
+
+### El Huésped de la Conciencia
 
 Helena entró en el consultorio sin llamar.
 
@@ -10334,7 +10338,7 @@ Yulia levantó la vista de su terminal.
 
 —Eso suele significar que vienes a discutir conmigo.
 
-—Contigo y con media nave.
+—Contigo y con toda la nave.
 
 La psicóloga sonrió.
 
@@ -10499,6 +10503,8 @@ Su expresión se endureció.
 —Empieza cuando dejas de preguntarte de dónde vienen tus pensamientos.
 
 ---
+
+### La Grieta entre Nosotros
 
 La reunión de situación del día siguiente comenzó con una atmósfera completamente distinta. El optimismo del descubrimiento del planeta había dominado todas las conversaciones durante algunas horas. La muerte del alférez las había terminado.
 
@@ -10686,7 +10692,7 @@ Cho, miró a los presentes y se dirigió a Selkar.
 
 —¿Tiene sentido para usted?
 
-El navegante narimi tardó unos segundos en responder.
+La navegante narimi tardó unos segundos en responder.
 
 —Sí.
 
@@ -10720,7 +10726,7 @@ Patel levantó inmediatamente la cabeza.
 
 Cho sostuvo su mirada unos segundos.
 
-—Si nos vamos ahora, habrá otras oportunidades.
+—Si nos vamos ahora, habrán otras oportunidades.
 
 La respuesta fue tranquila. Y precisamente por eso sonó definitiva.
 
@@ -10782,19 +10788,21 @@ La conversación quedó cerrada.
 
 ---
 
-La reunión terminó oficialmente unos minutos después. Cho pidió a Pieter y Kovak que permanecieran en la sala. La puerta se cerró detrás del último oficial. Durante unos segundos nadie habló.
+### La Capitulación de la Razón
+
+La reunión terminó oficialmente unos minutos después. Cho pidió a Malan y Kovak que permanecieran en la sala. La puerta se cerró detrás del último oficial. Durante unos segundos nadie habló.
 
 Cho observó la pantalla apagada.
 
 —Encontramos un planeta imposible. Tenemos un muerto. Y seguimos sin saber dónde está la Santa Sofía.
 
-Pieter no respondió. Cho apoyó los antebrazos sobre la mesa.
+Malan no respondió. Cho apoyó los antebrazos sobre la mesa.
 
 —Y empiezo a preguntarme si sirve de algo encontrarla.
 
 Aquello consiguió llamar la atención de ambos.
 
-—Capitán... —empezó Pieter.
+—Capitán... —empezó Malan.
 
 Cho negó con la cabeza.
 
@@ -10806,13 +10814,13 @@ Cho negó con la cabeza.
 
 Cho hizo una pausa.
 
-—Todavía operamos con normalidad —dijo Pieter finalmente.
+—Todavía operamos con normalidad —dijo Malan finalmente.
 
 —Pero ¿Qué tan rápido está cambiando?
 
 —Más rápido de lo que me gustaría confirmarle, capitán.
 
-Pieter intercambió una mirada con Kovak. Fue este quien continuó.
+Malan intercambió una mirada con Kovak. Fue este quien continuó.
 
 —Lo que más me preocupa es un grupo que se hace llamar San Antonio.
 
@@ -10852,7 +10860,7 @@ La respuesta fue inmediata.
 
 »También cuestionan la obligación de obedecer órdenes cuando entran en conflicto con convicciones personales.
 
-Pieter soltó un gruñido.
+Malan soltó un gruñido.
 
 —Una discusión filosófica.
 
@@ -10868,7 +10876,7 @@ Kovak se tomó unos segundos.
 
 —Sí, lo entiendo.
 
-Pieter no parecía sorprendido. Cho tampoco.
+Malan no parecía sorprendido. Cho tampoco.
 
 —Entonces proceda como si tuviera razón.
 
@@ -10898,7 +10906,7 @@ Una nueva pantalla apareció sobre la mesa.
 
 —Bien, igual, mantengamos esto entre nosotros.
 
-»Inventen una manera de justificarlo, alguna capacitación, algún ejercicio de alerta que requiera la  presencia rotativa del personal, no sé, sean creativos.
+»Inventen una manera de justificarlo, alguna capacitación, algún ejercicio de alerta que requiera la presencia rotativa del personal, no sé, sean creativos.
 
 Kovak asintió.
 
@@ -10913,6 +10921,8 @@ Cho se puso en pie.
 La reunión terminó allí. Pero mientras abandonaban la sala, ninguno de los tres estaba pensando en el planeta. Todos pensaban en la misma pregunta. Si Kovak tenía razón, la amenaza más peligrosa de la expedición ya no estaba en la Confluencia. Estaba a bordo.
 
 ---
+
+### Lo Reconfortante de la Amistad
 
 La sala de recreación tres originalmente había sido diseñada para juegos de mesa, proyecciones y reuniones informales. Ahora parecía otra cosa.
 
@@ -11156,6 +11166,8 @@ Cho apoyó una mano sobre el apoyabrazos.
 
 Una membrana del mismo tono de amarillo creció desde el centro de la formación hasta envolverla y ya se encontraban ante el nuevo sistema. Otra estrella amarilla.
 
+El capitán esperaba el mensaje de confirmación de la llegada a destino, en cambio:
+
 —Capitán, disturbios en la Magallanes.
 
 —¿Qué clase de disturbios?
@@ -11190,9 +11202,9 @@ La respuesta llegó entre interferencias.
 
 —Cubierta tres comprometida.
 
-—Repito.
+»Repito.
 
-—Cubierta tres comprometida.
+»Cubierta tres comprometida.
 
 Una detonación apagada resonó a través del canal. Después gritos. La comunicación volvió a cortarse.
 
@@ -11268,6 +11280,8 @@ Aquello tampoco sorprendió a David Kovak. Permanecía inmóvil. Como si hubiera
 
 —Capitán. Intentan tomar la nave. Debemos actuar.
 
+### Los Demonios que Nos Habitan
+
 El capitán observó la pantalla táctica. Después la Magallanes. Los sectores en rojo. Finalmente volvió a mirar al jefe de seguridad.
 
 —Entonces demuéstreme que tenía razón.
@@ -11316,7 +11330,7 @@ Muchos cerraron los ojos.
 
 »Diecinueve detenidos.
 
-—Qué las estrellas recuerden sus nombres—, se escuchó en voz baja. No eran bajas enemigas, eran humanos de la Alianza Sagitario. Hermanos y compañeros de toda la vida.
+—Qué las estrellas recuerden sus nombres—, se escuchó en voz baja. No eran bajas enemigas, eran humanos de la Alianza Sagitario. Hermanos y compañeros de viaje de toda la vida.
 
 Cho cerró los ojos durante un instante. Foster. Siete muertos más. Todo en menos de tres días.
 
@@ -11368,11 +11382,14 @@ Cho finalizó la comunicación. La pantalla desapareció. Nadie habló durante v
 
 »Maarten, llévenos a la sombra.
 
-»Pieter tiene el puente.
+»Malan tiene el puente.
 
 »Estaré en mi despacho.
 
 ---
+
+### El Dolor de la Autoridad
+
 —No deberías estar aquí.
 
 Cho no se giró.
@@ -11475,7 +11492,7 @@ Esta vez fue Yulia quien guardó silencio. Cho no estaba cuestionando la misión
 
 —Entonces no es la misión lo que está en duda —dijo finalmente.
 
-—Es usted.
+—Eres tú.
 
 Cho no respondió.
 
@@ -11488,13 +11505,15 @@ Y por primera vez desde que lo conocía, Yulia comprendió que el capitán realm
 > Día 41 de la misión
 > Día 26 en la Confluencia
 
+### La Añoranza de lo Invisible
+
 Los dos días siguientes transcurrieron entre detenciones, servicios funerarios y juicios.
 
-La disciplina regresaba lentamente a la *Alejandro*, pero el descanso no. Cada mañana comenzaba de la misma manera: una inquietud difícil de explicar, una presión persistente detrás de los ojos y pequeños analgésicos que apenas conseguían aliviarla.
+La disciplina regresaba lentamente a la Alejandro, pero el descanso no. Cada mañana comenzaba de la misma manera: una inquietud difícil de explicar, una presión persistente detrás de los ojos y pequeños analgésicos que apenas conseguían aliviarla.
 
 Cho había terminado por acostumbrarse.
 
-Por eso, aquella mañana, la primera sensación que tuvo al despertar fue extraña. No desagradable, pero si extraña. Abrió los ojos antes de que sonara la alarma programada y permaneció inmóvil durante unos segundos observando el techo de su camarote.
+Por eso, aquella mañana, la primera sensación que tuvo al despertar fue extraña. No desagradable, pero sí extraña. Abrió los ojos antes de que sonara la alarma programada y permaneció inmóvil durante unos segundos observando el techo de su camarote.
 
 Había dormido bien. Demasiado bien.
 
@@ -11504,7 +11523,7 @@ Cho frunció el ceño. Silencio. Sí, eso era. Por primera vez en mucho tiempo s
 
 Se incorporó lentamente. Sin dolor de cabeza. Ni sensación de agotamiento. Tampoco aquella leve presión detrás de los ojos que había terminado considerando normal. Permaneció sentado unos instantes en el borde de la cama. Escuchando. Nada. Observó los analgésicos junto a su cama y, por un instante, dudó, pero hoy no los tomaría.
 
-Solamente el tenue zumbido de los sistemas ambientales de la nave.
+Solamente se escuchaba el roce con las sábanas. Se dio una ducha tranquila y alistó su uniforme. Sentía un entusiasmo renovado al revisar los informes de rutina.
 
 Alguien llamó a la puerta.
 
@@ -11566,7 +11585,7 @@ La respuesta llegó casi de inmediato.
 
 Pasaron apenas unos segundos.
 
-—¿Jun?, perdón ¿capitán?
+—¿Jun? Perdón, ¿capitán?
 
 Cho sonrió involuntariamente. Yulia era una de las pocas personas que podría utilizar su nombre de pila. Aunque no lo había hecho desde el comienzo de la misión. Su relación remontaba a sus visitas a Popeye.
 
@@ -11674,7 +11693,9 @@ Cho resopló.
 
 La comunicación terminó. Cho observó el desayuno durante unos segundos. Después miró por el ventanal. La Confluencia seguía allí. Las mismas nebulosas. Las mismas estructuras imposibles. Las mismas estrellas. Y, sin embargo, algo había cambiado. Por primera vez desde que habían cruzado aquella frontera, la nave parecía respirar con calma.
 
-***
+---
+
+### Oyendo el Silencio del Universo
 
 La sala de situación estaba inusualmente animada. No era euforia. Era descanso. Las conversaciones resultaban más fluidas. La gente sonreía con mayor facilidad. Incluso Tharek parecía apenas menos malhumorado de lo habitual. Cho tomó asiento en la cabecera.
 
@@ -11724,9 +11745,9 @@ El ingeniero activó una representación de la nave sobre la mesa.
 
 El modelo cambió. Capas concéntricas aparecieron alrededor de la Alejandro.
 
-—Los sistemas actuales fueron diseñados principalmente para protección de las mareas gravitatorias.
+—La configuración inicial se diseñó principalmente para protección de las mareas gravitatorias.
 
-—La protección cognitiva limitada fue solamente un efecto adicional.
+»La protección cognitiva limitada fue solamente un efecto adicional.
 
 Helena levantó la vista inmediatamente.
 
@@ -11756,7 +11777,7 @@ Selkar lo entendió inmediatamente.
 
 —Generaste una interferencia destructiva.
 
-—Exactamente. Necesito ocupar un 20% de capacidad adicional de los servidores, pero creo que vale la pena.
+—Exactamente. Necesito ocupar un veinte por ciento de capacidad adicional de los servidores, pero creo que vale la pena.
 
 Helena intercambió una mirada con Yulia.
 
@@ -11808,11 +11829,11 @@ Algunas sonrisas aparecieron alrededor de la mesa.
 
 El mapa táctico cambió. Se desplegaron varias capas de información alrededor de la nave.
 
-—¿Cuánto parcialmente? —preguntó Cho.
+—¿Cuánto significa parcialmente? —preguntó Cho.
 
 —Depende del sensor.
 
-»Entre un quince y un cuarenta por ciento en la mayoría de los casos. Podemos comenzar a cartografiar hacia donde vamos.
+»Entre un quince y un cuarenta por ciento en la mayoría de los casos. Podemos comenzar a cartografiar hacia adonde vamos.
 
 Maarten levantó la vista de inmediato.
 
@@ -11873,6 +11894,8 @@ El narimi observó unos segundos las representaciones suspendidas sobre la mesa.
 —No nos confiemos.
 
 ---
+
+### Caminos Hacia la Nada
 
 Maarten amplió el mapa de la región.
 
@@ -12046,7 +12069,7 @@ Los dos pequeños atacantes giraron nuevamente y dispararon.
 
 —Emergencia en curso —informó operaciones.
 
-La esfera continuó expandiéndose hasta alcanzar dimensiones capaces de contener una nave de tamaño medio.
+La esfera continuó expandiéndose hasta alcanzar dimensiones capaces de contener una nave de transporte de tamaño medio.
 
 —Identificación —ordenó Cho.
 
@@ -12080,7 +12103,7 @@ Cho frunció el ceño.
 
 Las naves hostiles hicieron una nueva vuelta por el flanco de la Alejandro, pero ahora dos Corbetas las estaban esperando y respondieron fuego.
 
-Esta vez los atacantes no volvieron y se alejaron con máxima aceleración. La Madagascar, con la Amundsen, partieron tras ellos. Abrieron sendos puentes y escaparon.
+Esta vez los atacantes no volvieron y se alejaron con máxima aceleración. La Madagascar, con la Amundsen, partieron tras ellos. Los hostiles abrieron sendos puentes y escaparon.
 
 —Los contactos desconocidos abandonan la zona.
 
@@ -12102,13 +12125,15 @@ Varias miradas confundidas recorrieron el puente.
 
 La voz continuó:
 
-—Pero supongo que para empezar pueden llamarme el viajante.
+—Pero supongo que para empezar pueden llamarme *el viajante*.
 
 Y por algún motivo aquello sonó mucho menos tranquilizador que la palabra *kallamita*.
 
 —Bien señor Viajante, lo invito a acoplarse a la nave y lo espero en el comedor.
 
 ---
+
+### Los Amigos que No Conocemos
 
 Cuando Cho entró al comedor los kallamitas ya estaban allí. Al proximarse uno de ellos se puso de pie.
 
@@ -12164,7 +12189,7 @@ Helena observó la escena en silencio. Algo le llamó la atención. Recordaba pe
 
 Pero no era eso lo que más la inquietaba. Parecía completamente indiferente a la presencia de la Alejandro. Como si recibir disparos en mitad de la Confluencia fuera algo perfectamente normal. Como si una nave de exploración sagitariana apareciendo en una ruta desconocida no tuviera nada de extraordinario. Helena empezó a preguntarse si realmente estaba viendo a un kallamita distinto. O si simplemente estaba viendo a un kallamita en su propio territorio.
 
-El viajante terminó su plato antes de continuar.
+El viajante terminó su plato y solicitó otro con una seña al mozo antes de continuar.
 
 —Ahora sí, negocios.
 
@@ -12250,6 +12275,8 @@ La mesa quedó en silencio.
 
 —Y ustedes todavía no saben cuál de las dos cosas tienen.
 
+### El Corazón de los Viajeros
+
 —Nos dirigimos a ese punto de confluencia.
 
 —El Faro.
@@ -12322,7 +12349,7 @@ La respuesta llegó con tanta naturalidad que durante unos segundos nadie dijo n
 
 El kallamita se encogió de hombros.
 
-—Dentro de unas semanas dejará de ser negocio.
+—Dentro de unas semanas dejará de ser negocio. Más vale obtener alguna ganancia mientras sea posible.
 
 Helena frunció el ceño.
 
@@ -12356,7 +12383,7 @@ Incluso Helena conocía el nombre. El mineral aparecía constantemente en los es
 
 —Nosotros vivimos de muchas cosas.
 
-—Pero principalmente de eso.
+»Pero principalmente de eso.
 
 —¿Qué es vrek? —preguntó Takoda.
 
@@ -12520,6 +12547,8 @@ El kallamita sonrió.
 
 ---
 
+### El Negocio de las Promesas
+
 A la mañana siguiente, el viajante llegó a la sala de situación acompañado por dos de sus tripulantes. Se detuvo un instante ante la representación de la Confluencia suspendida sobre la mesa.
 
 —Magnífica cartografía, capitán.
@@ -12550,7 +12579,7 @@ Cho le indicó que tomara asiento.
 
 Maarten proyectó las imágenes de las dos patrulleras que los habían atacado.
 
-—¿Reconoce estas naves?
+—¿Reconoce las naves que nos atacaron?
 
 —Por supuesto. Cedinos.
 
@@ -12692,7 +12721,9 @@ El kallamita pareció sorprendido.
 
 —Crecí en una estación espacial. He conocido muchas naves, pero nunca tuve oportunidad de subir a un transporte kallamita.
 
-***
+---
+
+### Un Viaje a Través del Tiempo
 
 La nave kallamita era considerablemente más pequeña que la *Alejandro*.
 
@@ -12724,7 +12755,7 @@ Llegaron a un compartimento donde varios instrumentos de navegación ocupaban un
 
 —Perfectamente.
 
-—Es un regulador de vrek.
+—Es un regulador vrek.
 
 El kallamita la miró con renovado interés.
 
@@ -12860,9 +12891,9 @@ El kallamita lo observó sin demasiado interés.
 
 Señaló el cristal oscuro.
 
-—Ustedes encontraron algo parecido, pero con el vrek.
+—Ustedes hicieron algo parecido, pero con el vrek.
 
-—Y nosotros aprendimos a volar.
+—Nosotros aprendimos a volar.
 
 —Exactamente.
 
@@ -12920,7 +12951,9 @@ Helena sonrió.
 
 —Doctora, nunca desaproveche una buena comida. Especialmente en la Confluencia.
 
-***
+---
+
+### Las Promesas que Debemos Olvidar
 
 Al llegar al comedor encontraron a los otros dos kallamitas sentados alrededor de una mesa. Habían reunido varios platos y discutían animadamente sobre algo que Helena no alcanzó a comprender.
 
@@ -13071,6 +13104,8 @@ Ahora encontraba algo parecido en una civilización que parecía haber construid
 Los narimis enseñaban a desconfiar de ciertas ideas. Los kallamitas enseñaban a desconfiar de ciertas decisiones. Quizás la distancia entre ambas tradiciones no fuera tan grande como sus representantes deseaban admitir.
 
 ---
+
+### El Peligro del Camino Conocido
 
 La conversación terminó cuando uno de los tripulantes kallamitas recibió una comunicación. Se acercó al viajante y le dijo algo en voz baja.
 
@@ -13231,6 +13266,8 @@ La representación cambió y apareció el corredor de tránsito. Cho sonrió ape
 > Día 46 de la misión
 > Día 31 en la Confluencia
 
+### El Destino Inexorable
+
 La membrana del puente comenzó a perder su coloración. Las estrellas aparecieron lentamente, primero como manchas difusas, después como puntos definidos sobre la oscuridad.
 
 La Alejandro emergió del tránsito acompañada por sus cinco naves de escolta.
@@ -13358,6 +13395,8 @@ Cho contempló nuevamente las trayectorias.
 —Entonces estamos viendo una trampa.
 
 —Es una descripción bastante precisa, capitán.
+
+### Las Súplicas del Abismo
 
 Antes de que pudiera responder, la oficial de comunicaciones levantó la vista.
 
@@ -13521,7 +13560,7 @@ La respuesta llegó casi inmediatamente.
 
 —Y nosotros no queremos convertirlas en ciento setenta.
 
-Cho permaneció inmóvil unos instantes. La expedición tiene más de diez mil personas, después comprendió que su interlocutor no podía verlo.
+Cho permaneció inmóvil unos instantes. La expedición tiene más de diez mil personas, comprendió que su interlocutor no podía verlo.
 
 —Entendido.
 
@@ -13546,6 +13585,8 @@ Cho asintió.
 —Entonces empiece por ahí.
 
 ---
+
+### El Naufragio de la Eternidad
 
 Los primeros suministros llegaron poco después.
 
@@ -13627,7 +13668,7 @@ Maarten examinó los cálculos.
 
 —¿Siglos?
 
-—Aproximadamente, quizás décadas.
+—Aproximadamente, quizás décadas. Pero no disponemos de tanta energía. Y después habría que frenarlos.
 
 La respuesta tardó en llegar.
 
@@ -13797,6 +13838,8 @@ Abandonó la sala acompañado por Malan. Detrás de ellos, los oficiales regresa
 
 ---
 
+### Las Personas que Elegimos Ser
+
 En otro sector de la nave donde los narimi suelen reunirse con frecuencia, Rheakar, Tharek y Selkar se sentaban junto a una mesa holográfica. Rheakar observaba la representación de la anomalía que Selkar había proyectado.
 
 La navegante llevaba algún tiempo estudiando los datos de la Formosa. Había reconstruido los gradientes y calculado una trayectoria que atravesaba el confinamiento hasta alcanzar una posición segura.
@@ -13849,7 +13892,7 @@ Selkar asintió. Tharek se volvió hacia Rheakar.
 
 Rheakar permaneció en silencio.
 
-—No son simples viajeros extraviados —continuó Tharek—. Son peregrinos. Personas que han elegido acercarse voluntariamente a Vhakar. Conocen nuestras advertencias, conocen los relatos y saben lo que aguarda en la Confluencia. Y aun así continúan buscándolo.
+—No son simples viajeros extraviados —continuó Tharek—. Son peregrinos. Personas que han elegido acercarse voluntariamente a Vhakar. Conocen nuestras advertencias. Conocen los relatos y saben lo que aguarda en la Confluencia. Y aun así continúan buscándolo.
 
 —También son náufragos —respondió Rheakar.
 
@@ -13975,8 +14018,6 @@ Tharek se incorporó.
 
 —Entonces sabes lo que estás haciendo.
 
-—Sí.
-
 Rheakar desactivó la representación.
 
 —Estoy intentando que ochenta y cinco personas sigan vivas para poder elegir.
@@ -13992,6 +14033,8 @@ Rheakar se detuvo un instante.
 Y abandonó la sala, para unirse a ellos.
 
 ---
+
+### Los Caminos que No Imaginamos
 
 La Operación Catapulta había avanzado considerablemente.
 
@@ -14117,6 +14160,10 @@ Varela examinó la distancia indicada.
 
 Maarten se dirigió a Selkar.
 
+—¿Medirlo? ¿Cómo?
+
+—Mientras la temperatura del puente esté por debajo e quince milikelvin, el puente se mantiene estable.
+
 —¿Y por qué no nos dieron esta información en la escuela de navegación?
 
 —No sé, no estuve ahí. Pero esta información se considera secreto de Estado.
@@ -14157,7 +14204,7 @@ Después volvió a mirar a Selkar.
 
 —¿Con qué tripulación?
 
-—La habitual, acompañada por nuestros especialistas.
+—La mínima necesaria tomada entre su tripulación habitual, acompañada por nuestros especialistas.
 
 Cho permaneció unos instantes en silencio.
 
@@ -14203,7 +14250,7 @@ Se volvió hacia Varela.
 
 Después miró a Selkar.
 
-—Y usted, navegante, demuéstreme que su montaña rusa puede sacarnos de ahí.
+—Y usted, navegante, demuéstreme que su montaña rusa puede sacarlos de ahí.
 
 Selkar asintió.
 
@@ -14211,9 +14258,11 @@ Selkar asintió.
 
 Maarten volvió a observar el puente temporal. Por primera vez desde que habían comenzado a estudiar la anomalía, parecía genuinamente sorprendido.
 
-Varela, en cambio, continuaba mirando las cinco cápsulas. Habían dedicado horas a diseñar una operación para evacuar a ochenta y cinco personas. Los narimi acababan de proponer llevarse la nave completa.
+Varela, en cambio, continuaba mirando las cinco cápsulas. Habían dedicado horas a diseñar una operación para evacuar solamente a ochenta y cinco personas. Los narimi acababan de proponer llevarse la nave completa.
 
 ---
+
+### Más Allá del Futuro
 
 Maarten examinaba los cálculos junto a ella. Varela supervisaba los parámetros de propulsión, mientras los especialistas de la Formosa transmitían nuevas mediciones.
 
@@ -14475,13 +14524,13 @@ El maestre asintió.
 
 Cho abandonó la sala. Sobre la mesa permanecieron las dos operaciones. La Catapulta, con sus cinco cápsulas. Y Montaña Rusa, con dos naves atravesando un puente temporal. Por primera vez, la expedición disponía de dos planes de rescate.
 
+---
+
+### El Desafío de la Compasión
+
 Durante las siguientes treinta y seis horas, los equipos de ingeniería y navegación trabajaron conjuntamente para completar los preparativos. Se verificaron los sistemas de propulsión, se ajustaron los parámetros del puente y se realizaron las últimas simulaciones.
 
 Finalmente, la Amundsen estaba lista para ingresar en el confinamiento, con Rheakar al mando operativo y Selkar a cargo de la navegación.
-
----
-
-La preparación había terminado. La Amundsen estaba lista para ingresar en el confinamiento, con Rheakar al mando operativo y Selkar a cargo de la navegación.
 
 En el puente de la Alejandro, Cho observaba la representación de ambas naves.
 
@@ -14513,7 +14562,7 @@ Cho asintió.
 
 —Gracias, capitán. Esperamos no prolongar nuestra estancia.
 
-***
+---
 
 Desde el puente de la Amundsen, el transporte parecía todavía más pequeño que en las imágenes de la Formosa.
 
@@ -14561,7 +14610,7 @@ El capitán del transporte tardó unos segundos en responder.
 
 —Entendido. Prepararemos las amarras.
 
-***
+---
 
 Los equipos de la Amundsen inspeccionaron los puntos de anclaje del transporte. Algunos necesitaron refuerzos. La vieja nave había sido construida para soportar años de servicio y reparaciones, pero no para una maniobra semejante.
 
@@ -14593,7 +14642,7 @@ Selkar observó la trayectoria.
 
 —Mantengan el régimen. No necesitamos llegar antes. Necesitamos llegar con la nave intacta.
 
-***
+---
 
 La Amundsen mantuvo un impulso moderado, corrigiendo periódicamente su trayectoria conforme cambiaban los gradientes. Desde la Alejandro y la Formosa los especialistas intercambiaban datos con Selkar, ajustando los parámetros del futuro salto.
 
@@ -14603,7 +14652,7 @@ Los setenta peregrinos permanecían a bordo. Algunos observaban por las ventanas
 
 Por primera vez desde el naufragio, tenían motivos para creer que abandonarían aquella región.
 
-***
+---
 
 Diecisiete horas después, Selkar comenzó a preparar los últimos cálculos.
 
@@ -14699,6 +14748,8 @@ La espera había comenzado.
 
 ---
 
+### Solamente Podemos Esperar
+
 Todavía no había noticias de la Amundsen. Helena consultó el cronómetro por tercera vez. Veintisiete minutos. Había intentado concentrarse en los informes médicos del transporte, pero terminaba regresando a la misma pantalla.
 
 Finalmente se levantó. Necesitaba caminar. Abandonó la sala de operaciones y recorrió los pasillos de la Alejandro. A su alrededor, la tripulación continuaba trabajando, aunque las conversaciones parecían haberse reducido al mínimo. Técnicos transportaban equipos, oficiales intercambiaban informes y pequeños vehículos de servicio circulaban entre las cubiertas.
@@ -14735,7 +14786,7 @@ Helena asintió. No le pareció extraño. Algunos tripulantes permanecían inmó
 
 Durante unos instantes consideró unirse a ellos. Finalmente decidió continuar caminando. No porque desaprobara lo que hacían. Simplemente necesitaba moverse.
 
-***
+---
 
 Cuando regresó a la sala de operaciones, el cronómetro marcaba cincuenta y seis minutos.
 
@@ -14763,7 +14814,7 @@ Helena permaneció en silencio.
 
 —Confío en Selkar —respondió finalmente—. Lo que no sé es si confío en esa trampa.
 
-***
+---
 
 El tiempo continuó avanzando. Helena volvió a mirar el cronómetro. Setenta y cuatro minutos.
 
