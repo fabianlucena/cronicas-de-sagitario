@@ -3,6 +3,8 @@
 > Día 51 de la misión
 > Día 36 en la Confluencia
 
+### El Camino sin Retorno
+
 La Amundsen permanecía unida al transporte mediante las amarras mecánicas. Ambas naves habían alcanzado la posición prevista y los últimos cálculos de navegación estaban completos. A su alrededor, la membrana negra del puente temporal terminaba de expandirse, aislándolas del resto del universo.
 
 En el puente, Selkar supervisaba los indicadores de estabilidad mientras los ingenieros comprobaban por última vez los sistemas de propulsión.
@@ -41,7 +43,7 @@ Rheakar activó el canal con el transporte.
 
 —¿Todo marcha según lo previsto?
 
-—Por ahora, sí. Mantengan el canal abierto.
+—Por ahora, sí. Mantengan el canal abierto. Comunicación esencial, no queremos que el puente se enoje.
 
 —Entendido, capitán.
 
@@ -65,7 +67,7 @@ Cuatro minutos.
 
 —Continúen.
 
-***
+---
 
 La primera alarma apareció poco después.
 
@@ -113,7 +115,7 @@ Selkar no respondió inmediatamente.
 
 —Por ahora.
 
-***
+---
 
 Ocho minutos.
 
@@ -207,7 +209,9 @@ Selkar volvió a sus cálculos.
 
 —Entonces necesitamos otra forma de mantener el empuje.
 
-***
+---
+
+### El Precio de la Compasión
 
 Diez minutos.
 
@@ -227,7 +231,7 @@ Rheakar lo observó.
 
 —Explíquese.
 
-—Es una técnica que usábamos cuando las naves tenían una limitada capacidad de compensación.
+—Es una técnica que usábamos cuando nuestras naves tenían una limitada capacidad de compensación.
 
 —Después la historia. Ahora la técnica.
 
@@ -293,7 +297,7 @@ Selkar examinó los resultados.
 
 —Mientras resistan los motores.
 
-***
+---
 
 Doce minutos.
 
@@ -335,7 +339,7 @@ Trece minutos.
 
 —Continúen con los restantes.
 
-***
+---
 
 Las alarmas comenzaron a sucederse. Cada pulso exigía más a los motores que todavía respondían. Los ingenieros redistribuían la potencia mientras Selkar ajustaba los intervalos para conservar la integridad del puente.
 
@@ -373,7 +377,9 @@ Los indicadores de maniobra comenzaron a encenderse.
 
 La Amundsen continuó avanzando.
 
-***
+---
+
+### El Último Aliento del Moribundo
 
 Catorce minutos.
 
@@ -397,7 +403,7 @@ Los motores se apagaron. Esta vez la recuperación fue mucho más lenta. Selkar 
 
 —Diez por ciento, señor. Tenemos para noventa segundos.
 
-—Enciendan los propulsores y agoten todo el combustible.
+—Enciendan los propulsores y, esta vez, agoten todo el combustible.
 
 —Los sistemas térmicos no lo soportarán. Perderemos los propulsores.
 
@@ -459,6 +465,8 @@ La navegante no respondió. La membrana comenzó a desvanecerse. Después desapa
 
 ---
 
+### La Agonía de los Valientes
+
 Durante unos segundos nadie habló.
 
 La iluminación de emergencia apenas permitía distinguir los rostros. Los paneles permanecían apagados y el silencio de los propulsores resultaba más inquietante que las alarmas que acababan de desaparecer.
@@ -507,9 +515,9 @@ Rheakar soltó lentamente el aire.
 
 —Máquinas está revisando los sistemas de emergencia.
 
-—Comuníquenme con el transporte. Supongo que esta nave dispone de un equipo de comunicación de emergencia, si no traigan uno de alguna cápsula.
+—Comuníquenme con el transporte. Supongo que esta nave dispone de un equipo de comunicación de emergencia, si no traigan uno de alguna cápsula de escape.
 
-—Si capitán. Estoy activando el equipo de emergencia. Demora unos minutos.
+—Si capitán. Estoy activando el equipo de emergencia. Demora unos segundos.
 
 Poco después, los sistemas auxiliares comenzaron a responder. La iluminación de emergencia recuperó intensidad y algunas consolas volvieron a encenderse.
 
@@ -551,7 +559,9 @@ Rheakar contempló la formación durante unos instantes.
 
 Había dado todas las órdenes que podía dar. Ahora solamente quedaba esperar a que los encontraran.
 
-----
+---
+
+### El Puerto entre las Estrellas
 
 —Bienvenidos al espacio normal. Con su permiso, vamos a remolcarlos hasta nuestros puertos.
 
@@ -635,7 +645,9 @@ El transporte descendió suavemente hasta quedar inmovilizado sobre una platafor
 
 —Transporte, posición asegurada. Procederemos al cierre de las compuertas y la presurización del hangar. Bienvenidos a bordo de la Alejandro.
 
-***
+---
+
+### Las Cicatrices de la Victoria
 
 En el hangar contiguo, la Amundsen presentaba un aspecto muy diferente.
 
@@ -647,7 +659,7 @@ La corbeta que había partido perfectamente operativa regresaba convertida en un
 
 Los equipos de ingeniería aguardaban a que terminara la presurización del hangar para comenzar la inspección.
 
-***
+---
 
 Cho recibió primero a los peregrinos.
 
@@ -687,7 +699,7 @@ Cho lo observó unos segundos.
 
 —Y consiguieron traerlos a casa.
 
-***
+---
 
 Cuando terminó la recepción, Cho se dirigió al hangar contiguo acompañado por Malan y Varela.
 
@@ -739,7 +751,7 @@ Rheakar inclinó ligeramente la cabeza.
 
 —Gracias, capitán.
 
-Cho observó la corbeta detrás de él. Sus flancos ennegrecidos y los propulsores destruidos hablaban por sí solos.
+Cho observó la corbeta detrás de él. Sus flancos y propulsores hablaban por sí solos.
 
 —¿Qué le hizo a mi nave?
 
@@ -785,7 +797,7 @@ Cho volvió su atención hacia Rheakar.
 
 —Ahora, capitán, me gustaría que me contara cómo consiguieron regresar.
 
-***
+---
 
 Helena había permanecido cerca de la pasarela, observando el reencuentro entre Cho y Rheakar. Cuando la ovación comenzó a disminuir, distinguió a Selkar entre los oficiales que descendían de la Amundsen.
 
@@ -811,7 +823,7 @@ Helena se apartó lo suficiente para mirarla.
 
 Selkar parpadeó.
 
-—El desplazamiento temporal configurado era de ochenta minutos.
+—El desplazamiento temporal total configurado era de ochenta minutos. Setenta y cinco más cinco.
 
 —¡Pues podrían haberlo explicado mejor!
 
@@ -854,6 +866,8 @@ La corbeta estaba destrozada.
 Y, sin embargo, todos habían regresado.
 
 ---
+
+### El Peso de las Decisiones
 
 La citación de la Almirante Rahal tomó a Cho por sorpresa. Desde el inicio de la misión, las reuniones habían sido informales, pero esta tenía la formalidad del escalafón.
 
@@ -920,7 +934,7 @@ La respuesta pareció sorprenderla.
 
 —Había ochenta y cinco personas atrapadas. Teníamos una posibilidad razonable de rescatarlas.
 
-—También tenía la posibilidad de perder otra nave.
+—También tenía la posibilidad de perder otra nave. Y su tripulación.
 
 —Sí.
 
@@ -992,7 +1006,9 @@ Cho esbozó una leve sonrisa.
 
 —Jamás se me ocurriría, almirante.
 
-***
+---
+
+### Los Caminos de la Fe
 
 Los peregrinos habían sido trasladados a una de las salas de recepción de la Alejandro. El lugar era considerablemente más amplio que cualquier estancia de su transporte. Algunos permanecían sentados, descansando después del reconocimiento médico. Otros conversaban en pequeños grupos mientras el personal de servicio distribuía bebidas y alimentos.
 
@@ -1080,7 +1096,7 @@ Helena decidió intervenir.
 
 —¿Todos comparten esa decisión?
 
-—No puedo hablar por todos —respondió la peregrina—. Cada uno tiene sus motivos para viajar. Algunos buscan respuestas. Otros esperan encontrar algo que no han conseguido en sus mundos.
+—No puedo hablar por todos —respondió la peregrina—. Cada uno tiene sus motivos para viajar. Algunos buscan respuestas. Hay quienes buscan salud. Otros esperan encontrar algo que no han conseguido en sus mundos.
 
 —¿Y usted?
 
@@ -1180,7 +1196,7 @@ Helena se acercó al ventanal.
 
 —¿Podrán repararla?
 
-—Sí. Ocho días para dejarla en óptimas condiciones. Debo reconocer que los sagitarianos son muy eficientes.
+—Sí. La botarán al llegar al Faro, pero necesitará de seis días más para dejarla en óptimas condiciones. Debo reconocer que los sagitarianos son muy eficientes.
 
 Durante unos segundos observaron los trabajos.
 
@@ -1226,7 +1242,7 @@ Helena lo observó.
 
 Rheakar volvió la vista hacia la Amundsen.
 
-—Como dije alguna vez, se trata de qué clase de personas somos cuando no tenemos la obligación de hacer nada.
+—Como dije alguna vez, se trata de qué clase de personas somos cuando no tenemos la obligación de serlo.
 
 Helena volvió la vista hacia la Amundsen.
 
