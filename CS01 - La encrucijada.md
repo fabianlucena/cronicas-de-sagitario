@@ -92,7 +92,7 @@ Era una grabación de voz. El Almirante observó al capitán Cho como inspeccion
 
 —¿Qué nave me otorgarán?
 
-—La *Alejandro*. Su cuerpo de mando ha pasado al nuevo crucero Mont Blanc.
+—La *Alejandro*. Su cuerpo de mando ha pasado al nuevo crucero *Mont Blanc*.
 
 —¿Campos de amortiguación?, es una tecnología compleja.
 
@@ -190,7 +190,7 @@ Cho sonrió apenas. Sentía que Varela se dirigía con demasiada familiaridad, s
 
 Guardaron silencio unos segundos.
 
-—La tripulación del Mont Blanc es excelente.
+—La tripulación del *Mont Blanc* es excelente.
 
 —Eso escuché.
 
@@ -238,7 +238,7 @@ Llegaron ante un ascensor. Las puertas se abrieron. Antes de entrar, el especial
 
 El especialista tardó apenas un segundo.
 
-—La *Alejandro* y el Mont Blanc tienen el mismo corazón.
+—La *Alejandro* y el *Mont Blanc* tienen el mismo corazón.
 
 —¿El mismo motor?
 
@@ -3597,7 +3597,7 @@ Y, más allá de él, la ruta hacia la Confluencia.
 
 > Día 2 de la misión
 
-### Los Centinelas de Ohman
+### Los Centinelas de Ohmán
 
 El resplandor azulado del túnel de tránsito desapareció de las pantallas y fue reemplazado por las estrellas del sistema receptor. Los sensores comenzaron su rutina automática de adquisición. Distancias. Masas. Radiación. Tráfico conocido. Una gigantesca masa azulada dominaba la mayor parte del cielo. Entonces aparecieron los contactos, uno, dos...
 
