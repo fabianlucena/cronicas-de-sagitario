@@ -1200,7 +1200,7 @@ Helena se acercó y contempló la corbeta.
 
 —¿Podrán repararla?
 
-—Sí. Al llegar al Faro podrá navegar por sí misma. Pero necesitará de seis días más para dejarla en óptimas condiciones. Debo reconocer que los sagitarianos son muy eficientes.
+—Sí. Al llegar al Faro ya podrá navegar por sí misma. Pero necesitará de seis días más para dejarla en óptimas condiciones. Debo reconocer que los sagitarianos son muy eficientes.
 
 Helena observó uno de los propulsores desmontados.
 
@@ -1266,11 +1266,11 @@ El maestre volvió la cabeza.
 
 —No los obligué.
 
-—Lo sé.
+—Es cierto.
 
 —Todos conocían los riesgos.
 
-—También lo sé.
+—También, es cierto.
 
 —Y decidieron participar.
 
@@ -1292,7 +1292,7 @@ Helena observó los equipos que trabajaban sobre el casco.
 
 Rheakar la miró.
 
-—Especialmente entonces.
+—Especialmente si conducía a la muerte.
 
 Helena permaneció en silencio.
 
@@ -1326,7 +1326,51 @@ Helena lo observó con atención.
 
 —La habilidad nos permitió intentarlo. La suerte nos permitió regresar.
 
-Helena dejó pasar unos segundos.
+Rheakar hizo una pausa, y luego añadió.
+
+—Hubo un momento en que creímos que no conseguiríamos salir.
+
+»Los propulsores estaban destruyéndose y la estabilidad del puente disminuía con cada segundo.
+
+—Pero encontraron una solución.
+
+—Tharek fue crucial para conseguirlo.
+
+—¿Tharek?
+
+—Sí. Recordó una antigua técnica de propulsión pulsada. Sin ella, probablemente no habríamos completado el tránsito.
+
+—¿Tharek? —repitió Helena.
+
+Rheakar la observó.
+
+—¿Qué le sorprende, doctora?
+
+—Que fuera precisamente él quien encontrara la solución.
+
+—¿Por qué?
+
+—Fue quien más se opuso al rescate.
+
+—Y sigue considerando que fue una decisión equivocada.
+
+Helena lo miró.
+
+—¿Incluso después de haber participado?
+
+—Sus convicciones no han cambiado, doctora. Pero cuando comprendió que estábamos en peligro, utilizó todo su conocimiento para ayudarnos.
+
+—Podría haberse negado.
+
+—Podría. Pero no lo hizo.
+
+Helena permaneció pensativa.
+
+—Quizá lo he juzgado demasiado deprisa.
+
+—Quizá. Tharek puede estar equivocado en algunas cosas y tener razón en otras. Como cualquiera de nosotros.
+
+Helena volvió a contemplar la corbeta.
 
 —¿Volvería a hacerlo?
 
@@ -1350,7 +1394,7 @@ Helena volvió a mirar la corbeta.
 
 —Y todos regresaron.
 
-—Sí.
+—Sí, fue una gran nave.
 
 —Entonces quizá tomó la decisión correcta.
 
@@ -1368,9 +1412,13 @@ Guardó silencio unos instantes.
 
 —Y no estoy dispuesto a aceptar que la vida de esas personas solamente merecía ser defendida si teníamos la certeza de sobrevivir.
 
+—Eso suena sospechosamente humano.
+
+—He pasado mucho tiempo entre ustedes.
+
 Helena contempló la nave.
 
-—Pero tampoco puede arriesgarlo todo cada vez que encuentre a alguien necesitado.
+—¿Cree que puede arriesgarlo todo cada vez que encuentre a alguien necesitado?
 
 —No.
 
@@ -1380,7 +1428,7 @@ Helena contempló la nave.
 
 —¿Dónde está?
 
-Rheakar observó los propulsores destruidos.
+Rheakar observó los propulsores nuevos junto a los destruidos.
 
 —No lo sé.
 
@@ -1402,11 +1450,11 @@ Estaba examinándola.
 
 —Muchas más.
 
-—¿Y pocas respuestas?
+—Y pocas respuestas.
 
 Rheakar volvió a contemplar la *Amundsen*.
 
-—Tengo una decisión. No estoy seguro de que sea lo mismo.
+—Pero tengo una decisión. No estoy seguro de que sea lo mismo.
 
 Helena permaneció junto a él.
 
@@ -1436,7 +1484,7 @@ Helena aguardó.
 
 Helena recordó el encuentro con los supervivientes narimi.
 
-—Pero fueron a buscarlos.
+—Pero fueron a buscarnos.
 
 —Sí.
 
@@ -1462,10 +1510,8 @@ El maestre contempló por última vez los daños de la corbeta.
 
 —¿Qué cosa?
 
-—**Si alguna vez necesitamos que alguien venga a buscarnos, espero que no nos pregunte primero si merecemos ser salvados.**
+—Si alguna vez necesitamos que alguien venga a buscarnos, espero que no nos pregunte primero si merecemos ser salvados.
 
-Helena permaneció en silencio.
-
-No encontró ninguna objeción.
+Helena permaneció en silencio. No encontró ninguna objeción.
 
 Y, por primera vez desde que había conocido a Rheakar, tampoco sintió la necesidad de buscarla.
