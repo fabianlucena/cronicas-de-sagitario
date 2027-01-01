@@ -1,4 +1,4 @@
-# CS01 - Capítulo 11 - El Fato
+# CS01 - Capítulo 11 - El Faro
 
-> Día 52 de la misión
-> Día 37 en la Confluencia
+> Día 53 de la misión
+> Día 38 en la Confluencia
